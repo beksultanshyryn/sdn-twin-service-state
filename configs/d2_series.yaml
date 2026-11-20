@@ -1,0 +1,14 @@
+# Article D2 series (docs/article_d2/protocol_series.md, section 4): training on the development set d2dev, split by
+# whole runs (8 validation runs; numpy default_rng(1401), two of each position of the added weak episodes). The model,
+# training, telemetry, twin and calibration blocks are those of configs/stand_offline.yaml, as for the frozen
+# stock-server models. The variant "with S" runs with DTCG_SERVICE=1 and its own runs directory (paths.runs_dir).
+extends: stand_offline.yaml
+paths:
+  runs_dir: runs/article_d2/noS
+  results_dir: results/article_d2
+data:
+  dataset: d2dev_fig3_1
+  split:
+    val_runs: [r1410, r1420, r1423, r1425, r1431, r1432, r1433, r1434]
+train:
+  save_models: true

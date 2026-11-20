@@ -1,0 +1,228 @@
+{
+ "created": "2026-11-16 05:46:14 +0500",
+ "protocol": "docs/article_d2/protocol_o1.md (main repository, declared 14.11.2026, sha256 77c42d36d62422086a7243c945995ddab4799a6d00a8906c267250d70b5fffe3)",
+ "dev_set": {
+  "dir": "data/d2xdev_AP_fig3_1",
+  "ticks_sha256": "896d0fa25cd15cf46b156ab8034f03f9b4674d92f187bccf7f01a032d0262588",
+  "fingerprint": "02d935289fb6e6ca8ef2a78cba4bc1303a7e760ad15925c8d14c363900ff09f8"
+ },
+ "flood": {
+  "number": 6,
+  "feature": "svc_done_rate",
+  "table": [
+   {
+    "number": 1,
+    "feature": "svc_established",
+    "threshold_q99": 724.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 2,
+    "feature": "svc_reading",
+    "threshold_q99": 103.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 3,
+    "feature": "svc_reading_long",
+    "threshold_q99": 97.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 4,
+    "feature": "svc_busy",
+    "threshold_q99": 256.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 5,
+    "feature": "svc_accept_queue",
+    "threshold_q99": 512.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 6,
+    "feature": "svc_done_rate",
+    "threshold_q99": 302.0,
+    "share": 0.7979608822305452,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 7,
+    "feature": "svc_p95_ms",
+    "threshold_q99": 15763.91015625,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 8,
+    "feature": "svc_last_recv_ms",
+    "threshold_q99": 15589.179999999993,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 9,
+    "feature": "svc_bytes_recv",
+    "threshold_q99": 3706.0,
+    "share": 0.022263836870578445,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 10,
+    "feature": "svc_half_open",
+    "threshold_q99": 480.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 11,
+    "feature": "tcp_retrans",
+    "threshold_q99": 23.0,
+    "share": 0.0014565126924677486,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 12,
+    "feature": "tcp_timeouts",
+    "threshold_q99": 24.0,
+    "share": 0.0014565126924677486,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 13,
+    "feature": "udp_noports",
+    "threshold_q99": 0.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 14,
+    "feature": "icmp_unreach",
+    "threshold_q99": 0.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   }
+  ]
+ },
+ "R": {
+  "numbers": [
+   2,
+   8,
+   6
+  ],
+  "q": 0.9966030797831985,
+  "thresholds": [
+   197.0,
+   33622.0,
+   107.0
+  ],
+  "clean_fpr": 0.009985646914086528,
+  "clean_windows": 146310
+ },
+ "runs": 24,
+ "groups": {
+  "crowds": {
+   "forms": [
+    "flash_sessions",
+    "flash_httperf",
+    "flash_saturating"
+   ],
+   "runs_with_windows": 24,
+   "mean": 0.8756718176637966,
+   "sd": 0.1043874831630651,
+   "per_run": {
+    "0": 0.9050527484730705,
+    "1": 0.745141588006663,
+    "2": 0.9367018323153803,
+    "3": 0.9439200444197668,
+    "4": 0.9439200444197668,
+    "5": 0.6823986674069961,
+    "6": 0.9394780677401444,
+    "7": 0.960577456968351,
+    "8": 0.9278178789561354,
+    "9": 0.9300388672959466,
+    "10": 0.9317046085508051,
+    "11": 0.8933333333333333,
+    "12": 0.9361465852304275,
+    "13": 0.8250971682398668,
+    "14": 0.9466962798445309,
+    "15": 0.8656302054414214,
+    "16": 0.9139367018323153,
+    "17": 0.9273433166943982,
+    "18": 0.614658523042754,
+    "19": 0.9400333148250972,
+    "20": 0.6163242642976124,
+    "21": 0.8400888395335925,
+    "22": 0.9056079955580233,
+    "23": 0.9444752915047196
+   },
+   "power": {
+    "32": 0.9990243797884365,
+    "40": 0.9998898462872896,
+    "48": 0.9999885320053294
+   }
+  },
+  "slow_clients": {
+   "forms": [
+    "slow_clients"
+   ],
+   "runs_with_windows": 24,
+   "mean": 0.0,
+   "sd": 0.0,
+   "per_run": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.0,
+    "15": 0.0,
+    "16": 0.0,
+    "17": 0.0,
+    "18": 0.0,
+    "19": 0.0,
+    "20": 0.0,
+    "21": 0.0,
+    "22": 0.0,
+    "23": 0.0
+   },
+   "power": {
+    "32": 1.0,
+    "40": 1.0,
+    "48": 1.0
+   }
+  }
+ },
+ "n_ap": 32,
+ "extra_ap_seeds": [],
+ "rule": "N_AP = smallest of 32, 40, 48 with the power of W5 (a) and (b) at -10 p.p. both >= 0.80, SE_R = sd / sqrt(N), SE_model = 0.41 p.p. * sqrt(96 / N); else 48"
+}

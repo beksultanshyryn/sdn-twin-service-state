@@ -1,0 +1,138 @@
+=== d2f open 08.11 14:07:51, HEAD 427c47d, манифест sha256 057de784c8481d65
+=== 08.11 14:07:51 rebooter.service остановлена
+=== видеокарта: 15 MiB, 24564 MiB
+14:08:11 d2ffresh dtcatgard_Sf #0: 288000 windows
+14:08:24 d2ffresh dtcatgard_Sf #1: 288000 windows
+14:08:37 d2ffresh dtcatgard_Sf #2: 288000 windows
+14:08:50 d2ffresh dtcatgard_Sf #3: 288000 windows
+14:09:02 d2ffresh dtcatgard_Sf #4: 288000 windows
+14:09:15 d2ffresh dtcatgard_Sf #5: 288000 windows
+14:09:28 d2ffresh dtcatgard_Sf #6: 288000 windows
+14:09:41 d2ffresh dtcatgard_Sf #7: 288000 windows
+14:09:54 d2ffresh dtcatgard_Sf #8: 288000 windows
+14:10:06 d2ffresh dtcatgard_Sf #9: 288000 windows
+14:10:19 d2ffresh dtcatgard_S #0: 288000 windows
+14:10:32 d2ffresh dtcatgard_S #1: 288000 windows
+14:10:45 d2ffresh dtcatgard_S #2: 288000 windows
+14:10:58 d2ffresh dtcatgard_S #3: 288000 windows
+14:11:11 d2ffresh dtcatgard_S #4: 288000 windows
+14:11:23 d2ffresh dtcatgard_S #5: 288000 windows
+14:11:36 d2ffresh dtcatgard_S #6: 288000 windows
+14:11:49 d2ffresh dtcatgard_S #7: 288000 windows
+14:12:02 d2ffresh dtcatgard_S #8: 288000 windows
+14:12:15 d2ffresh dtcatgard_S #9: 288000 windows
+14:12:27 d2ffresh lowo_S #0: 288000 windows
+14:12:40 d2ffresh lowo_S #1: 288000 windows
+14:12:53 d2ffresh lowo_S #2: 288000 windows
+14:13:06 d2ffresh lowo_S #3: 288000 windows
+14:13:19 d2ffresh lowo_S #4: 288000 windows
+14:13:34 d2ffresh hgb_S #0: 288000 windows
+14:13:49 d2ffresh hgb_S #1: 288000 windows
+14:14:05 d2ffresh hgb_S #2: 288000 windows
+14:14:19 d2ffresh hgb_S #3: 288000 windows
+14:14:34 d2ffresh hgb_S #4: 288000 windows
+14:14:46 d2ffresh ae_S #0: 288000 windows
+14:14:57 d2ffresh ae_S #1: 288000 windows
+14:15:08 d2ffresh ae_S #2: 288000 windows
+14:15:18 d2ffresh ae_S #3: 288000 windows
+14:15:30 d2ffresh ae_S #4: 288000 windows
+14:15:43 d2ffresh dtcatgard_noSf #0: 288000 windows
+14:15:54 d2ffresh dtcatgard_noSf #1: 288000 windows
+14:16:05 d2ffresh dtcatgard_noSf #2: 288000 windows
+14:16:16 d2ffresh dtcatgard_noSf #3: 288000 windows
+14:16:27 d2ffresh dtcatgard_noSf #4: 288000 windows
+14:16:39 d2ffresh dtcatgard_noSf #5: 288000 windows
+14:16:50 d2ffresh dtcatgard_noSf #6: 288000 windows
+14:17:01 d2ffresh dtcatgard_noSf #7: 288000 windows
+14:17:12 d2ffresh dtcatgard_noSf #8: 288000 windows
+14:17:23 d2ffresh dtcatgard_noSf #9: 288000 windows
+14:17:34 d2ffresh dtcatgard_noS #0: 288000 windows
+14:17:46 d2ffresh dtcatgard_noS #1: 288000 windows
+14:17:57 d2ffresh dtcatgard_noS #2: 288000 windows
+14:18:08 d2ffresh dtcatgard_noS #3: 288000 windows
+14:18:19 d2ffresh dtcatgard_noS #4: 288000 windows
+14:18:30 d2ffresh dtcatgard_noS #5: 288000 windows
+14:18:41 d2ffresh dtcatgard_noS #6: 288000 windows
+14:18:53 d2ffresh dtcatgard_noS #7: 288000 windows
+14:19:04 d2ffresh dtcatgard_noS #8: 288000 windows
+14:19:15 d2ffresh dtcatgard_noS #9: 288000 windows
+14:19:26 d2ffresh lowo_noS #0: 288000 windows
+14:19:37 d2ffresh lowo_noS #1: 288000 windows
+14:19:49 d2ffresh lowo_noS #2: 288000 windows
+14:20:00 d2ffresh lowo_noS #3: 288000 windows
+14:20:11 d2ffresh lowo_noS #4: 288000 windows
+14:20:25 d2ffresh hgb_noS #0: 288000 windows
+14:20:38 d2ffresh hgb_noS #1: 288000 windows
+14:20:52 d2ffresh hgb_noS #2: 288000 windows
+14:21:05 d2ffresh hgb_noS #3: 288000 windows
+14:21:19 d2ffresh hgb_noS #4: 288000 windows
+14:21:30 d2ffresh article #0: 288000 windows
+14:21:41 d2ffresh article #1: 288000 windows
+14:21:52 d2ffresh article #2: 288000 windows
+14:22:03 d2ffresh article #3: 288000 windows
+14:22:14 d2ffresh article #4: 288000 windows
+14:22:26 d2ffresh article #5: 288000 windows
+14:22:37 d2ffresh article #6: 288000 windows
+14:22:48 d2ffresh article #7: 288000 windows
+14:22:59 d2ffresh article #8: 288000 windows
+14:23:10 d2ffresh article #9: 288000 windows
+rule_s: 288000 windows, called attack 0.4312
+rule_refl: 288000 windows, called attack 0.0501
+binding: 288000 windows, called attack 0.0583
+# Статья Д2, серия с флеш-толпами в обучении: итоги
+
+`d2ffresh`: прогонов 24, окон 288000, окон флеш-толп 28824; бутстреп 10000 повторов (прогоны, затем seed). Новые модели — `dtcatgard_Sf`, `dtcatgard_noSf` (обучены с флеш-толпами).
+
+## F1 (главная): флеш-толпы обеих форм, «не хуже» на 10 п. п.
+
+Доля окон с тревогой: с S 61.0 %, без S 30.7 %; разность 30.3 п. п., верхняя граница одностороннего 95 % интервала 40.4 п. п. (граница +10.0): **не подтверждена**.
+
+## F2: сохранение выигрыша, с S минус без S (обе обучены с флеш-толпами), FPR 1 %
+
+| Вид | Прогонов | Разность, п. п. | 95 % интервал | p | p по Холму | Подтверждён |
+|---|---|---|---|---|---|---|
+| slow_http | 24 | 47.1 | [33.9; 60.1] | 0.0001 | 0.0004 | да |
+| http_flood | 24 | 5.6 | [0.4; 14.2] | 0.0107 | 0.0107 | да |
+| slow_post | 24 | 30.8 | [17.9; 44.6] | 0.0001 | 0.0004 | да |
+| slow_read | 24 | 65.3 | [53.6; 76.6] | 0.0001 | 0.0004 | да |
+
+**F2**: подтверждена (подтверждена, если подтверждены все четыре вида).
+
+## Описательно: тревоги на флеш-толпах и доля найденных окон, FPR 1 %
+
+| Модель | флеш-толпа со всех | с половины | обе | slow_http | http_flood | slow_post | slow_read | reflection_np | pulse_feint |
+|---|---|---|---|---|---|---|---|---|---|
+| dtcatgard_Sf | 61.1 | 60.9 | 61.0 | 100.0 | 99.5 | 100.0 | 93.1 | 100.0 | 77.9 |
+| dtcatgard_noSf | 24.7 | 36.8 | 30.7 | 52.9 | 93.9 | 69.1 | 27.9 | 37.7 | 76.8 |
+| dtcatgard_S | 86.0 | 81.1 | 83.6 | 100.0 | 99.9 | 100.0 | 94.5 | 100.0 | 75.5 |
+| dtcatgard_noS | 22.6 | 34.6 | 28.6 | 49.7 | 90.7 | 63.9 | 24.6 | 30.6 | 74.6 |
+| lowo_S | 4.6 | 3.6 | 4.1 | 3.1 | 20.2 | 4.6 | 2.3 | 100.0 | 36.3 |
+| lowo_noS | 0.6 | 1.0 | 0.8 | 7.4 | 24.8 | 9.6 | 5.6 | 13.2 | 38.3 |
+| hgb_S | 16.9 | 31.6 | 24.2 | 13.8 | 88.7 | 19.9 | 10.1 | 41.2 | 66.4 |
+| hgb_noS | 16.5 | 32.4 | 24.5 | 13.7 | 89.0 | 18.7 | 10.1 | 40.6 | 66.5 |
+| ae_S | 0.0 | 0.1 | 0.0 | 2.5 | 1.8 | 4.7 | 14.9 | 0.6 | 51.4 |
+| article | 18.9 | 17.2 | 18.1 | 7.0 | 66.3 | 8.6 | 6.3 | 15.3 | 71.0 |
+| rule_s | 27.4 | 19.1 | 23.3 | 98.5 | 44.0 | 99.3 | 98.9 | 14.9 | 16.3 |
+| rule_refl | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 99.9 | 0.0 |
+| binding | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 99.6 | 0.0 |
+
+| Модель | macro-F1 | TPR 1 % | FPR 1 % | TPR 0,1 % | FPR 0,1 % | тревог в час |
+|---|---|---|---|---|---|---|
+| dtcatgard_Sf | 36.8 | 96.0 | 12.2 | 84.7 | 5.4 | 24.6 |
+| dtcatgard_noSf | 29.4 | 56.5 | 7.4 | 21.6 | 0.7 | 48.1 |
+| dtcatgard_S | 35.8 | 96.0 | 16.1 | 84.3 | 9.1 | 24.1 |
+| dtcatgard_noS | 28.4 | 52.5 | 6.8 | 15.9 | 0.6 | 41.4 |
+| lowo_S | 19.6 | 19.6 | 1.9 | 12.1 | 0.0 | 5.8 |
+| lowo_noS | 16.6 | 13.5 | 1.1 | 4.0 | 0.1 | 10.1 |
+| hgb_S | 23.2 | 31.5 | 5.1 | 5.2 | 0.3 | 40.2 |
+| hgb_noS | 23.1 | 31.2 | 5.1 | 5.2 | 0.3 | 39.6 |
+| ae_S | 18.4 | 10.9 | 1.0 | 0.0 | 0.1 | 7.5 |
+| article | 20.7 | 21.8 | 3.9 | 8.7 | 0.5 | 25.2 |
+| rule_s | — | 74.3 | 17.6 | 74.3 | 17.6 | 33.8 |
+| rule_refl | — | 11.1 | 0.0 | 11.1 | 0.0 | 0.0 |
+| binding | — | 11.1 | 1.5 | 11.1 | 1.5 | 5.7 |
+
+Такты со всей группой «Сервис» у всех хостов: от 99.8 % по 24 прогонам.
+
+=== d2f open done 08.11 14:30:15
+=== 08.11 14:30:15 службы видеокарты запущены снова: active active active 

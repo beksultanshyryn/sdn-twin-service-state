@@ -1,0 +1,335 @@
+{
+ "created": "2026-11-18 05:04:14 +0500",
+ "protocol": "docs/article_d2/protocol_o1.md (main repository, declared 14.11.2026, sha256 77c42d36d62422086a7243c945995ddab4799a6d00a8906c267250d70b5fffe3)",
+ "dev_set": {
+  "dir": "data/d2xdev_AP_fig3_1",
+  "fingerprint": "02d935289fb6e6ca8ef2a78cba4bc1303a7e760ad15925c8d14c363900ff09f8",
+  "ticks_sha256": "896d0fa25cd15cf46b156ab8034f03f9b4674d92f187bccf7f01a032d0262588"
+ },
+ "val_runs": [
+  "r2304",
+  "r2307",
+  "r2308",
+  "r2309",
+  "r2316",
+  "r2320",
+  "r2323",
+  "r2324"
+ ],
+ "val_windows": 124845,
+ "val_normal_windows": 76783,
+ "flood": {
+  "number": 6,
+  "feature": "svc_done_rate",
+  "table": [
+   {
+    "number": 1,
+    "feature": "svc_established",
+    "threshold_q99": 724.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 2,
+    "feature": "svc_reading",
+    "threshold_q99": 103.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 3,
+    "feature": "svc_reading_long",
+    "threshold_q99": 97.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 4,
+    "feature": "svc_busy",
+    "threshold_q99": 256.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 5,
+    "feature": "svc_accept_queue",
+    "threshold_q99": 512.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 6,
+    "feature": "svc_done_rate",
+    "threshold_q99": 302.0,
+    "share": 0.7979608822305452,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 7,
+    "feature": "svc_p95_ms",
+    "threshold_q99": 15763.91015625,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 8,
+    "feature": "svc_last_recv_ms",
+    "threshold_q99": 15589.179999999993,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 9,
+    "feature": "svc_bytes_recv",
+    "threshold_q99": 3706.0,
+    "share": 0.022263836870578445,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 10,
+    "feature": "svc_half_open",
+    "threshold_q99": 480.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 11,
+    "feature": "tcp_retrans",
+    "threshold_q99": 23.0,
+    "share": 0.0014565126924677486,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 12,
+    "feature": "tcp_timeouts",
+    "threshold_q99": 24.0,
+    "share": 0.0014565126924677486,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 13,
+    "feature": "udp_noports",
+    "threshold_q99": 0.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   },
+   {
+    "number": 14,
+    "feature": "icmp_unreach",
+    "threshold_q99": 0.0,
+    "share": 0.0,
+    "flood_windows": 4806,
+    "normal_windows": 76783
+   }
+  ],
+  "rule": "largest share of the HTTP-flood windows of validation above the feature's 0.99 quantile of the normal windows of validation; ties to the smaller number"
+ },
+ "AP": {
+  "n2": {
+   "numbers": [
+    2
+   ],
+   "features": [
+    "svc_reading"
+   ],
+   "0.01": {
+    "threshold": 103.0,
+    "val_fpr": 0.009845929437505698
+   },
+   "0.001": {
+    "threshold": 232.0,
+    "val_fpr": 0.0009377075654767331
+   }
+  },
+  "n3": {
+   "numbers": [
+    3
+   ],
+   "features": [
+    "svc_reading_long"
+   ],
+   "0.01": {
+    "threshold": 97.0,
+    "val_fpr": 0.008204941197921416
+   },
+   "0.001": {
+    "threshold": 225.0,
+    "val_fpr": 0.0009377075654767331
+   }
+  },
+  "n8": {
+   "numbers": [
+    8
+   ],
+   "features": [
+    "svc_last_recv_ms"
+   ],
+   "0.01": {
+    "threshold": 15589.179999999993,
+    "val_fpr": 0.01000221403175182
+   },
+   "0.001": {
+    "threshold": 53476.04199999955,
+    "val_fpr": 0.0010028261464126173
+   }
+  },
+  "n4_and_n8": {
+   "numbers": [
+    4,
+    8
+   ],
+   "features": [
+    "svc_busy",
+    "svc_last_recv_ms"
+   ],
+   "0.01": {
+    "threshold": [
+     256.0,
+     15589.179999999993
+    ],
+    "val_fpr": 2.6047432374353697e-05
+   },
+   "0.001": {
+    "threshold": [
+     256.0,
+     53476.04199999955
+    ],
+    "val_fpr": 2.6047432374353697e-05
+   }
+  },
+  "flood": {
+   "numbers": [
+    6
+   ],
+   "features": [
+    "svc_done_rate"
+   ],
+   "0.01": {
+    "threshold": 302.0,
+    "val_fpr": 0.00975476342419546
+   },
+   "0.001": {
+    "threshold": 486.52599999995437,
+    "val_fpr": 0.0010028261464126173
+   }
+  },
+  "R": {
+   "members": [
+    "n2",
+    "n8",
+    "flood"
+   ],
+   "0.01": {
+    "val_fpr": 0.02823541669379941
+   },
+   "0.001": {
+    "val_fpr": 0.002839170128804553
+   }
+  }
+ },
+ "AE": "AP",
+ "NG": "AP",
+ "B": {
+  "n2": {
+   "numbers": [
+    2
+   ],
+   "source": "p01b -> thresholds.d2rdevu.rules.n2",
+   "0.01": {
+    "threshold": 1.0,
+    "val_fpr": 0.005665292111878128
+   },
+   "0.001": {
+    "threshold": 8.0,
+    "val_fpr": 0.0009872492956355986
+   }
+  },
+  "n3": {
+   "numbers": [
+    3
+   ],
+   "source": "p01b -> thresholds.d2rdevu.rules.n3",
+   "0.01": {
+    "threshold": 0.0,
+    "val_fpr": 0.004488187182466453
+   },
+   "0.001": {
+    "threshold": 8.0,
+    "val_fpr": 0.0005088130985198855
+   }
+  },
+  "n8": {
+   "numbers": [
+    8
+   ],
+   "source": "p01b -> thresholds.d2rdevu.rules.n8",
+   "0.01": {
+    "threshold": 1790.0,
+    "val_fpr": 0.00997881211127059
+   },
+   "0.001": {
+    "threshold": 2951.3219999999856,
+    "val_fpr": 0.001002437746337685
+   }
+  },
+  "n4_and_n8": {
+   "numbers": [
+    4,
+    8
+   ],
+   "source": "p01b -> thresholds.d2rdevu.rules.n4_and_n8",
+   "0.01": {
+    "threshold": [
+     256.0,
+     1790.0
+    ],
+    "val_fpr": 0.0
+   },
+   "0.001": {
+    "threshold": [
+     256.0,
+     2951.3219999999856
+    ],
+    "val_fpr": 0.0
+   }
+  },
+  "flood": {
+   "numbers": [
+    6
+   ],
+   "features": [
+    "svc_done_rate"
+   ],
+   "source": "quantiles on the normal windows of the 14 validation runs of d2rdevu",
+   "val_normal_windows": 131679,
+   "dataset_fingerprint_meta": "5ac060058543a31344fd8243cb4ce78d30a5befacace9ee9d15c480affa3a93d",
+   "0.01": {
+    "threshold": 321.0
+   },
+   "0.001": {
+    "threshold": 373.0
+   }
+  }
+ },
+ "p01b": {
+  "file": "results/article_d2/posthoc/p01b/summary.json",
+  "sha256": "accd8afa4b7011dcfd9a70aad3991e00db5e657ae2229e5b2d2a6ac5a07bc278"
+ },
+ "old_union": {
+  "dir": "data/d2rdevu_fig3_1",
+  "ticks_sha256": "6b11eabdb88fa21bbdc9a681001defdb47447035c3b4048f5bc9e0c37479e171"
+ }
+}

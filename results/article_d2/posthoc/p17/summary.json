@@ -1,0 +1,1751 @@
+{
+ "series": "d2rfresh",
+ "pos_kind": "DDoS:mimic_flood",
+ "neg_shape": "flash_sessions",
+ "n_boot": 10000,
+ "runs": 96,
+ "runs_with_attack": 96,
+ "runs_with_crowd": 96,
+ "dev_substitute": false,
+ "rows": [
+  {
+   "group": "service",
+   "feature": "svc_established",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.47523101469516077,
+   "lo": 0.3985236930899852,
+   "hi": 0.552792938928375,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "svc_reading",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.49848757244459596,
+   "lo": 0.495047951120188,
+   "hi": 0.500495089627626,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "svc_reading_long",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.49905465646736397,
+   "lo": 0.49716372341532805,
+   "hi": 0.5,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "svc_busy",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.48549892424852337,
+   "lo": 0.4164011164601993,
+   "hi": 0.5552664620184414,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "svc_accept_queue",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.47339201954448507,
+   "lo": 0.39563694144199907,
+   "hi": 0.5505999483033167,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "svc_done_rate",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.0003199357851054862,
+   "lo": 0.00020484166979218364,
+   "hi": 0.0004569272422773043,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "svc_p95_ms",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.9036794556737819,
+   "lo": 0.8943741583253818,
+   "hi": 0.9129010157337188,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "svc_last_recv_ms",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.9435192100192545,
+   "lo": 0.9273774273776796,
+   "hi": 0.9571648267944766,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "svc_bytes_recv",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.17678756271814167,
+   "lo": 0.11424310547478236,
+   "hi": 0.24443410155458734,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "svc_half_open",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.8053594169710242,
+   "lo": 0.7727764916704322,
+   "hi": 0.8336449657702437,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "tcp_retrans",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.49201738676923584,
+   "lo": 0.4777022165477052,
+   "hi": 0.5051949607387007,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "tcp_timeouts",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5812665371887892,
+   "lo": 0.5679180389195588,
+   "hi": 0.5934421586547299,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "udp_noports",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5,
+   "lo": 0.5,
+   "hi": 0.5,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "service",
+   "feature": "icmp_unreach",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5,
+   "lo": 0.5,
+   "hi": 0.5,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "host",
+   "feature": "src_entropy",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.6649687187662612,
+   "lo": 0.6302546230101836,
+   "hi": 0.6984950115942278,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "host",
+   "feature": "dst_entropy",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.682543295894255,
+   "lo": 0.6503223222449243,
+   "hi": 0.7142380238162365,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "host",
+   "feature": "new_flow_share",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.31685552175643694,
+   "lo": 0.2817339045112185,
+   "hi": 0.3532304004819222,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "host",
+   "feature": "failed_handshake_share",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5074032882274779,
+   "lo": 0.49334183910341756,
+   "hi": 0.5199594772420408,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "host",
+   "feature": "packet_in_rate",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "host",
+   "feature": "flow_mod_rate",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "host",
+   "feature": "cpu_util",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "host",
+   "feature": "mem_util",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "host",
+   "feature": "queue_occupancy",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "host",
+   "feature": "buffer_overflows",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "host",
+   "feature": "tcam_util",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "host",
+   "feature": "degree",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5,
+   "lo": 0.5,
+   "hi": 0.5,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "host",
+   "feature": "betweenness",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5,
+   "lo": 0.5,
+   "hi": 0.5,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "host",
+   "feature": "rule_age",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "host",
+   "feature": "priority_conflicts",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "host",
+   "feature": "version_divergence",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "switch",
+   "feature": "src_entropy",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.3947324809096591,
+   "lo": 0.3266807022782845,
+   "hi": 0.4666167621059723,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "switch",
+   "feature": "dst_entropy",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.4586282188068171,
+   "lo": 0.38345459704870993,
+   "hi": 0.5338387598089561,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "switch",
+   "feature": "new_flow_share",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.3541598034985378,
+   "lo": 0.32222782027356284,
+   "hi": 0.38554732735408337,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "switch",
+   "feature": "failed_handshake_share",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5073508045043615,
+   "lo": 0.49329985889284955,
+   "hi": 0.5199164312824219,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "switch",
+   "feature": "packet_in_rate",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "switch",
+   "feature": "flow_mod_rate",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "switch",
+   "feature": "cpu_util",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "switch",
+   "feature": "mem_util",
+   "pos_values": 0,
+   "neg_values": 0,
+   "pos_runs": 0,
+   "neg_runs": 0,
+   "value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "group": "switch",
+   "feature": "queue_occupancy",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5664247393995043,
+   "lo": 0.5525567161254737,
+   "hi": 0.5803532373505693,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "switch",
+   "feature": "buffer_overflows",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5,
+   "lo": 0.5,
+   "hi": 0.5,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "switch",
+   "feature": "tcam_util",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5101916315478371,
+   "lo": 0.4610218388501729,
+   "hi": 0.5590193154257008,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "switch",
+   "feature": "degree",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5208615280818115,
+   "lo": 0.45832367125461815,
+   "hi": 0.5834013011164857,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "switch",
+   "feature": "betweenness",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5208615280818115,
+   "lo": 0.45832367125461815,
+   "hi": 0.5834013011164857,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "switch",
+   "feature": "rule_age",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5086985414552401,
+   "lo": 0.4512545327636428,
+   "hi": 0.5654676432615259,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "switch",
+   "feature": "priority_conflicts",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5,
+   "lo": 0.5,
+   "hi": 0.5,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "switch",
+   "feature": "version_divergence",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5,
+   "lo": 0.5,
+   "hi": 0.5,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_sw_host",
+   "feature": "flow_duration",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.3578038299995402,
+   "lo": 0.2906754467970704,
+   "hi": 0.4262787242445672,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_sw_host",
+   "feature": "packets_per_flow",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.3439257117831024,
+   "lo": 0.2753123457619893,
+   "hi": 0.4134395899304527,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_sw_host",
+   "feature": "bytes_per_flow",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.25833490783148394,
+   "lo": 0.21234639195547036,
+   "hi": 0.3000633442900878,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_sw_host",
+   "feature": "packet_rate",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.7022243039834274,
+   "lo": 0.6699160055545127,
+   "hi": 0.7381419998466019,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_sw_host",
+   "feature": "byte_rate",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.48967308415945626,
+   "lo": 0.46491611115680104,
+   "hi": 0.5143648304320514,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_sw_host",
+   "feature": "iat_mean",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.2977756948127588,
+   "lo": 0.26185800442221563,
+   "hi": 0.33008399287316414,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_sw_host",
+   "feature": "iat_var",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.2977756964680028,
+   "lo": 0.2618580019474355,
+   "hi": 0.33008399514889636,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_sw_host",
+   "feature": "path_stretch",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5,
+   "lo": 0.5,
+   "hi": 0.5,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_sw_host",
+   "feature": "delay_residual",
+   "pos_values": 57602,
+   "neg_values": 57631,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.9486597096556064,
+   "lo": 0.9249959145479524,
+   "hi": 0.968184813622077,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_host_sw",
+   "feature": "flow_duration",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.35424305760497327,
+   "lo": 0.28602809021318204,
+   "hi": 0.4228027132460061,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_host_sw",
+   "feature": "packets_per_flow",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.3529764643244806,
+   "lo": 0.2830472779250355,
+   "hi": 0.42361624253400065,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_host_sw",
+   "feature": "bytes_per_flow",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.6447675844207134,
+   "lo": 0.6002241923897613,
+   "hi": 0.6878966410252554,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_host_sw",
+   "feature": "packet_rate",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.7525199226396997,
+   "lo": 0.7216441979764838,
+   "hi": 0.7857647051803268,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_host_sw",
+   "feature": "byte_rate",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.8808165284810624,
+   "lo": 0.851861184844886,
+   "hi": 0.9078636242144221,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_host_sw",
+   "feature": "iat_mean",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.2474800803698348,
+   "lo": 0.21423529504919234,
+   "hi": 0.2783558053667276,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_host_sw",
+   "feature": "iat_var",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.24748007811268394,
+   "lo": 0.21423529774298875,
+   "hi": 0.2783558081420577,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_host_sw",
+   "feature": "path_stretch",
+   "pos_values": 57636,
+   "neg_values": 57651,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.5,
+   "lo": 0.5,
+   "hi": 0.5,
+   "replicates_finite": 10000
+  },
+  {
+   "group": "edge_host_sw",
+   "feature": "delay_residual",
+   "pos_values": 57602,
+   "neg_values": 57631,
+   "pos_runs": 96,
+   "neg_runs": 96,
+   "value": 0.9486597096556064,
+   "lo": 0.9249959145479524,
+   "hi": 0.968184813622077,
+   "replicates_finite": 10000
+  }
+ ],
+ "episodes": [
+  {
+   "run": "r2201",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2202",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2203",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2204",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2205",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2206",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2207",
+   "attack_victims": [
+    "h3"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2208",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2209",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2210",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2211",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2212",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2213",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2214",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2215",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2216",
+   "attack_victims": [
+    "h3"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2217",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2218",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h4"
+   ]
+  },
+  {
+   "run": "r2219",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2220",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h4"
+   ]
+  },
+  {
+   "run": "r2221",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2222",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2223",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2224",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2225",
+   "attack_victims": [
+    "h3"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2226",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2227",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2228",
+   "attack_victims": [
+    "h3"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2229",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h4"
+   ]
+  },
+  {
+   "run": "r2230",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2231",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2232",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2233",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2234",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2235",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2236",
+   "attack_victims": [
+    "h3"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2237",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2238",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2239",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2240",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2241",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2242",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h4"
+   ]
+  },
+  {
+   "run": "r2243",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h4"
+   ]
+  },
+  {
+   "run": "r2244",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2245",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2246",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2247",
+   "attack_victims": [
+    "h3"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2248",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2249",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2250",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2251",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2252",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h4"
+   ]
+  },
+  {
+   "run": "r2253",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2254",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2255",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2256",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2257",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2258",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2259",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h4"
+   ]
+  },
+  {
+   "run": "r2260",
+   "attack_victims": [
+    "h3"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2261",
+   "attack_victims": [
+    "h3"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2262",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h4"
+   ]
+  },
+  {
+   "run": "r2263",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2264",
+   "attack_victims": [
+    "h3"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2265",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2266",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2267",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2268",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2269",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2270",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2271",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2272",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2273",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2274",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h1"
+   ]
+  },
+  {
+   "run": "r2275",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2276",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2277",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2278",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2279",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2280",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2281",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2282",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2283",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h4"
+   ]
+  },
+  {
+   "run": "r2284",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2285",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2286",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2287",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2288",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2289",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2290",
+   "attack_victims": [
+    "h4"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2291",
+   "attack_victims": [
+    "h5"
+   ],
+   "crowd_servers": [
+    "h5"
+   ]
+  },
+  {
+   "run": "r2292",
+   "attack_victims": [
+    "h1"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  },
+  {
+   "run": "r2293",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2294",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h3"
+   ]
+  },
+  {
+   "run": "r2295",
+   "attack_victims": [
+    "h6"
+   ],
+   "crowd_servers": [
+    "h2"
+   ]
+  },
+  {
+   "run": "r2296",
+   "attack_victims": [
+    "h2"
+   ],
+   "crowd_servers": [
+    "h6"
+   ]
+  }
+ ],
+ "meta": {
+  "item": "p17",
+  "plan": "docs/article_d2/protocol_posthoc.md (main repository, declared 13.11.2026)",
+  "script": "scripts/d2p_17_feature_auc.py",
+  "argv": [],
+  "mode": "main",
+  "rng_seed": 20262813,
+  "n_boot": 10000,
+  "code": {
+   "commit": "4271682107f49443d9f8a30646503eca4c5b77a3",
+   "describe": "d2posthoc1",
+   "tags_at_head": [
+    "d2posthoc1"
+   ],
+   "dirty": []
+  },
+  "time": "2026-11-13 17:28:38 +0500",
+  "inputs": {
+   "data/d2rfresh_fig3_1/meta.json": "849fed7241569abee8caec76a29cdacdb16daac37c8e2c49b32daa2b6f792193",
+   "data/d2rfresh_fig3_1/ticks.npz": "bb67820fbb477ce46b2575695e7fc96f2226f821e9c991ff05ed5da6f73da442",
+   "results/article_d2/random/freeze/manifest.json": "94079e8556e0993eaee5a9cd765c37aca1376d2c4e3694dad0444274b13fb685",
+   "runs/article_d2/replay/d2rfresh/r2201/scenario.jsonl": "0518e0822eeb5bb83ef02bd355e452f91454f61ea88bb1b8f09bfaf2c3109375",
+   "runs/article_d2/replay/d2rfresh/r2202/scenario.jsonl": "8659fc6f3d0b8ee450a68861e192dedf67db48d7ed73d51a3e516c7138ded054",
+   "runs/article_d2/replay/d2rfresh/r2203/scenario.jsonl": "c98f33da655f3033e4ba40dfc3ddd8476440324f7c01efe69842d7983327c7f4",
+   "runs/article_d2/replay/d2rfresh/r2204/scenario.jsonl": "169f7512d86ea990860c51c43a3d8d9f2e1cab0940ab237d97cd32a3be499b62",
+   "runs/article_d2/replay/d2rfresh/r2205/scenario.jsonl": "ec881dd92d7c6392450b88d9528bb1e32ca88b181b3ab0da44280348f8b2e1d7",
+   "runs/article_d2/replay/d2rfresh/r2206/scenario.jsonl": "6dd9087d0e68bccbd5c36b6c62bd83836862eae4aa18d93f77ad8e74202ec0ea",
+   "runs/article_d2/replay/d2rfresh/r2207/scenario.jsonl": "9bf04c61702d335327cddfad887b43e2951d04e529f8cbb0dda753efd19764e2",
+   "runs/article_d2/replay/d2rfresh/r2208/scenario.jsonl": "11c0e4991fa16e782e5ce2d317c9feb0ffbe109fb78c987ea4f56fe8804038bf",
+   "runs/article_d2/replay/d2rfresh/r2209/scenario.jsonl": "d5fa08f545fdf77fea4ddfab489efe95a019e9ecd87a4f5e146e32f72214ee93",
+   "runs/article_d2/replay/d2rfresh/r2210/scenario.jsonl": "825d40995f09e264fcffbbc5c25bdab27b446ce5e7e27813972a7fe2ec9b9bf2",
+   "runs/article_d2/replay/d2rfresh/r2211/scenario.jsonl": "7325f9ab6ae2ad52985002fa0d4c0084b07c541a998d1ccc7263b70cd66fb627",
+   "runs/article_d2/replay/d2rfresh/r2212/scenario.jsonl": "9b9cfd4e7a4b207bf7d2eb5790d1afd2f2197dc85a97a24853e8055f6150b4de",
+   "runs/article_d2/replay/d2rfresh/r2213/scenario.jsonl": "d9c5575cc4fc672d5b08271e0708b6d38813bff4924e4d4a74176b0cb90be1ca",
+   "runs/article_d2/replay/d2rfresh/r2214/scenario.jsonl": "c4a3d60ceff916dc8e7fc78baa11f6d68fd4921be71f1512b5f9f5027dbfe005",
+   "runs/article_d2/replay/d2rfresh/r2215/scenario.jsonl": "0d87cef70fdaccdcbbb19624b5dc64d89e573586923cc0dc23f8649a830ce5b6",
+   "runs/article_d2/replay/d2rfresh/r2216/scenario.jsonl": "668015cdc71b273bdc1844c639d4a94c1717202e1b98992f7fff4065fe5479cd",
+   "runs/article_d2/replay/d2rfresh/r2217/scenario.jsonl": "3d91a75335580e0e6c8146b8049139afae15d5dd362acd3341bb123da39a4b77",
+   "runs/article_d2/replay/d2rfresh/r2218/scenario.jsonl": "52bc9960f016a11858ae352accae4b8966e3dea6dc62e7a199e90e58bc1a89c0",
+   "runs/article_d2/replay/d2rfresh/r2219/scenario.jsonl": "b03725f3c06f36d7368f608ddcd927dc65df37681475089dd379e40ae4810273",
+   "runs/article_d2/replay/d2rfresh/r2220/scenario.jsonl": "0c0bbf6afc640897edcfd32bb438d97513d6ae63a29474126bcd5b4637909e40",
+   "runs/article_d2/replay/d2rfresh/r2221/scenario.jsonl": "d7c6e4e06c0c0371e61c59bd9a07c9132ddbcbffd6282e7c7b7630c1c92e6b9a",
+   "runs/article_d2/replay/d2rfresh/r2222/scenario.jsonl": "4d2a3f89aa1ce26dd70b2b646c582a0b8c7badb03aaed66657c2cb8b500270b8",
+   "runs/article_d2/replay/d2rfresh/r2223/scenario.jsonl": "1414bdb91e91fd59e970d01ed439e0a7ca7b4ef38e74211e3afa9015f5c680dc",
+   "runs/article_d2/replay/d2rfresh/r2224/scenario.jsonl": "b7144a75cab40eba34ea9fe7c7838179431cfdd6c7ff3063337447ee5027fac8",
+   "runs/article_d2/replay/d2rfresh/r2225/scenario.jsonl": "5dd3faefcfbbbc78722d93aba05f149969a638f326411031675994cca27c281d",
+   "runs/article_d2/replay/d2rfresh/r2226/scenario.jsonl": "eaca83d2c4ad4d0bb752fc9feb8be60bbd10374b48da4c2b8264ed30fc52c1e6",
+   "runs/article_d2/replay/d2rfresh/r2227/scenario.jsonl": "6157c35f2065b4189cad913ad1c71f0b0a254a47462290a3dccc091cf99d3069",
+   "runs/article_d2/replay/d2rfresh/r2228/scenario.jsonl": "97a1e80b97743c0557e78f8b6b3111106e5e86e1b747d6d2bb07a840557f8fb6",
+   "runs/article_d2/replay/d2rfresh/r2229/scenario.jsonl": "b82b12e047b4f5cfe400c3936b2cc2d45dc84a39a3996f085ac506604118913d",
+   "runs/article_d2/replay/d2rfresh/r2230/scenario.jsonl": "9801280ebcb7b15f7a357d6470912cef8ff13815b3e8891c7eead30b32d9132f",
+   "runs/article_d2/replay/d2rfresh/r2231/scenario.jsonl": "a8b106a1236d51560f622abc04b2256c2be245d09c4e8adf783ad79e6c8f7f13",
+   "runs/article_d2/replay/d2rfresh/r2232/scenario.jsonl": "5f57c7430a81838151a7aeada673dd1650c3f4d2235fb85b6d8c2b637efffb52",
+   "runs/article_d2/replay/d2rfresh/r2233/scenario.jsonl": "addf3a3322b496f4f116455d6cbbbe486f35096915de150fed94c9056c4a017f",
+   "runs/article_d2/replay/d2rfresh/r2234/scenario.jsonl": "80fdb6777f52060f6f8166217d71350d29a0587ed6ff666fae815507644a15b8",
+   "runs/article_d2/replay/d2rfresh/r2235/scenario.jsonl": "9c1e6334f8441bde823498838a1a501120bc6e77915895ba3ecb8c5820733ee0",
+   "runs/article_d2/replay/d2rfresh/r2236/scenario.jsonl": "bafe5c34e84c5ca628a29b5d76cf4a9b4ea374fb3f641464697172898250f192",
+   "runs/article_d2/replay/d2rfresh/r2237/scenario.jsonl": "632a113fb376fd4a6384cf59a4e21ac7c60db5e036b4be33d32a818b7a912a75",
+   "runs/article_d2/replay/d2rfresh/r2238/scenario.jsonl": "7a5e38a338be6cfd9fc3b4de275b03ba519fea65171860c0700aceccf9bfdcb2",
+   "runs/article_d2/replay/d2rfresh/r2239/scenario.jsonl": "5e752ece18e4bf88389dd83ea871d42c1bc319daadb1a5c518b91f2e51d96a04",
+   "runs/article_d2/replay/d2rfresh/r2240/scenario.jsonl": "d5e5ac60adeac8532d36de414bf2bf86aaf2a5c7c3f22bc5a90432f578902423",
+   "runs/article_d2/replay/d2rfresh/r2241/scenario.jsonl": "9c405e4d31e73a44cbed0142b0b6d4e886264612e629d10bc8ec1f5d8182177c",
+   "runs/article_d2/replay/d2rfresh/r2242/scenario.jsonl": "14971514f0d3b6661c915b2c55ed883b7e772178cecf31e3f76411f8020c8b50",
+   "runs/article_d2/replay/d2rfresh/r2243/scenario.jsonl": "3c6cff16cd9200417b58af5be525c2a4abb6474e0283f123cf6fe95750fccec3",
+   "runs/article_d2/replay/d2rfresh/r2244/scenario.jsonl": "c5d00c60bbcc12b70db1a649e6a6789dd829ca9b4f45e3c4f8f4ecf3c674d1c6",
+   "runs/article_d2/replay/d2rfresh/r2245/scenario.jsonl": "94b237afcb8e657b7731425948b793693179b2631bb57d621b259106d37d4e8d",
+   "runs/article_d2/replay/d2rfresh/r2246/scenario.jsonl": "d4144565842c5c8e01fbd5f004b9b2d05fdd2336eb7cdfd2a4f411dc7a92cca4",
+   "runs/article_d2/replay/d2rfresh/r2247/scenario.jsonl": "302c4aa9eee2fe720a45d277b3af4df85b1728d61a03405192af9dc802f747c3",
+   "runs/article_d2/replay/d2rfresh/r2248/scenario.jsonl": "461937e9d87b97ae26f0483e7f684e7a1a70b1c35c5e9fc579fe130275a0654c",
+   "runs/article_d2/replay/d2rfresh/r2249/scenario.jsonl": "e00533067233bde8d41ea2cccacce1b2bc40ff1e6e1ce2a08369b796b4d6a05c",
+   "runs/article_d2/replay/d2rfresh/r2250/scenario.jsonl": "c5fb15a402885b4cdc3213495b638890e6513faa936c1e49cc526572251a01d2",
+   "runs/article_d2/replay/d2rfresh/r2251/scenario.jsonl": "8b58caf8e58843b1560a175ee1a8b42515aa5cf07d9dd9eb3340df4b58aec792",
+   "runs/article_d2/replay/d2rfresh/r2252/scenario.jsonl": "052cc34260c099a71c1a1f7a5c77d1df6e86d25024c79760637806d1c4604a94",
+   "runs/article_d2/replay/d2rfresh/r2253/scenario.jsonl": "f8283aac1ebe359eebd10762027acb4c0236bd4d11cc0cfdd4f2e55dd0257c34",
+   "runs/article_d2/replay/d2rfresh/r2254/scenario.jsonl": "42fe03f28b9813fd7def4cf2200a252fb1eba7bc20337bf744ceaf7e62edddcc",
+   "runs/article_d2/replay/d2rfresh/r2255/scenario.jsonl": "ccf14a6a5ebfedb103d43cfa7175bb5f34f24a7b3c9ffa82bcb163ad916ce2e8",
+   "runs/article_d2/replay/d2rfresh/r2256/scenario.jsonl": "ab81115b8c6da34134d648aab7613b9563f8b64dee709e73c926801d5a22b7f4",
+   "runs/article_d2/replay/d2rfresh/r2257/scenario.jsonl": "d0aab58a12c43fa42ea9f674e349a4982ecf2e449a3b871e5b010d5078bc4388",
+   "runs/article_d2/replay/d2rfresh/r2258/scenario.jsonl": "83f53df358417518fe1da6dbdf0a23ab105a196d748a0cd76e89d79165eaaa62",
+   "runs/article_d2/replay/d2rfresh/r2259/scenario.jsonl": "e39639877dcc17dd6bae995fbfab3f707d50759d33af139ece98554f7433ed29",
+   "runs/article_d2/replay/d2rfresh/r2260/scenario.jsonl": "9004f132a64aad2b515c68f8fdfc236c8c70faf50234ff5f10813081f819119a",
+   "runs/article_d2/replay/d2rfresh/r2261/scenario.jsonl": "6c9c5b480b9667a1e73dc1a14083872c0604c78c0c43491584e8e420c3e4886b",
+   "runs/article_d2/replay/d2rfresh/r2262/scenario.jsonl": "7512dea8f79ffe04146cd44108246e472b33076b48f46a2f6638d2e3994e5fe8",
+   "runs/article_d2/replay/d2rfresh/r2263/scenario.jsonl": "d006934b55c1e7184f1cfbd7b6a54abee4049f07c242e15fc3c8c598c13142c2",
+   "runs/article_d2/replay/d2rfresh/r2264/scenario.jsonl": "33c584baf276294eb1895560b456a9589f9a3cadb591d82163f3b586191629bf",
+   "runs/article_d2/replay/d2rfresh/r2265/scenario.jsonl": "ff01ec0dec2ebcd3bb14d7bc9ef096b13cc4188c577311e2621c090fa2a22bab",
+   "runs/article_d2/replay/d2rfresh/r2266/scenario.jsonl": "d735b2e7184ead16a422478873a2a31c38612825d758ad2c6c4d37285d10877b",
+   "runs/article_d2/replay/d2rfresh/r2267/scenario.jsonl": "4199b04f48e6efa08cccbdd0f32d7d969bfeaa7349b96b0ba144527e4b4cc91f",
+   "runs/article_d2/replay/d2rfresh/r2268/scenario.jsonl": "9032f91089ac2249bd8200a8c290145d0519d39ccf06011953b6fcaab90edff1",
+   "runs/article_d2/replay/d2rfresh/r2269/scenario.jsonl": "dd43e4a804d4cefb9c21ff5679ce1f099bfffe4d77e7a842be6235948f3be710",
+   "runs/article_d2/replay/d2rfresh/r2270/scenario.jsonl": "51fd68471bb224a0419bd396e49194b3be7203cc63ec32ae46ea4c685dc446ef",
+   "runs/article_d2/replay/d2rfresh/r2271/scenario.jsonl": "bb3e7a8132fd045d27ed0adc1476786eea176419b9d8ba35c913c19c2c264476",
+   "runs/article_d2/replay/d2rfresh/r2272/scenario.jsonl": "a42fcba093299bacc4ddf0a43847e54baa5991c0a3b071130e374343d6cb7e81",
+   "runs/article_d2/replay/d2rfresh/r2273/scenario.jsonl": "52db93b39e1be17ee0b7c2cd596440ba23a547c34e9e401cbf2b29740b9be93d",
+   "runs/article_d2/replay/d2rfresh/r2274/scenario.jsonl": "fa6381dac87b37f726855d8669d4334b452c099b906ae1f8492336bae207e013",
+   "runs/article_d2/replay/d2rfresh/r2275/scenario.jsonl": "ac453069ddca51946db52898f77a978093e5f63c4c5393fc49248d521b2e9297",
+   "runs/article_d2/replay/d2rfresh/r2276/scenario.jsonl": "9c36cb971a3b2e2078c50ed8072af5cee7ff6a13446807c21f22415343b389d2",
+   "runs/article_d2/replay/d2rfresh/r2277/scenario.jsonl": "4839a8ad4c89665106ffca6d8c8d8909af24170c17cda86016a94a7b11d3729d",
+   "runs/article_d2/replay/d2rfresh/r2278/scenario.jsonl": "233cf2d145bdbaaa05063d44238956cdd4f39bfba89005108f0f48ddef9e8fd8",
+   "runs/article_d2/replay/d2rfresh/r2279/scenario.jsonl": "4ffb115b8eb2bfccd3520cca84204b145dcc291d3ad5fa22efa441a352144845",
+   "runs/article_d2/replay/d2rfresh/r2280/scenario.jsonl": "1f525f0726292421215305e4fa7419c9cf43f6208ba0da3daf2ce69d906c9003",
+   "runs/article_d2/replay/d2rfresh/r2281/scenario.jsonl": "b0d696f7818faac666b066f3eeca258b37594577e706c56455fb6baa356c1b32",
+   "runs/article_d2/replay/d2rfresh/r2282/scenario.jsonl": "53ca837ff641fed23cdaa11abe784819ad751bc04350526c58bcb10ecbc6925f",
+   "runs/article_d2/replay/d2rfresh/r2283/scenario.jsonl": "503a124400f8a882ccd0c8d13861bc038a3e3339fff377c1fae652bc3123e1b3",
+   "runs/article_d2/replay/d2rfresh/r2284/scenario.jsonl": "98eab62362b2eb6d1711b3ab342f579f34a7a429f36bf2eafe63e0139f376237",
+   "runs/article_d2/replay/d2rfresh/r2285/scenario.jsonl": "c683939b7d7c8a6af5586533ae2f2a53c12375b56f1526e011e29a5182e746ed",
+   "runs/article_d2/replay/d2rfresh/r2286/scenario.jsonl": "15ac632822bfd3866c7df25049a0d4c52e9b4ebeb530bcc8aaab5d360107bdeb",
+   "runs/article_d2/replay/d2rfresh/r2287/scenario.jsonl": "77bacce1b83a504be0ddb568394cc74a4807aa178e6459c8c2b51c93f82d7298",
+   "runs/article_d2/replay/d2rfresh/r2288/scenario.jsonl": "e46f0796f6c4c7f2fbf56ea554f6d5571cb33954c972f1b98ee5e73411c13d3c",
+   "runs/article_d2/replay/d2rfresh/r2289/scenario.jsonl": "d7dbb773edc3986ed7d39624dae29e1a26dabcecf92664e93f962a008342d1de",
+   "runs/article_d2/replay/d2rfresh/r2290/scenario.jsonl": "896a089e99db658bc2a11733de7bbf34c0645d2e0f966e4f09a7ebb5d7e001d9",
+   "runs/article_d2/replay/d2rfresh/r2291/scenario.jsonl": "f9313300fb1bd258885033402c71996daf857068fef6ee58504241ade93b3e39",
+   "runs/article_d2/replay/d2rfresh/r2292/scenario.jsonl": "253461dcb5cc2c81da7ad4e90d004e3d63b3d49041d2bb60fa804f990928fc4f",
+   "runs/article_d2/replay/d2rfresh/r2293/scenario.jsonl": "52e9047401f80c68315dbde052c429ee3180a638a9fccf1727964a30c2b25dc7",
+   "runs/article_d2/replay/d2rfresh/r2294/scenario.jsonl": "4728243fafcbb107dbcf0a011b636c564ac5a0100e3bda211d07fe3819115fc6",
+   "runs/article_d2/replay/d2rfresh/r2295/scenario.jsonl": "f4b26c8e07dab268b2a5621487434545593edf031c446c57effed3d638d82101",
+   "runs/article_d2/replay/d2rfresh/r2296/scenario.jsonl": "b098da26e9bdf86a8d57f7cc11200ead71565faa7f9d7f12f64a0924b81922c8"
+  }
+ }
+}

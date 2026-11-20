@@ -1,0 +1,6349 @@
+{
+ "n_boot": 10000,
+ "ticks_per_minute": 600,
+ "features": [
+  "node:rule_age",
+  "node:mem_util",
+  "edge:flow_duration",
+  "edge:packets_per_flow",
+  "edge:bytes_per_flow"
+ ],
+ "series": {
+  "d2dev": {
+   "runs": 36,
+   "normal_ticks": 315000,
+   "features": {
+    "node:rule_age": {
+     "ticks": 314210,
+     "runs_with_values": 36,
+     "spearman": {
+      "value": 0.7130585867387048,
+      "lo": 0.6541436259725659,
+      "hi": 0.7916461976677023,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 14.21084213256836,
+       "ticks": 10546,
+       "runs": 36
+      },
+      {
+       "minute": 1,
+       "median": 17.13288116455078,
+       "ticks": 13326,
+       "runs": 36
+      },
+      {
+       "minute": 2,
+       "median": 17.290946006774902,
+       "ticks": 12516,
+       "runs": 36
+      },
+      {
+       "minute": 3,
+       "median": 19.603477478027344,
+       "ticks": 12928,
+       "runs": 36
+      },
+      {
+       "minute": 4,
+       "median": 21.017513275146484,
+       "ticks": 13177,
+       "runs": 36
+      },
+      {
+       "minute": 5,
+       "median": 20.106769561767578,
+       "ticks": 12733,
+       "runs": 36
+      },
+      {
+       "minute": 6,
+       "median": 21.835254669189453,
+       "ticks": 12617,
+       "runs": 36
+      },
+      {
+       "minute": 7,
+       "median": 21.644688606262207,
+       "ticks": 12886,
+       "runs": 36
+      },
+      {
+       "minute": 8,
+       "median": 23.284515380859375,
+       "ticks": 13681,
+       "runs": 36
+      },
+      {
+       "minute": 9,
+       "median": 22.348214149475098,
+       "ticks": 12782,
+       "runs": 36
+      },
+      {
+       "minute": 10,
+       "median": 24.199678421020508,
+       "ticks": 13246,
+       "runs": 36
+      },
+      {
+       "minute": 11,
+       "median": 24.957372665405273,
+       "ticks": 11677,
+       "runs": 36
+      },
+      {
+       "minute": 12,
+       "median": 24.743635177612305,
+       "ticks": 14341,
+       "runs": 36
+      },
+      {
+       "minute": 13,
+       "median": 25.542709350585938,
+       "ticks": 12809,
+       "runs": 36
+      },
+      {
+       "minute": 14,
+       "median": 27.099345207214355,
+       "ticks": 15944,
+       "runs": 36
+      },
+      {
+       "minute": 15,
+       "median": 27.224945068359375,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 16,
+       "median": 27.73579216003418,
+       "ticks": 10827,
+       "runs": 36
+      },
+      {
+       "minute": 17,
+       "median": 28.596397399902344,
+       "ticks": 8060,
+       "runs": 27
+      },
+      {
+       "minute": 18,
+       "median": 28.959331512451172,
+       "ticks": 18894,
+       "runs": 36
+      },
+      {
+       "minute": 19,
+       "median": 29.69699478149414,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 20,
+       "median": 29.330183029174805,
+       "ticks": 27,
+       "runs": 9
+      },
+      {
+       "minute": 21,
+       "median": 31.125431060791016,
+       "ticks": 16162,
+       "runs": 27
+      },
+      {
+       "minute": 22,
+       "median": 31.34424591064453,
+       "ticks": 21591,
+       "runs": 36
+      },
+      {
+       "minute": 23,
+       "median": 31.42497730255127,
+       "ticks": 240,
+       "runs": 36
+      }
+     ]
+    },
+    "node:mem_util": {
+     "ticks": 315000,
+     "runs_with_values": 36,
+     "spearman": {
+      "value": 0.3816031374686047,
+      "lo": 0.3137080611647424,
+      "hi": 0.4543319105095206,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 0.04315204918384552,
+       "ticks": 10546,
+       "runs": 36
+      },
+      {
+       "minute": 1,
+       "median": 0.045114051550626755,
+       "ticks": 13326,
+       "runs": 36
+      },
+      {
+       "minute": 2,
+       "median": 0.04872138425707817,
+       "ticks": 12516,
+       "runs": 36
+      },
+      {
+       "minute": 3,
+       "median": 0.053664520382881165,
+       "ticks": 12928,
+       "runs": 36
+      },
+      {
+       "minute": 4,
+       "median": 0.05951249971985817,
+       "ticks": 13177,
+       "runs": 36
+      },
+      {
+       "minute": 5,
+       "median": 0.06235998868942261,
+       "ticks": 12733,
+       "runs": 36
+      },
+      {
+       "minute": 6,
+       "median": 0.06417595595121384,
+       "ticks": 12617,
+       "runs": 36
+      },
+      {
+       "minute": 7,
+       "median": 0.06532105430960655,
+       "ticks": 12886,
+       "runs": 36
+      },
+      {
+       "minute": 8,
+       "median": 0.06409473717212677,
+       "ticks": 13681,
+       "runs": 36
+      },
+      {
+       "minute": 9,
+       "median": 0.05916953831911087,
+       "ticks": 12782,
+       "runs": 36
+      },
+      {
+       "minute": 10,
+       "median": 0.061046238988637924,
+       "ticks": 13246,
+       "runs": 36
+      },
+      {
+       "minute": 11,
+       "median": 0.0634264424443245,
+       "ticks": 11677,
+       "runs": 36
+      },
+      {
+       "minute": 12,
+       "median": 0.06118342652916908,
+       "ticks": 14341,
+       "runs": 36
+      },
+      {
+       "minute": 13,
+       "median": 0.06496039777994156,
+       "ticks": 12809,
+       "runs": 36
+      },
+      {
+       "minute": 14,
+       "median": 0.06650487333536148,
+       "ticks": 15944,
+       "runs": 36
+      },
+      {
+       "minute": 15,
+       "median": 0.06732950732111931,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 16,
+       "median": 0.06707540154457092,
+       "ticks": 10827,
+       "runs": 36
+      },
+      {
+       "minute": 17,
+       "median": 0.06624873355031013,
+       "ticks": 8060,
+       "runs": 27
+      },
+      {
+       "minute": 18,
+       "median": 0.06595312803983688,
+       "ticks": 18894,
+       "runs": 36
+      },
+      {
+       "minute": 19,
+       "median": 0.06202884018421173,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 20,
+       "median": 0.06264524906873703,
+       "ticks": 27,
+       "runs": 9
+      },
+      {
+       "minute": 21,
+       "median": 0.06100351735949516,
+       "ticks": 16162,
+       "runs": 27
+      },
+      {
+       "minute": 22,
+       "median": 0.062181416898965836,
+       "ticks": 21591,
+       "runs": 36
+      },
+      {
+       "minute": 23,
+       "median": 0.0623919740319252,
+       "ticks": 1030,
+       "runs": 36
+      }
+     ]
+    },
+    "edge:flow_duration": {
+     "ticks": 314210,
+     "runs_with_values": 36,
+     "spearman": {
+      "value": 0.8959368918737319,
+      "lo": 0.8769336058492819,
+      "hi": 0.9194737169974632,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 12.402223110198975,
+       "ticks": 10546,
+       "runs": 36
+      },
+      {
+       "minute": 1,
+       "median": 15.502052307128906,
+       "ticks": 13326,
+       "runs": 36
+      },
+      {
+       "minute": 2,
+       "median": 17.46370506286621,
+       "ticks": 12516,
+       "runs": 36
+      },
+      {
+       "minute": 3,
+       "median": 19.85500478744507,
+       "ticks": 12928,
+       "runs": 36
+      },
+      {
+       "minute": 4,
+       "median": 22.387348175048828,
+       "ticks": 13177,
+       "runs": 36
+      },
+      {
+       "minute": 5,
+       "median": 23.14589786529541,
+       "ticks": 12733,
+       "runs": 36
+      },
+      {
+       "minute": 6,
+       "median": 25.321941375732422,
+       "ticks": 12617,
+       "runs": 36
+      },
+      {
+       "minute": 7,
+       "median": 26.589820861816406,
+       "ticks": 12886,
+       "runs": 36
+      },
+      {
+       "minute": 8,
+       "median": 29.833284378051758,
+       "ticks": 13681,
+       "runs": 36
+      },
+      {
+       "minute": 9,
+       "median": 30.65037250518799,
+       "ticks": 12782,
+       "runs": 36
+      },
+      {
+       "minute": 10,
+       "median": 33.00003242492676,
+       "ticks": 13246,
+       "runs": 36
+      },
+      {
+       "minute": 11,
+       "median": 33.79155158996582,
+       "ticks": 11677,
+       "runs": 36
+      },
+      {
+       "minute": 12,
+       "median": 34.89779472351074,
+       "ticks": 14341,
+       "runs": 36
+      },
+      {
+       "minute": 13,
+       "median": 36.6794319152832,
+       "ticks": 12809,
+       "runs": 36
+      },
+      {
+       "minute": 14,
+       "median": 37.86105728149414,
+       "ticks": 15944,
+       "runs": 36
+      },
+      {
+       "minute": 15,
+       "median": 38.89690113067627,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 16,
+       "median": 39.70120811462402,
+       "ticks": 10827,
+       "runs": 36
+      },
+      {
+       "minute": 17,
+       "median": 40.512651443481445,
+       "ticks": 8060,
+       "runs": 27
+      },
+      {
+       "minute": 18,
+       "median": 42.69126605987549,
+       "ticks": 18894,
+       "runs": 36
+      },
+      {
+       "minute": 19,
+       "median": 45.2967643737793,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 20,
+       "median": 48.014028549194336,
+       "ticks": 27,
+       "runs": 9
+      },
+      {
+       "minute": 21,
+       "median": 47.036502838134766,
+       "ticks": 16162,
+       "runs": 27
+      },
+      {
+       "minute": 22,
+       "median": 49.03818130493164,
+       "ticks": 21591,
+       "runs": 36
+      },
+      {
+       "minute": 23,
+       "median": 39.88602924346924,
+       "ticks": 240,
+       "runs": 36
+      }
+     ]
+    },
+    "edge:packets_per_flow": {
+     "ticks": 314210,
+     "runs_with_values": 36,
+     "spearman": {
+      "value": 0.9254679799191955,
+      "lo": 0.8834518632665904,
+      "hi": 0.9573048061514113,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 313.40442657470703,
+       "ticks": 10546,
+       "runs": 36
+      },
+      {
+       "minute": 1,
+       "median": 408.40245819091797,
+       "ticks": 13326,
+       "runs": 36
+      },
+      {
+       "minute": 2,
+       "median": 576.5300140380859,
+       "ticks": 12516,
+       "runs": 36
+      },
+      {
+       "minute": 3,
+       "median": 634.9629974365234,
+       "ticks": 12928,
+       "runs": 36
+      },
+      {
+       "minute": 4,
+       "median": 764.841552734375,
+       "ticks": 13177,
+       "runs": 36
+      },
+      {
+       "minute": 5,
+       "median": 820.5690612792969,
+       "ticks": 12733,
+       "runs": 36
+      },
+      {
+       "minute": 6,
+       "median": 926.7842407226562,
+       "ticks": 12617,
+       "runs": 36
+      },
+      {
+       "minute": 7,
+       "median": 1004.5007171630859,
+       "ticks": 12886,
+       "runs": 36
+      },
+      {
+       "minute": 8,
+       "median": 1138.456298828125,
+       "ticks": 13681,
+       "runs": 36
+      },
+      {
+       "minute": 9,
+       "median": 1198.0830993652344,
+       "ticks": 12782,
+       "runs": 36
+      },
+      {
+       "minute": 10,
+       "median": 1304.4279479980469,
+       "ticks": 13246,
+       "runs": 36
+      },
+      {
+       "minute": 11,
+       "median": 1381.5387573242188,
+       "ticks": 11677,
+       "runs": 36
+      },
+      {
+       "minute": 12,
+       "median": 1481.890380859375,
+       "ticks": 14341,
+       "runs": 36
+      },
+      {
+       "minute": 13,
+       "median": 1534.7999877929688,
+       "ticks": 12809,
+       "runs": 36
+      },
+      {
+       "minute": 14,
+       "median": 1670.8675842285156,
+       "ticks": 15944,
+       "runs": 36
+      },
+      {
+       "minute": 15,
+       "median": 1729.7057189941406,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 16,
+       "median": 1800.84619140625,
+       "ticks": 10827,
+       "runs": 36
+      },
+      {
+       "minute": 17,
+       "median": 1947.2664184570312,
+       "ticks": 8060,
+       "runs": 27
+      },
+      {
+       "minute": 18,
+       "median": 2019.5897216796875,
+       "ticks": 18894,
+       "runs": 36
+      },
+      {
+       "minute": 19,
+       "median": 2113.2921142578125,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 20,
+       "median": 2218.15771484375,
+       "ticks": 27,
+       "runs": 9
+      },
+      {
+       "minute": 21,
+       "median": 2257.7826538085938,
+       "ticks": 16162,
+       "runs": 27
+      },
+      {
+       "minute": 22,
+       "median": 2342.88134765625,
+       "ticks": 21591,
+       "runs": 36
+      },
+      {
+       "minute": 23,
+       "median": 1672.7158508300781,
+       "ticks": 240,
+       "runs": 36
+      }
+     ]
+    },
+    "edge:bytes_per_flow": {
+     "ticks": 314210,
+     "runs_with_values": 36,
+     "spearman": {
+      "value": 0.48932976847855025,
+      "lo": 0.42686452831763233,
+      "hi": 0.5893793945555087,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 267274.5390625,
+       "ticks": 10546,
+       "runs": 36
+      },
+      {
+       "minute": 1,
+       "median": 314331.3515625,
+       "ticks": 13326,
+       "runs": 36
+      },
+      {
+       "minute": 2,
+       "median": 375146.125,
+       "ticks": 12516,
+       "runs": 36
+      },
+      {
+       "minute": 3,
+       "median": 377384.6875,
+       "ticks": 12928,
+       "runs": 36
+      },
+      {
+       "minute": 4,
+       "median": 408926.5,
+       "ticks": 13177,
+       "runs": 36
+      },
+      {
+       "minute": 5,
+       "median": 398486.984375,
+       "ticks": 12733,
+       "runs": 36
+      },
+      {
+       "minute": 6,
+       "median": 420529.46875,
+       "ticks": 12617,
+       "runs": 36
+      },
+      {
+       "minute": 7,
+       "median": 432291.09375,
+       "ticks": 12886,
+       "runs": 36
+      },
+      {
+       "minute": 8,
+       "median": 446667.359375,
+       "ticks": 13681,
+       "runs": 36
+      },
+      {
+       "minute": 9,
+       "median": 436375.765625,
+       "ticks": 12782,
+       "runs": 36
+      },
+      {
+       "minute": 10,
+       "median": 463943.5390625,
+       "ticks": 13246,
+       "runs": 36
+      },
+      {
+       "minute": 11,
+       "median": 450588.140625,
+       "ticks": 11677,
+       "runs": 36
+      },
+      {
+       "minute": 12,
+       "median": 475352.71875,
+       "ticks": 14341,
+       "runs": 36
+      },
+      {
+       "minute": 13,
+       "median": 461038.9375,
+       "ticks": 12809,
+       "runs": 36
+      },
+      {
+       "minute": 14,
+       "median": 494486.6171875,
+       "ticks": 15944,
+       "runs": 36
+      },
+      {
+       "minute": 15,
+       "median": 491040.59375,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 16,
+       "median": 507540.703125,
+       "ticks": 10827,
+       "runs": 36
+      },
+      {
+       "minute": 17,
+       "median": 515770.984375,
+       "ticks": 8060,
+       "runs": 27
+      },
+      {
+       "minute": 18,
+       "median": 517885.3046875,
+       "ticks": 18894,
+       "runs": 36
+      },
+      {
+       "minute": 19,
+       "median": 525963.421875,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 20,
+       "median": 500122.265625,
+       "ticks": 27,
+       "runs": 9
+      },
+      {
+       "minute": 21,
+       "median": 543641.875,
+       "ticks": 16162,
+       "runs": 27
+      },
+      {
+       "minute": 22,
+       "median": 548607.3125,
+       "ticks": 21591,
+       "runs": 36
+      },
+      {
+       "minute": 23,
+       "median": 408489.0859375,
+       "ticks": 240,
+       "runs": 36
+      }
+     ]
+    }
+   }
+  },
+  "d2fresh": {
+   "runs": 36,
+   "normal_ticks": 315359,
+   "features": {
+    "node:rule_age": {
+     "ticks": 314567,
+     "runs_with_values": 36,
+     "spearman": {
+      "value": 0.7898440847268823,
+      "lo": 0.7420697698784465,
+      "hi": 0.8449398868414466,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 13.441452026367188,
+       "ticks": 10563,
+       "runs": 36
+      },
+      {
+       "minute": 1,
+       "median": 14.725370407104492,
+       "ticks": 11678,
+       "runs": 36
+      },
+      {
+       "minute": 2,
+       "median": 16.778663635253906,
+       "ticks": 15916,
+       "runs": 36
+      },
+      {
+       "minute": 3,
+       "median": 17.712736129760742,
+       "ticks": 10900,
+       "runs": 36
+      },
+      {
+       "minute": 4,
+       "median": 19.055700302124023,
+       "ticks": 13953,
+       "runs": 36
+      },
+      {
+       "minute": 5,
+       "median": 19.526153564453125,
+       "ticks": 12484,
+       "runs": 36
+      },
+      {
+       "minute": 6,
+       "median": 20.059097290039062,
+       "ticks": 13923,
+       "runs": 36
+      },
+      {
+       "minute": 7,
+       "median": 21.436399459838867,
+       "ticks": 12420,
+       "runs": 36
+      },
+      {
+       "minute": 8,
+       "median": 21.400508880615234,
+       "ticks": 12860,
+       "runs": 36
+      },
+      {
+       "minute": 9,
+       "median": 23.288209915161133,
+       "ticks": 13222,
+       "runs": 36
+      },
+      {
+       "minute": 10,
+       "median": 24.239269256591797,
+       "ticks": 11444,
+       "runs": 36
+      },
+      {
+       "minute": 11,
+       "median": 24.850271224975586,
+       "ticks": 13897,
+       "runs": 36
+      },
+      {
+       "minute": 12,
+       "median": 24.5344295501709,
+       "ticks": 12355,
+       "runs": 36
+      },
+      {
+       "minute": 13,
+       "median": 25.977201461791992,
+       "ticks": 12186,
+       "runs": 36
+      },
+      {
+       "minute": 14,
+       "median": 27.070510864257812,
+       "ticks": 17765,
+       "runs": 36
+      },
+      {
+       "minute": 15,
+       "median": 27.455998420715332,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 16,
+       "median": 27.914875030517578,
+       "ticks": 10827,
+       "runs": 36
+      },
+      {
+       "minute": 17,
+       "median": 29.498260498046875,
+       "ticks": 8060,
+       "runs": 27
+      },
+      {
+       "minute": 18,
+       "median": 29.661331176757812,
+       "ticks": 18896,
+       "runs": 36
+      },
+      {
+       "minute": 19,
+       "median": 30.3429536819458,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 20,
+       "median": 32.57571029663086,
+       "ticks": 27,
+       "runs": 9
+      },
+      {
+       "minute": 21,
+       "median": 32.02344512939453,
+       "ticks": 16159,
+       "runs": 27
+      },
+      {
+       "minute": 22,
+       "median": 32.1262321472168,
+       "ticks": 21599,
+       "runs": 36
+      },
+      {
+       "minute": 23,
+       "median": 32.93350601196289,
+       "ticks": 233,
+       "runs": 36
+      }
+     ]
+    },
+    "node:mem_util": {
+     "ticks": 315359,
+     "runs_with_values": 36,
+     "spearman": {
+      "value": 0.38804723686870063,
+      "lo": 0.3287937025082056,
+      "hi": 0.4493288773016109,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 0.04285312816500664,
+       "ticks": 10563,
+       "runs": 36
+      },
+      {
+       "minute": 1,
+       "median": 0.04442608915269375,
+       "ticks": 11678,
+       "runs": 36
+      },
+      {
+       "minute": 2,
+       "median": 0.04601442813873291,
+       "ticks": 15916,
+       "runs": 36
+      },
+      {
+       "minute": 3,
+       "median": 0.050305718556046486,
+       "ticks": 10900,
+       "runs": 36
+      },
+      {
+       "minute": 4,
+       "median": 0.057767607271671295,
+       "ticks": 13953,
+       "runs": 36
+      },
+      {
+       "minute": 5,
+       "median": 0.05935831367969513,
+       "ticks": 12484,
+       "runs": 36
+      },
+      {
+       "minute": 6,
+       "median": 0.061778631061315536,
+       "ticks": 13923,
+       "runs": 36
+      },
+      {
+       "minute": 7,
+       "median": 0.06266355514526367,
+       "ticks": 12420,
+       "runs": 36
+      },
+      {
+       "minute": 8,
+       "median": 0.06358818709850311,
+       "ticks": 12860,
+       "runs": 36
+      },
+      {
+       "minute": 9,
+       "median": 0.06341701745986938,
+       "ticks": 13222,
+       "runs": 36
+      },
+      {
+       "minute": 10,
+       "median": 0.06389915198087692,
+       "ticks": 11444,
+       "runs": 36
+      },
+      {
+       "minute": 11,
+       "median": 0.06390392035245895,
+       "ticks": 13897,
+       "runs": 36
+      },
+      {
+       "minute": 12,
+       "median": 0.06134834140539169,
+       "ticks": 12355,
+       "runs": 36
+      },
+      {
+       "minute": 13,
+       "median": 0.06368986144661903,
+       "ticks": 12186,
+       "runs": 36
+      },
+      {
+       "minute": 14,
+       "median": 0.06046949699521065,
+       "ticks": 17765,
+       "runs": 36
+      },
+      {
+       "minute": 15,
+       "median": 0.061427682638168335,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 16,
+       "median": 0.060393206775188446,
+       "ticks": 10827,
+       "runs": 36
+      },
+      {
+       "minute": 17,
+       "median": 0.06147867813706398,
+       "ticks": 8060,
+       "runs": 27
+      },
+      {
+       "minute": 18,
+       "median": 0.061473455280065536,
+       "ticks": 18896,
+       "runs": 36
+      },
+      {
+       "minute": 19,
+       "median": 0.061473455280065536,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 20,
+       "median": 0.06219640001654625,
+       "ticks": 27,
+       "runs": 9
+      },
+      {
+       "minute": 21,
+       "median": 0.06116829812526703,
+       "ticks": 16159,
+       "runs": 27
+      },
+      {
+       "minute": 22,
+       "median": 0.0628863200545311,
+       "ticks": 21599,
+       "runs": 36
+      },
+      {
+       "minute": 23,
+       "median": 0.0628863200545311,
+       "ticks": 1025,
+       "runs": 36
+      }
+     ]
+    },
+    "edge:flow_duration": {
+     "ticks": 314567,
+     "runs_with_values": 36,
+     "spearman": {
+      "value": 0.9134972134619472,
+      "lo": 0.8964788477365019,
+      "hi": 0.93498569586913,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 11.543063640594482,
+       "ticks": 10563,
+       "runs": 36
+      },
+      {
+       "minute": 1,
+       "median": 14.315934896469116,
+       "ticks": 11678,
+       "runs": 36
+      },
+      {
+       "minute": 2,
+       "median": 16.9839186668396,
+       "ticks": 15916,
+       "runs": 36
+      },
+      {
+       "minute": 3,
+       "median": 19.734496116638184,
+       "ticks": 10900,
+       "runs": 36
+      },
+      {
+       "minute": 4,
+       "median": 21.702028274536133,
+       "ticks": 13953,
+       "runs": 36
+      },
+      {
+       "minute": 5,
+       "median": 23.91161060333252,
+       "ticks": 12484,
+       "runs": 36
+      },
+      {
+       "minute": 6,
+       "median": 25.63966941833496,
+       "ticks": 13923,
+       "runs": 36
+      },
+      {
+       "minute": 7,
+       "median": 27.710230350494385,
+       "ticks": 12420,
+       "runs": 36
+      },
+      {
+       "minute": 8,
+       "median": 28.969380378723145,
+       "ticks": 12860,
+       "runs": 36
+      },
+      {
+       "minute": 9,
+       "median": 30.9325590133667,
+       "ticks": 13222,
+       "runs": 36
+      },
+      {
+       "minute": 10,
+       "median": 31.546067237854004,
+       "ticks": 11444,
+       "runs": 36
+      },
+      {
+       "minute": 11,
+       "median": 34.44952583312988,
+       "ticks": 13897,
+       "runs": 36
+      },
+      {
+       "minute": 12,
+       "median": 35.45410919189453,
+       "ticks": 12355,
+       "runs": 36
+      },
+      {
+       "minute": 13,
+       "median": 37.346954345703125,
+       "ticks": 12186,
+       "runs": 36
+      },
+      {
+       "minute": 14,
+       "median": 38.38327407836914,
+       "ticks": 17765,
+       "runs": 36
+      },
+      {
+       "minute": 15,
+       "median": 39.834357261657715,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 16,
+       "median": 40.81357383728027,
+       "ticks": 10827,
+       "runs": 36
+      },
+      {
+       "minute": 17,
+       "median": 43.84104633331299,
+       "ticks": 8060,
+       "runs": 27
+      },
+      {
+       "minute": 18,
+       "median": 44.83886909484863,
+       "ticks": 18896,
+       "runs": 36
+      },
+      {
+       "minute": 19,
+       "median": 45.59973907470703,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 20,
+       "median": 47.32953453063965,
+       "ticks": 27,
+       "runs": 9
+      },
+      {
+       "minute": 21,
+       "median": 48.18117332458496,
+       "ticks": 16159,
+       "runs": 27
+      },
+      {
+       "minute": 22,
+       "median": 50.451595306396484,
+       "ticks": 21599,
+       "runs": 36
+      },
+      {
+       "minute": 23,
+       "median": 41.88570022583008,
+       "ticks": 233,
+       "runs": 36
+      }
+     ]
+    },
+    "edge:packets_per_flow": {
+     "ticks": 314567,
+     "runs_with_values": 36,
+     "spearman": {
+      "value": 0.9322901333157038,
+      "lo": 0.9002374653393046,
+      "hi": 0.9602743280820148,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 318.6415252685547,
+       "ticks": 10563,
+       "runs": 36
+      },
+      {
+       "minute": 1,
+       "median": 409.72034454345703,
+       "ticks": 11678,
+       "runs": 36
+      },
+      {
+       "minute": 2,
+       "median": 554.234375,
+       "ticks": 15916,
+       "runs": 36
+      },
+      {
+       "minute": 3,
+       "median": 626.7283172607422,
+       "ticks": 10900,
+       "runs": 36
+      },
+      {
+       "minute": 4,
+       "median": 737.3527526855469,
+       "ticks": 13953,
+       "runs": 36
+      },
+      {
+       "minute": 5,
+       "median": 814.0855560302734,
+       "ticks": 12484,
+       "runs": 36
+      },
+      {
+       "minute": 6,
+       "median": 908.1095275878906,
+       "ticks": 13923,
+       "runs": 36
+      },
+      {
+       "minute": 7,
+       "median": 1006.8127136230469,
+       "ticks": 12420,
+       "runs": 36
+      },
+      {
+       "minute": 8,
+       "median": 1092.0885314941406,
+       "ticks": 12860,
+       "runs": 36
+      },
+      {
+       "minute": 9,
+       "median": 1188.8113098144531,
+       "ticks": 13222,
+       "runs": 36
+      },
+      {
+       "minute": 10,
+       "median": 1276.9295654296875,
+       "ticks": 11444,
+       "runs": 36
+      },
+      {
+       "minute": 11,
+       "median": 1322.8721313476562,
+       "ticks": 13897,
+       "runs": 36
+      },
+      {
+       "minute": 12,
+       "median": 1414.48095703125,
+       "ticks": 12355,
+       "runs": 36
+      },
+      {
+       "minute": 13,
+       "median": 1514.4754638671875,
+       "ticks": 12186,
+       "runs": 36
+      },
+      {
+       "minute": 14,
+       "median": 1644.4482421875,
+       "ticks": 17765,
+       "runs": 36
+      },
+      {
+       "minute": 15,
+       "median": 1692.526123046875,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 16,
+       "median": 1757.1525268554688,
+       "ticks": 10827,
+       "runs": 36
+      },
+      {
+       "minute": 17,
+       "median": 1855.7212524414062,
+       "ticks": 8060,
+       "runs": 27
+      },
+      {
+       "minute": 18,
+       "median": 1939.6604309082031,
+       "ticks": 18896,
+       "runs": 36
+      },
+      {
+       "minute": 19,
+       "median": 2035.2860412597656,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 20,
+       "median": 2164.5938720703125,
+       "ticks": 27,
+       "runs": 9
+      },
+      {
+       "minute": 21,
+       "median": 2230.7369384765625,
+       "ticks": 16159,
+       "runs": 27
+      },
+      {
+       "minute": 22,
+       "median": 2285.6767578125,
+       "ticks": 21599,
+       "runs": 36
+      },
+      {
+       "minute": 23,
+       "median": 1691.9049682617188,
+       "ticks": 233,
+       "runs": 36
+      }
+     ]
+    },
+    "edge:bytes_per_flow": {
+     "ticks": 314567,
+     "runs_with_values": 36,
+     "spearman": {
+      "value": 0.5554997973771321,
+      "lo": 0.4851396563674103,
+      "hi": 0.6460604374980716,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 289782.359375,
+       "ticks": 10563,
+       "runs": 36
+      },
+      {
+       "minute": 1,
+       "median": 329910.2890625,
+       "ticks": 11678,
+       "runs": 36
+      },
+      {
+       "minute": 2,
+       "median": 375014.984375,
+       "ticks": 15916,
+       "runs": 36
+      },
+      {
+       "minute": 3,
+       "median": 376675.78125,
+       "ticks": 10900,
+       "runs": 36
+      },
+      {
+       "minute": 4,
+       "median": 409805.078125,
+       "ticks": 13953,
+       "runs": 36
+      },
+      {
+       "minute": 5,
+       "median": 402743.84375,
+       "ticks": 12484,
+       "runs": 36
+      },
+      {
+       "minute": 6,
+       "median": 412607.734375,
+       "ticks": 13923,
+       "runs": 36
+      },
+      {
+       "minute": 7,
+       "median": 432935.8828125,
+       "ticks": 12420,
+       "runs": 36
+      },
+      {
+       "minute": 8,
+       "median": 434943.390625,
+       "ticks": 12860,
+       "runs": 36
+      },
+      {
+       "minute": 9,
+       "median": 462755.34375,
+       "ticks": 13222,
+       "runs": 36
+      },
+      {
+       "minute": 10,
+       "median": 451731.4375,
+       "ticks": 11444,
+       "runs": 36
+      },
+      {
+       "minute": 11,
+       "median": 457541.875,
+       "ticks": 13897,
+       "runs": 36
+      },
+      {
+       "minute": 12,
+       "median": 470230.25,
+       "ticks": 12355,
+       "runs": 36
+      },
+      {
+       "minute": 13,
+       "median": 496474.546875,
+       "ticks": 12186,
+       "runs": 36
+      },
+      {
+       "minute": 14,
+       "median": 518129.34375,
+       "ticks": 17765,
+       "runs": 36
+      },
+      {
+       "minute": 15,
+       "median": 503845.7265625,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 16,
+       "median": 508785.171875,
+       "ticks": 10827,
+       "runs": 36
+      },
+      {
+       "minute": 17,
+       "median": 529092.734375,
+       "ticks": 8060,
+       "runs": 27
+      },
+      {
+       "minute": 18,
+       "median": 544938.6875,
+       "ticks": 18896,
+       "runs": 36
+      },
+      {
+       "minute": 19,
+       "median": 537073.609375,
+       "ticks": 21600,
+       "runs": 36
+      },
+      {
+       "minute": 20,
+       "median": 684551.84375,
+       "ticks": 27,
+       "runs": 9
+      },
+      {
+       "minute": 21,
+       "median": 584068.59375,
+       "ticks": 16159,
+       "runs": 27
+      },
+      {
+       "minute": 22,
+       "median": 570171.875,
+       "ticks": 21599,
+       "runs": 36
+      },
+      {
+       "minute": 23,
+       "median": 463315.5,
+       "ticks": 233,
+       "runs": 36
+      }
+     ]
+    }
+   }
+  },
+  "d2u": {
+   "runs": 24,
+   "normal_ticks": 115676,
+   "features": {
+    "node:rule_age": {
+     "ticks": 115151,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.651916130422131,
+      "lo": 0.5913475090220603,
+      "hi": 0.7474800792384263,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 13.368582725524902,
+       "ticks": 7073,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 15.702950477600098,
+       "ticks": 8412,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 14.651026248931885,
+       "ticks": 4482,
+       "runs": 11
+      },
+      {
+       "minute": 3,
+       "median": 17.781490325927734,
+       "ticks": 8092,
+       "runs": 24
+      },
+      {
+       "minute": 4,
+       "median": 19.19140625,
+       "ticks": 6903,
+       "runs": 16
+      },
+      {
+       "minute": 5,
+       "median": 20.27946662902832,
+       "ticks": 6293,
+       "runs": 17
+      },
+      {
+       "minute": 6,
+       "median": 21.13677978515625,
+       "ticks": 6894,
+       "runs": 22
+      },
+      {
+       "minute": 7,
+       "median": 21.626577377319336,
+       "ticks": 6587,
+       "runs": 17
+      },
+      {
+       "minute": 8,
+       "median": 21.590192794799805,
+       "ticks": 8401,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 22.22566795349121,
+       "ticks": 6904,
+       "runs": 21
+      },
+      {
+       "minute": 10,
+       "median": 23.184707641601562,
+       "ticks": 6578,
+       "runs": 21
+      },
+      {
+       "minute": 11,
+       "median": 25.365553855895996,
+       "ticks": 5704,
+       "runs": 17
+      },
+      {
+       "minute": 12,
+       "median": 25.101259231567383,
+       "ticks": 5389,
+       "runs": 15
+      },
+      {
+       "minute": 13,
+       "median": 25.63550567626953,
+       "ticks": 7491,
+       "runs": 24
+      },
+      {
+       "minute": 14,
+       "median": 24.978485107421875,
+       "ticks": 4515,
+       "runs": 12
+      },
+      {
+       "minute": 15,
+       "median": 26.368776321411133,
+       "ticks": 8068,
+       "runs": 24
+      },
+      {
+       "minute": 16,
+       "median": 26.844562530517578,
+       "ticks": 7365,
+       "runs": 24
+      }
+     ]
+    },
+    "node:mem_util": {
+     "ticks": 115676,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.7297077005729579,
+      "lo": 0.6229567942098051,
+      "hi": 0.8263180247561726,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 0.042925845831632614,
+       "ticks": 7073,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 0.044045668095350266,
+       "ticks": 8412,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 0.046706585213541985,
+       "ticks": 4482,
+       "runs": 11
+      },
+      {
+       "minute": 3,
+       "median": 0.049715688452124596,
+       "ticks": 8092,
+       "runs": 24
+      },
+      {
+       "minute": 4,
+       "median": 0.05078897625207901,
+       "ticks": 6903,
+       "runs": 16
+      },
+      {
+       "minute": 5,
+       "median": 0.05188986286520958,
+       "ticks": 6293,
+       "runs": 17
+      },
+      {
+       "minute": 6,
+       "median": 0.05618052929639816,
+       "ticks": 6894,
+       "runs": 22
+      },
+      {
+       "minute": 7,
+       "median": 0.05786607041954994,
+       "ticks": 6587,
+       "runs": 17
+      },
+      {
+       "minute": 8,
+       "median": 0.05904094874858856,
+       "ticks": 8401,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 0.059962643310427666,
+       "ticks": 6904,
+       "runs": 21
+      },
+      {
+       "minute": 10,
+       "median": 0.061174724251031876,
+       "ticks": 6578,
+       "runs": 21
+      },
+      {
+       "minute": 11,
+       "median": 0.061776503920555115,
+       "ticks": 5704,
+       "runs": 17
+      },
+      {
+       "minute": 12,
+       "median": 0.059761498123407364,
+       "ticks": 5389,
+       "runs": 15
+      },
+      {
+       "minute": 13,
+       "median": 0.05777497962117195,
+       "ticks": 7491,
+       "runs": 24
+      },
+      {
+       "minute": 14,
+       "median": 0.05667641758918762,
+       "ticks": 4515,
+       "runs": 12
+      },
+      {
+       "minute": 15,
+       "median": 0.057092782109975815,
+       "ticks": 8068,
+       "runs": 24
+      },
+      {
+       "minute": 16,
+       "median": 0.05777497962117195,
+       "ticks": 7890,
+       "runs": 24
+      }
+     ]
+    },
+    "edge:flow_duration": {
+     "ticks": 115151,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.908661633708195,
+      "lo": 0.886899358586311,
+      "hi": 0.934740409074007,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 11.465308666229248,
+       "ticks": 7073,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 14.026697397232056,
+       "ticks": 8412,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 15.895002603530884,
+       "ticks": 4482,
+       "runs": 11
+      },
+      {
+       "minute": 3,
+       "median": 19.108141899108887,
+       "ticks": 8092,
+       "runs": 24
+      },
+      {
+       "minute": 4,
+       "median": 22.02146053314209,
+       "ticks": 6903,
+       "runs": 16
+      },
+      {
+       "minute": 5,
+       "median": 24.888578414916992,
+       "ticks": 6293,
+       "runs": 17
+      },
+      {
+       "minute": 6,
+       "median": 25.16884994506836,
+       "ticks": 6894,
+       "runs": 22
+      },
+      {
+       "minute": 7,
+       "median": 27.385018348693848,
+       "ticks": 6587,
+       "runs": 17
+      },
+      {
+       "minute": 8,
+       "median": 28.8828182220459,
+       "ticks": 8401,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 30.83636999130249,
+       "ticks": 6904,
+       "runs": 21
+      },
+      {
+       "minute": 10,
+       "median": 33.430419921875,
+       "ticks": 6578,
+       "runs": 21
+      },
+      {
+       "minute": 11,
+       "median": 33.21158027648926,
+       "ticks": 5704,
+       "runs": 17
+      },
+      {
+       "minute": 12,
+       "median": 36.39946365356445,
+       "ticks": 5389,
+       "runs": 15
+      },
+      {
+       "minute": 13,
+       "median": 36.5068302154541,
+       "ticks": 7491,
+       "runs": 24
+      },
+      {
+       "minute": 14,
+       "median": 37.16460037231445,
+       "ticks": 4515,
+       "runs": 12
+      },
+      {
+       "minute": 15,
+       "median": 40.3699951171875,
+       "ticks": 8068,
+       "runs": 24
+      },
+      {
+       "minute": 16,
+       "median": 40.966060638427734,
+       "ticks": 7365,
+       "runs": 24
+      }
+     ]
+    },
+    "edge:packets_per_flow": {
+     "ticks": 115151,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.9439383835188087,
+      "lo": 0.9277614409734211,
+      "hi": 0.9622147887528485,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 317.9104461669922,
+       "ticks": 7073,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 399.50699615478516,
+       "ticks": 8412,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 476.86092376708984,
+       "ticks": 4482,
+       "runs": 11
+      },
+      {
+       "minute": 3,
+       "median": 610.5845794677734,
+       "ticks": 8092,
+       "runs": 24
+      },
+      {
+       "minute": 4,
+       "median": 739.9113464355469,
+       "ticks": 6903,
+       "runs": 16
+      },
+      {
+       "minute": 5,
+       "median": 826.0032653808594,
+       "ticks": 6293,
+       "runs": 17
+      },
+      {
+       "minute": 6,
+       "median": 902.7562866210938,
+       "ticks": 6894,
+       "runs": 22
+      },
+      {
+       "minute": 7,
+       "median": 1012.1726989746094,
+       "ticks": 6587,
+       "runs": 17
+      },
+      {
+       "minute": 8,
+       "median": 1092.1178588867188,
+       "ticks": 8401,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 1149.4786376953125,
+       "ticks": 6904,
+       "runs": 21
+      },
+      {
+       "minute": 10,
+       "median": 1256.1727600097656,
+       "ticks": 6578,
+       "runs": 21
+      },
+      {
+       "minute": 11,
+       "median": 1374.8466186523438,
+       "ticks": 5704,
+       "runs": 17
+      },
+      {
+       "minute": 12,
+       "median": 1422.90771484375,
+       "ticks": 5389,
+       "runs": 15
+      },
+      {
+       "minute": 13,
+       "median": 1516.6615600585938,
+       "ticks": 7491,
+       "runs": 24
+      },
+      {
+       "minute": 14,
+       "median": 1549.8687133789062,
+       "ticks": 4515,
+       "runs": 12
+      },
+      {
+       "minute": 15,
+       "median": 1668.5243530273438,
+       "ticks": 8068,
+       "runs": 24
+      },
+      {
+       "minute": 16,
+       "median": 1726.8958129882812,
+       "ticks": 7365,
+       "runs": 24
+      }
+     ]
+    },
+    "edge:bytes_per_flow": {
+     "ticks": 115151,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.391750190634889,
+      "lo": 0.32960000386792015,
+      "hi": 0.4998277079665222,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 284868.9375,
+       "ticks": 7073,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 330289.390625,
+       "ticks": 8412,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 315891.6875,
+       "ticks": 4482,
+       "runs": 11
+      },
+      {
+       "minute": 3,
+       "median": 372490.4921875,
+       "ticks": 8092,
+       "runs": 24
+      },
+      {
+       "minute": 4,
+       "median": 464798.9609375,
+       "ticks": 6903,
+       "runs": 16
+      },
+      {
+       "minute": 5,
+       "median": 425786.25,
+       "ticks": 6293,
+       "runs": 17
+      },
+      {
+       "minute": 6,
+       "median": 424769.328125,
+       "ticks": 6894,
+       "runs": 22
+      },
+      {
+       "minute": 7,
+       "median": 479862.90625,
+       "ticks": 6587,
+       "runs": 17
+      },
+      {
+       "minute": 8,
+       "median": 475441.609375,
+       "ticks": 8401,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 452360.203125,
+       "ticks": 6904,
+       "runs": 21
+      },
+      {
+       "minute": 10,
+       "median": 451521.6953125,
+       "ticks": 6578,
+       "runs": 21
+      },
+      {
+       "minute": 11,
+       "median": 483236.4375,
+       "ticks": 5704,
+       "runs": 17
+      },
+      {
+       "minute": 12,
+       "median": 480592.40625,
+       "ticks": 5389,
+       "runs": 15
+      },
+      {
+       "minute": 13,
+       "median": 487856.0,
+       "ticks": 7491,
+       "runs": 24
+      },
+      {
+       "minute": 14,
+       "median": 474382.296875,
+       "ticks": 4515,
+       "runs": 12
+      },
+      {
+       "minute": 15,
+       "median": 511255.0234375,
+       "ticks": 8068,
+       "runs": 24
+      },
+      {
+       "minute": 16,
+       "median": 498974.578125,
+       "ticks": 7365,
+       "runs": 24
+      }
+     ]
+    }
+   }
+  },
+  "d2s": {
+   "runs": 10,
+   "normal_ticks": 87099,
+   "features": {
+    "node:rule_age": {
+     "ticks": 86789,
+     "runs_with_values": 10,
+     "spearman": {
+      "value": 0.11992612631994871,
+      "lo": 0.059499365107899264,
+      "hi": 0.21555589879413978,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 14.507998943328857,
+       "ticks": 2917,
+       "runs": 10
+      },
+      {
+       "minute": 1,
+       "median": 20.471917152404785,
+       "ticks": 3609,
+       "runs": 10
+      },
+      {
+       "minute": 2,
+       "median": 17.59721088409424,
+       "ticks": 3433,
+       "runs": 10
+      },
+      {
+       "minute": 3,
+       "median": 18.071611881256104,
+       "ticks": 2782,
+       "runs": 10
+      },
+      {
+       "minute": 4,
+       "median": 18.394756317138672,
+       "ticks": 3504,
+       "runs": 10
+      },
+      {
+       "minute": 5,
+       "median": 18.218098640441895,
+       "ticks": 3603,
+       "runs": 10
+      },
+      {
+       "minute": 6,
+       "median": 27.246742248535156,
+       "ticks": 3837,
+       "runs": 10
+      },
+      {
+       "minute": 7,
+       "median": 18.384620666503906,
+       "ticks": 2947,
+       "runs": 10
+      },
+      {
+       "minute": 8,
+       "median": 18.79364776611328,
+       "ticks": 4279,
+       "runs": 10
+      },
+      {
+       "minute": 9,
+       "median": 18.11872100830078,
+       "ticks": 3849,
+       "runs": 10
+      },
+      {
+       "minute": 10,
+       "median": 18.597278594970703,
+       "ticks": 3001,
+       "runs": 10
+      },
+      {
+       "minute": 11,
+       "median": 18.83190631866455,
+       "ticks": 4277,
+       "runs": 10
+      },
+      {
+       "minute": 12,
+       "median": 18.686707496643066,
+       "ticks": 2715,
+       "runs": 10
+      },
+      {
+       "minute": 13,
+       "median": 18.763388633728027,
+       "ticks": 4291,
+       "runs": 10
+      },
+      {
+       "minute": 14,
+       "median": 18.548213005065918,
+       "ticks": 4513,
+       "runs": 10
+      },
+      {
+       "minute": 15,
+       "median": 18.23429298400879,
+       "ticks": 6000,
+       "runs": 10
+      },
+      {
+       "minute": 16,
+       "median": 18.9287052154541,
+       "ticks": 3006,
+       "runs": 10
+      },
+      {
+       "minute": 17,
+       "median": 17.90280246734619,
+       "ticks": 2091,
+       "runs": 7
+      },
+      {
+       "minute": 18,
+       "median": 18.707159996032715,
+       "ticks": 5097,
+       "runs": 10
+      },
+      {
+       "minute": 19,
+       "median": 18.570344924926758,
+       "ticks": 6000,
+       "runs": 10
+      },
+      {
+       "minute": 20,
+       "median": 18.535834312438965,
+       "ticks": 9,
+       "runs": 3
+      },
+      {
+       "minute": 21,
+       "median": 24.179442405700684,
+       "ticks": 4788,
+       "runs": 8
+      },
+      {
+       "minute": 22,
+       "median": 18.89489459991455,
+       "ticks": 5998,
+       "runs": 10
+      },
+      {
+       "minute": 23,
+       "median": 19.3290958404541,
+       "ticks": 243,
+       "runs": 10
+      }
+     ]
+    },
+    "node:mem_util": {
+     "ticks": 87093,
+     "runs_with_values": 10,
+     "spearman": {
+      "value": 0.5025478473249049,
+      "lo": 0.4068375330814403,
+      "hi": 0.6309377699372395,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 0.04434169828891754,
+       "ticks": 2917,
+       "runs": 10
+      },
+      {
+       "minute": 1,
+       "median": 0.04671621695160866,
+       "ticks": 3609,
+       "runs": 10
+      },
+      {
+       "minute": 2,
+       "median": 0.05017077177762985,
+       "ticks": 3433,
+       "runs": 10
+      },
+      {
+       "minute": 3,
+       "median": 0.058106375858187675,
+       "ticks": 2782,
+       "runs": 10
+      },
+      {
+       "minute": 4,
+       "median": 0.05397139675915241,
+       "ticks": 3504,
+       "runs": 10
+      },
+      {
+       "minute": 5,
+       "median": 0.06759180873632431,
+       "ticks": 3603,
+       "runs": 10
+      },
+      {
+       "minute": 6,
+       "median": 0.0682177022099495,
+       "ticks": 3837,
+       "runs": 10
+      },
+      {
+       "minute": 7,
+       "median": 0.06575256586074829,
+       "ticks": 2947,
+       "runs": 10
+      },
+      {
+       "minute": 8,
+       "median": 0.07071660459041595,
+       "ticks": 4279,
+       "runs": 10
+      },
+      {
+       "minute": 9,
+       "median": 0.07071660459041595,
+       "ticks": 3849,
+       "runs": 10
+      },
+      {
+       "minute": 10,
+       "median": 0.0681777074933052,
+       "ticks": 3001,
+       "runs": 10
+      },
+      {
+       "minute": 11,
+       "median": 0.07071660459041595,
+       "ticks": 4277,
+       "runs": 10
+      },
+      {
+       "minute": 12,
+       "median": 0.07071660459041595,
+       "ticks": 2715,
+       "runs": 10
+      },
+      {
+       "minute": 13,
+       "median": 0.07429911196231842,
+       "ticks": 4291,
+       "runs": 10
+      },
+      {
+       "minute": 14,
+       "median": 0.0750284418463707,
+       "ticks": 4513,
+       "runs": 10
+      },
+      {
+       "minute": 15,
+       "median": 0.07705909386277199,
+       "ticks": 6000,
+       "runs": 10
+      },
+      {
+       "minute": 16,
+       "median": 0.07653580233454704,
+       "ticks": 3006,
+       "runs": 10
+      },
+      {
+       "minute": 17,
+       "median": 0.06457382440567017,
+       "ticks": 2091,
+       "runs": 7
+      },
+      {
+       "minute": 18,
+       "median": 0.067811518907547,
+       "ticks": 5097,
+       "runs": 10
+      },
+      {
+       "minute": 19,
+       "median": 0.07084476202726364,
+       "ticks": 6000,
+       "runs": 10
+      },
+      {
+       "minute": 20,
+       "median": 0.07387800514698029,
+       "ticks": 9,
+       "runs": 3
+      },
+      {
+       "minute": 21,
+       "median": 0.07349720224738121,
+       "ticks": 4788,
+       "runs": 8
+      },
+      {
+       "minute": 22,
+       "median": 0.07469581812620163,
+       "ticks": 5998,
+       "runs": 10
+      },
+      {
+       "minute": 23,
+       "median": 0.07469581812620163,
+       "ticks": 547,
+       "runs": 10
+      }
+     ]
+    },
+    "edge:flow_duration": {
+     "ticks": 86789,
+     "runs_with_values": 10,
+     "spearman": {
+      "value": 0.07218893164318611,
+      "lo": 0.015664088974162497,
+      "hi": 0.14143376378153455,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 12.082726955413818,
+       "ticks": 2917,
+       "runs": 10
+      },
+      {
+       "minute": 1,
+       "median": 18.606128692626953,
+       "ticks": 3609,
+       "runs": 10
+      },
+      {
+       "minute": 2,
+       "median": 15.258044242858887,
+       "ticks": 3433,
+       "runs": 10
+      },
+      {
+       "minute": 3,
+       "median": 15.640674591064453,
+       "ticks": 2782,
+       "runs": 10
+      },
+      {
+       "minute": 4,
+       "median": 15.833394050598145,
+       "ticks": 3504,
+       "runs": 10
+      },
+      {
+       "minute": 5,
+       "median": 16.13388729095459,
+       "ticks": 3603,
+       "runs": 10
+      },
+      {
+       "minute": 6,
+       "median": 25.858266830444336,
+       "ticks": 3837,
+       "runs": 10
+      },
+      {
+       "minute": 7,
+       "median": 15.622920036315918,
+       "ticks": 2947,
+       "runs": 10
+      },
+      {
+       "minute": 8,
+       "median": 16.371557235717773,
+       "ticks": 4279,
+       "runs": 10
+      },
+      {
+       "minute": 9,
+       "median": 15.758336544036865,
+       "ticks": 3849,
+       "runs": 10
+      },
+      {
+       "minute": 10,
+       "median": 15.93342924118042,
+       "ticks": 3001,
+       "runs": 10
+      },
+      {
+       "minute": 11,
+       "median": 16.146869659423828,
+       "ticks": 4277,
+       "runs": 10
+      },
+      {
+       "minute": 12,
+       "median": 16.198144912719727,
+       "ticks": 2715,
+       "runs": 10
+      },
+      {
+       "minute": 13,
+       "median": 16.33962059020996,
+       "ticks": 4291,
+       "runs": 10
+      },
+      {
+       "minute": 14,
+       "median": 16.175350189208984,
+       "ticks": 4513,
+       "runs": 10
+      },
+      {
+       "minute": 15,
+       "median": 15.851053476333618,
+       "ticks": 6000,
+       "runs": 10
+      },
+      {
+       "minute": 16,
+       "median": 16.740174770355225,
+       "ticks": 3006,
+       "runs": 10
+      },
+      {
+       "minute": 17,
+       "median": 14.880906105041504,
+       "ticks": 2091,
+       "runs": 7
+      },
+      {
+       "minute": 18,
+       "median": 15.979801177978516,
+       "ticks": 5097,
+       "runs": 10
+      },
+      {
+       "minute": 19,
+       "median": 15.902323961257935,
+       "ticks": 6000,
+       "runs": 10
+      },
+      {
+       "minute": 20,
+       "median": 15.728652477264404,
+       "ticks": 9,
+       "runs": 3
+      },
+      {
+       "minute": 21,
+       "median": 20.833515167236328,
+       "ticks": 4788,
+       "runs": 8
+      },
+      {
+       "minute": 22,
+       "median": 16.184946060180664,
+       "ticks": 5998,
+       "runs": 10
+      },
+      {
+       "minute": 23,
+       "median": 0.0,
+       "ticks": 243,
+       "runs": 10
+      }
+     ]
+    },
+    "edge:packets_per_flow": {
+     "ticks": 86789,
+     "runs_with_values": 10,
+     "spearman": {
+      "value": 0.061872835157616574,
+      "lo": 0.009087172805357169,
+      "hi": 0.14459325306926338,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 282.8873291015625,
+       "ticks": 2917,
+       "runs": 10
+      },
+      {
+       "minute": 1,
+       "median": 433.5430908203125,
+       "ticks": 3609,
+       "runs": 10
+      },
+      {
+       "minute": 2,
+       "median": 320.5450439453125,
+       "ticks": 3433,
+       "runs": 10
+      },
+      {
+       "minute": 3,
+       "median": 340.95343017578125,
+       "ticks": 2782,
+       "runs": 10
+      },
+      {
+       "minute": 4,
+       "median": 356.64459228515625,
+       "ticks": 3504,
+       "runs": 10
+      },
+      {
+       "minute": 5,
+       "median": 380.1739501953125,
+       "ticks": 3603,
+       "runs": 10
+      },
+      {
+       "minute": 6,
+       "median": 566.0393981933594,
+       "ticks": 3837,
+       "runs": 10
+      },
+      {
+       "minute": 7,
+       "median": 327.3429260253906,
+       "ticks": 2947,
+       "runs": 10
+      },
+      {
+       "minute": 8,
+       "median": 347.8387145996094,
+       "ticks": 4279,
+       "runs": 10
+      },
+      {
+       "minute": 9,
+       "median": 332.7978515625,
+       "ticks": 3849,
+       "runs": 10
+      },
+      {
+       "minute": 10,
+       "median": 335.2625732421875,
+       "ticks": 3001,
+       "runs": 10
+      },
+      {
+       "minute": 11,
+       "median": 345.28248596191406,
+       "ticks": 4277,
+       "runs": 10
+      },
+      {
+       "minute": 12,
+       "median": 357.1736755371094,
+       "ticks": 2715,
+       "runs": 10
+      },
+      {
+       "minute": 13,
+       "median": 364.6435852050781,
+       "ticks": 4291,
+       "runs": 10
+      },
+      {
+       "minute": 14,
+       "median": 359.25669860839844,
+       "ticks": 4513,
+       "runs": 10
+      },
+      {
+       "minute": 15,
+       "median": 347.62989044189453,
+       "ticks": 6000,
+       "runs": 10
+      },
+      {
+       "minute": 16,
+       "median": 363.4592514038086,
+       "ticks": 3006,
+       "runs": 10
+      },
+      {
+       "minute": 17,
+       "median": 321.77244567871094,
+       "ticks": 2091,
+       "runs": 7
+      },
+      {
+       "minute": 18,
+       "median": 335.6239318847656,
+       "ticks": 5097,
+       "runs": 10
+      },
+      {
+       "minute": 19,
+       "median": 337.70812225341797,
+       "ticks": 6000,
+       "runs": 10
+      },
+      {
+       "minute": 20,
+       "median": 326.10618591308594,
+       "ticks": 9,
+       "runs": 3
+      },
+      {
+       "minute": 21,
+       "median": 462.6971130371094,
+       "ticks": 4788,
+       "runs": 8
+      },
+      {
+       "minute": 22,
+       "median": 364.37156677246094,
+       "ticks": 5998,
+       "runs": 10
+      },
+      {
+       "minute": 23,
+       "median": 0.0,
+       "ticks": 243,
+       "runs": 10
+      }
+     ]
+    },
+    "edge:bytes_per_flow": {
+     "ticks": 86789,
+     "runs_with_values": 10,
+     "spearman": {
+      "value": 0.047368218631993156,
+      "lo": 0.0013331481264270053,
+      "hi": 0.11524996314113481,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 314061.265625,
+       "ticks": 2917,
+       "runs": 10
+      },
+      {
+       "minute": 1,
+       "median": 480352.8125,
+       "ticks": 3609,
+       "runs": 10
+      },
+      {
+       "minute": 2,
+       "median": 339437.109375,
+       "ticks": 3433,
+       "runs": 10
+      },
+      {
+       "minute": 3,
+       "median": 369705.8984375,
+       "ticks": 2782,
+       "runs": 10
+      },
+      {
+       "minute": 4,
+       "median": 386893.8984375,
+       "ticks": 3504,
+       "runs": 10
+      },
+      {
+       "minute": 5,
+       "median": 401528.640625,
+       "ticks": 3603,
+       "runs": 10
+      },
+      {
+       "minute": 6,
+       "median": 620601.46875,
+       "ticks": 3837,
+       "runs": 10
+      },
+      {
+       "minute": 7,
+       "median": 359689.40625,
+       "ticks": 2947,
+       "runs": 10
+      },
+      {
+       "minute": 8,
+       "median": 379802.46875,
+       "ticks": 4279,
+       "runs": 10
+      },
+      {
+       "minute": 9,
+       "median": 367608.890625,
+       "ticks": 3849,
+       "runs": 10
+      },
+      {
+       "minute": 10,
+       "median": 353218.375,
+       "ticks": 3001,
+       "runs": 10
+      },
+      {
+       "minute": 11,
+       "median": 367437.28125,
+       "ticks": 4277,
+       "runs": 10
+      },
+      {
+       "minute": 12,
+       "median": 381526.203125,
+       "ticks": 2715,
+       "runs": 10
+      },
+      {
+       "minute": 13,
+       "median": 394989.109375,
+       "ticks": 4291,
+       "runs": 10
+      },
+      {
+       "minute": 14,
+       "median": 386614.859375,
+       "ticks": 4513,
+       "runs": 10
+      },
+      {
+       "minute": 15,
+       "median": 374240.6796875,
+       "ticks": 6000,
+       "runs": 10
+      },
+      {
+       "minute": 16,
+       "median": 386327.484375,
+       "ticks": 3006,
+       "runs": 10
+      },
+      {
+       "minute": 17,
+       "median": 338262.703125,
+       "ticks": 2091,
+       "runs": 7
+      },
+      {
+       "minute": 18,
+       "median": 358151.078125,
+       "ticks": 5097,
+       "runs": 10
+      },
+      {
+       "minute": 19,
+       "median": 362030.515625,
+       "ticks": 6000,
+       "runs": 10
+      },
+      {
+       "minute": 20,
+       "median": 359102.234375,
+       "ticks": 9,
+       "runs": 3
+      },
+      {
+       "minute": 21,
+       "median": 501157.8671875,
+       "ticks": 4788,
+       "runs": 8
+      },
+      {
+       "minute": 22,
+       "median": 389545.5234375,
+       "ticks": 5998,
+       "runs": 10
+      },
+      {
+       "minute": 23,
+       "median": 0.0,
+       "ticks": 243,
+       "runs": 10
+      }
+     ]
+    }
+   }
+  },
+  "d2fdev": {
+   "runs": 12,
+   "normal_ticks": 135240,
+   "features": {
+    "node:rule_age": {
+     "ticks": 134971,
+     "runs_with_values": 12,
+     "spearman": {
+      "value": 0.801892317283503,
+      "lo": 0.7320588364645121,
+      "hi": 0.9056444723991647,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 15.083552360534668,
+       "ticks": 3511,
+       "runs": 12
+      },
+      {
+       "minute": 1,
+       "median": 15.014902114868164,
+       "ticks": 2471,
+       "runs": 12
+      },
+      {
+       "minute": 2,
+       "median": 20.630029678344727,
+       "ticks": 5717,
+       "runs": 12
+      },
+      {
+       "minute": 3,
+       "median": 22.60210132598877,
+       "ticks": 3338,
+       "runs": 12
+      },
+      {
+       "minute": 4,
+       "median": 22.2900447845459,
+       "ticks": 4871,
+       "runs": 12
+      },
+      {
+       "minute": 5,
+       "median": 22.960569381713867,
+       "ticks": 4120,
+       "runs": 12
+      },
+      {
+       "minute": 6,
+       "median": 24.16974449157715,
+       "ticks": 4264,
+       "runs": 12
+      },
+      {
+       "minute": 7,
+       "median": 22.884302139282227,
+       "ticks": 3565,
+       "runs": 12
+      },
+      {
+       "minute": 8,
+       "median": 25.621891021728516,
+       "ticks": 4280,
+       "runs": 12
+      },
+      {
+       "minute": 9,
+       "median": 25.809701919555664,
+       "ticks": 4718,
+       "runs": 12
+      },
+      {
+       "minute": 10,
+       "median": 26.243228912353516,
+       "ticks": 3893,
+       "runs": 12
+      },
+      {
+       "minute": 11,
+       "median": 26.31136703491211,
+       "ticks": 5053,
+       "runs": 12
+      },
+      {
+       "minute": 12,
+       "median": 28.439599990844727,
+       "ticks": 3506,
+       "runs": 12
+      },
+      {
+       "minute": 13,
+       "median": 27.812454223632812,
+       "ticks": 4549,
+       "runs": 12
+      },
+      {
+       "minute": 14,
+       "median": 29.760356903076172,
+       "ticks": 5052,
+       "runs": 12
+      },
+      {
+       "minute": 15,
+       "median": 30.451845169067383,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 16,
+       "median": 30.926422119140625,
+       "ticks": 3609,
+       "runs": 12
+      },
+      {
+       "minute": 17,
+       "median": 33.00316619873047,
+       "ticks": 2688,
+       "runs": 9
+      },
+      {
+       "minute": 18,
+       "median": 32.46623611450195,
+       "ticks": 6300,
+       "runs": 12
+      },
+      {
+       "minute": 19,
+       "median": 33.40938186645508,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 20,
+       "median": 38.07915115356445,
+       "ticks": 9,
+       "runs": 3
+      },
+      {
+       "minute": 21,
+       "median": 35.11152648925781,
+       "ticks": 5387,
+       "runs": 9
+      },
+      {
+       "minute": 22,
+       "median": 34.43293762207031,
+       "ticks": 7196,
+       "runs": 12
+      },
+      {
+       "minute": 23,
+       "median": 35.42626190185547,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 24,
+       "median": 35.99944496154785,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 25,
+       "median": 36.744632720947266,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 26,
+       "median": 37.877689361572266,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 27,
+       "median": 38.6978645324707,
+       "ticks": 3674,
+       "runs": 12
+      }
+     ]
+    },
+    "node:mem_util": {
+     "ticks": 135239,
+     "runs_with_values": 12,
+     "spearman": {
+      "value": 0.41153220987646116,
+      "lo": 0.3340380389890952,
+      "hi": 0.5281255722710909,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 0.04273609071969986,
+       "ticks": 3511,
+       "runs": 12
+      },
+      {
+       "minute": 1,
+       "median": 0.04378039762377739,
+       "ticks": 2471,
+       "runs": 12
+      },
+      {
+       "minute": 2,
+       "median": 0.05454287678003311,
+       "ticks": 5717,
+       "runs": 12
+      },
+      {
+       "minute": 3,
+       "median": 0.05586468428373337,
+       "ticks": 3339,
+       "runs": 12
+      },
+      {
+       "minute": 4,
+       "median": 0.05730836093425751,
+       "ticks": 4871,
+       "runs": 12
+      },
+      {
+       "minute": 5,
+       "median": 0.05914206802845001,
+       "ticks": 4120,
+       "runs": 12
+      },
+      {
+       "minute": 6,
+       "median": 0.06044067442417145,
+       "ticks": 4264,
+       "runs": 12
+      },
+      {
+       "minute": 7,
+       "median": 0.06303925067186356,
+       "ticks": 3565,
+       "runs": 12
+      },
+      {
+       "minute": 8,
+       "median": 0.06222130171954632,
+       "ticks": 4280,
+       "runs": 12
+      },
+      {
+       "minute": 9,
+       "median": 0.06374989449977875,
+       "ticks": 4718,
+       "runs": 12
+      },
+      {
+       "minute": 10,
+       "median": 0.06237976253032684,
+       "ticks": 3893,
+       "runs": 12
+      },
+      {
+       "minute": 11,
+       "median": 0.06237976253032684,
+       "ticks": 5053,
+       "runs": 12
+      },
+      {
+       "minute": 12,
+       "median": 0.06302885338664055,
+       "ticks": 3506,
+       "runs": 12
+      },
+      {
+       "minute": 13,
+       "median": 0.060997411608695984,
+       "ticks": 4549,
+       "runs": 12
+      },
+      {
+       "minute": 14,
+       "median": 0.060997411608695984,
+       "ticks": 5052,
+       "runs": 12
+      },
+      {
+       "minute": 15,
+       "median": 0.060055047273635864,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 16,
+       "median": 0.060997411608695984,
+       "ticks": 3609,
+       "runs": 12
+      },
+      {
+       "minute": 17,
+       "median": 0.061201151460409164,
+       "ticks": 2688,
+       "runs": 9
+      },
+      {
+       "minute": 18,
+       "median": 0.06187255121767521,
+       "ticks": 6300,
+       "runs": 12
+      },
+      {
+       "minute": 19,
+       "median": 0.06244082935154438,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 20,
+       "median": 0.0565757155418396,
+       "ticks": 9,
+       "runs": 3
+      },
+      {
+       "minute": 21,
+       "median": 0.059945814311504364,
+       "ticks": 5387,
+       "runs": 9
+      },
+      {
+       "minute": 22,
+       "median": 0.061888543888926506,
+       "ticks": 7196,
+       "runs": 12
+      },
+      {
+       "minute": 23,
+       "median": 0.0649128220975399,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 24,
+       "median": 0.06316704675555229,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 25,
+       "median": 0.06274398416280746,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 26,
+       "median": 0.06279321387410164,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 27,
+       "median": 0.06443039327859879,
+       "ticks": 3941,
+       "runs": 12
+      }
+     ]
+    },
+    "edge:flow_duration": {
+     "ticks": 134971,
+     "runs_with_values": 12,
+     "spearman": {
+      "value": 0.9524794045439775,
+      "lo": 0.9427016655280761,
+      "hi": 0.9706359166898223,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 13.273037433624268,
+       "ticks": 3511,
+       "runs": 12
+      },
+      {
+       "minute": 1,
+       "median": 15.800489902496338,
+       "ticks": 2471,
+       "runs": 12
+      },
+      {
+       "minute": 2,
+       "median": 19.922121047973633,
+       "ticks": 5717,
+       "runs": 12
+      },
+      {
+       "minute": 3,
+       "median": 23.111021995544434,
+       "ticks": 3338,
+       "runs": 12
+      },
+      {
+       "minute": 4,
+       "median": 24.001750946044922,
+       "ticks": 4871,
+       "runs": 12
+      },
+      {
+       "minute": 5,
+       "median": 25.560651779174805,
+       "ticks": 4120,
+       "runs": 12
+      },
+      {
+       "minute": 6,
+       "median": 27.388455867767334,
+       "ticks": 4264,
+       "runs": 12
+      },
+      {
+       "minute": 7,
+       "median": 27.428757667541504,
+       "ticks": 3565,
+       "runs": 12
+      },
+      {
+       "minute": 8,
+       "median": 30.17680263519287,
+       "ticks": 4280,
+       "runs": 12
+      },
+      {
+       "minute": 9,
+       "median": 32.121700286865234,
+       "ticks": 4718,
+       "runs": 12
+      },
+      {
+       "minute": 10,
+       "median": 33.63700294494629,
+       "ticks": 3893,
+       "runs": 12
+      },
+      {
+       "minute": 11,
+       "median": 34.923269271850586,
+       "ticks": 5053,
+       "runs": 12
+      },
+      {
+       "minute": 12,
+       "median": 37.19003105163574,
+       "ticks": 3506,
+       "runs": 12
+      },
+      {
+       "minute": 13,
+       "median": 37.30867576599121,
+       "ticks": 4549,
+       "runs": 12
+      },
+      {
+       "minute": 14,
+       "median": 39.593688011169434,
+       "ticks": 5052,
+       "runs": 12
+      },
+      {
+       "minute": 15,
+       "median": 42.02296829223633,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 16,
+       "median": 42.430870056152344,
+       "ticks": 3609,
+       "runs": 12
+      },
+      {
+       "minute": 17,
+       "median": 45.249918937683105,
+       "ticks": 2688,
+       "runs": 9
+      },
+      {
+       "minute": 18,
+       "median": 45.96839904785156,
+       "ticks": 6300,
+       "runs": 12
+      },
+      {
+       "minute": 19,
+       "median": 47.881635665893555,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 20,
+       "median": 50.95483589172363,
+       "ticks": 9,
+       "runs": 3
+      },
+      {
+       "minute": 21,
+       "median": 49.57016181945801,
+       "ticks": 5387,
+       "runs": 9
+      },
+      {
+       "minute": 22,
+       "median": 51.43952178955078,
+       "ticks": 7196,
+       "runs": 12
+      },
+      {
+       "minute": 23,
+       "median": 52.24506187438965,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 24,
+       "median": 54.00232696533203,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 25,
+       "median": 54.29669761657715,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 26,
+       "median": 56.840819358825684,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 27,
+       "median": 58.3060941696167,
+       "ticks": 3674,
+       "runs": 12
+      }
+     ]
+    },
+    "edge:packets_per_flow": {
+     "ticks": 134971,
+     "runs_with_values": 12,
+     "spearman": {
+      "value": 0.8568057575001754,
+      "lo": 0.6958689473335075,
+      "hi": 0.9808951536961046,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 369.05181884765625,
+       "ticks": 3511,
+       "runs": 12
+      },
+      {
+       "minute": 1,
+       "median": 447.9122772216797,
+       "ticks": 2471,
+       "runs": 12
+      },
+      {
+       "minute": 2,
+       "median": 667.9591369628906,
+       "ticks": 5717,
+       "runs": 12
+      },
+      {
+       "minute": 3,
+       "median": 803.7573547363281,
+       "ticks": 3338,
+       "runs": 12
+      },
+      {
+       "minute": 4,
+       "median": 891.8619995117188,
+       "ticks": 4871,
+       "runs": 12
+      },
+      {
+       "minute": 5,
+       "median": 969.2839813232422,
+       "ticks": 4120,
+       "runs": 12
+      },
+      {
+       "minute": 6,
+       "median": 1062.3109130859375,
+       "ticks": 4264,
+       "runs": 12
+      },
+      {
+       "minute": 7,
+       "median": 1148.4822998046875,
+       "ticks": 3565,
+       "runs": 12
+      },
+      {
+       "minute": 8,
+       "median": 1200.15283203125,
+       "ticks": 4280,
+       "runs": 12
+      },
+      {
+       "minute": 9,
+       "median": 1303.5760192871094,
+       "ticks": 4718,
+       "runs": 12
+      },
+      {
+       "minute": 10,
+       "median": 1382.4110107421875,
+       "ticks": 3893,
+       "runs": 12
+      },
+      {
+       "minute": 11,
+       "median": 1443.5040283203125,
+       "ticks": 5053,
+       "runs": 12
+      },
+      {
+       "minute": 12,
+       "median": 1608.8820495605469,
+       "ticks": 3506,
+       "runs": 12
+      },
+      {
+       "minute": 13,
+       "median": 1607.1634521484375,
+       "ticks": 4549,
+       "runs": 12
+      },
+      {
+       "minute": 14,
+       "median": 1738.3890075683594,
+       "ticks": 5052,
+       "runs": 12
+      },
+      {
+       "minute": 15,
+       "median": 1811.1185302734375,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 16,
+       "median": 1865.6005249023438,
+       "ticks": 3609,
+       "runs": 12
+      },
+      {
+       "minute": 17,
+       "median": 2010.0211791992188,
+       "ticks": 2688,
+       "runs": 9
+      },
+      {
+       "minute": 18,
+       "median": 2067.6844482421875,
+       "ticks": 6300,
+       "runs": 12
+      },
+      {
+       "minute": 19,
+       "median": 2203.5281372070312,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 20,
+       "median": 2387.0697021484375,
+       "ticks": 9,
+       "runs": 3
+      },
+      {
+       "minute": 21,
+       "median": 2386.34716796875,
+       "ticks": 5387,
+       "runs": 9
+      },
+      {
+       "minute": 22,
+       "median": 2427.4505004882812,
+       "ticks": 7196,
+       "runs": 12
+      },
+      {
+       "minute": 23,
+       "median": 2496.7221069335938,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 24,
+       "median": 2612.3839111328125,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 25,
+       "median": 2626.5230712890625,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 26,
+       "median": 2816.5344848632812,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 27,
+       "median": 2856.57763671875,
+       "ticks": 3674,
+       "runs": 12
+      }
+     ]
+    },
+    "edge:bytes_per_flow": {
+     "ticks": 134971,
+     "runs_with_values": 12,
+     "spearman": {
+      "value": 0.6005114354194923,
+      "lo": 0.5242483069091554,
+      "hi": 0.7654029884262068,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 341368.609375,
+       "ticks": 3511,
+       "runs": 12
+      },
+      {
+       "minute": 1,
+       "median": 383850.0,
+       "ticks": 2471,
+       "runs": 12
+      },
+      {
+       "minute": 2,
+       "median": 483018.671875,
+       "ticks": 5717,
+       "runs": 12
+      },
+      {
+       "minute": 3,
+       "median": 558389.5625,
+       "ticks": 3338,
+       "runs": 12
+      },
+      {
+       "minute": 4,
+       "median": 541458.9375,
+       "ticks": 4871,
+       "runs": 12
+      },
+      {
+       "minute": 5,
+       "median": 558337.90625,
+       "ticks": 4120,
+       "runs": 12
+      },
+      {
+       "minute": 6,
+       "median": 577398.828125,
+       "ticks": 4264,
+       "runs": 12
+      },
+      {
+       "minute": 7,
+       "median": 547623.71875,
+       "ticks": 3565,
+       "runs": 12
+      },
+      {
+       "minute": 8,
+       "median": 560994.15625,
+       "ticks": 4280,
+       "runs": 12
+      },
+      {
+       "minute": 9,
+       "median": 550373.5625,
+       "ticks": 4718,
+       "runs": 12
+      },
+      {
+       "minute": 10,
+       "median": 562277.15625,
+       "ticks": 3893,
+       "runs": 12
+      },
+      {
+       "minute": 11,
+       "median": 579472.15625,
+       "ticks": 5053,
+       "runs": 12
+      },
+      {
+       "minute": 12,
+       "median": 618014.65625,
+       "ticks": 3506,
+       "runs": 12
+      },
+      {
+       "minute": 13,
+       "median": 570608.3125,
+       "ticks": 4549,
+       "runs": 12
+      },
+      {
+       "minute": 14,
+       "median": 590743.75,
+       "ticks": 5052,
+       "runs": 12
+      },
+      {
+       "minute": 15,
+       "median": 635002.6875,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 16,
+       "median": 625443.90625,
+       "ticks": 3609,
+       "runs": 12
+      },
+      {
+       "minute": 17,
+       "median": 675387.046875,
+       "ticks": 2688,
+       "runs": 9
+      },
+      {
+       "minute": 18,
+       "median": 660478.859375,
+       "ticks": 6300,
+       "runs": 12
+      },
+      {
+       "minute": 19,
+       "median": 686413.703125,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 20,
+       "median": 770577.6875,
+       "ticks": 9,
+       "runs": 3
+      },
+      {
+       "minute": 21,
+       "median": 700379.34375,
+       "ticks": 5387,
+       "runs": 9
+      },
+      {
+       "minute": 22,
+       "median": 683427.390625,
+       "ticks": 7196,
+       "runs": 12
+      },
+      {
+       "minute": 23,
+       "median": 710024.5625,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 24,
+       "median": 733248.28125,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 25,
+       "median": 738869.203125,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 26,
+       "median": 804578.28125,
+       "ticks": 7200,
+       "runs": 12
+      },
+      {
+       "minute": 27,
+       "median": 740661.46875,
+       "ticks": 3674,
+       "runs": 12
+      }
+     ]
+    }
+   }
+  },
+  "d2ffresh": {
+   "runs": 24,
+   "normal_ticks": 158841,
+   "features": {
+    "node:rule_age": {
+     "ticks": 158308,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.6846893286059004,
+      "lo": 0.6269590254925596,
+      "hi": 0.7732408635474867,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 14.573341369628906,
+       "ticks": 7045,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 17.231191635131836,
+       "ticks": 8409,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 19.33304786682129,
+       "ticks": 5686,
+       "runs": 15
+      },
+      {
+       "minute": 3,
+       "median": 20.512155532836914,
+       "ticks": 8101,
+       "runs": 24
+      },
+      {
+       "minute": 4,
+       "median": 21.654199600219727,
+       "ticks": 6588,
+       "runs": 17
+      },
+      {
+       "minute": 5,
+       "median": 21.32602882385254,
+       "ticks": 7491,
+       "runs": 22
+      },
+      {
+       "minute": 6,
+       "median": 21.204959869384766,
+       "ticks": 7207,
+       "runs": 17
+      },
+      {
+       "minute": 7,
+       "median": 22.86867904663086,
+       "ticks": 8083,
+       "runs": 21
+      },
+      {
+       "minute": 8,
+       "median": 23.162857055664062,
+       "ticks": 8096,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 25.10841178894043,
+       "ticks": 6298,
+       "runs": 16
+      },
+      {
+       "minute": 10,
+       "median": 24.278499603271484,
+       "ticks": 7194,
+       "runs": 21
+      },
+      {
+       "minute": 11,
+       "median": 24.508264541625977,
+       "ticks": 6895,
+       "runs": 18
+      },
+      {
+       "minute": 12,
+       "median": 25.95760726928711,
+       "ticks": 8094,
+       "runs": 21
+      },
+      {
+       "minute": 13,
+       "median": 26.964820861816406,
+       "ticks": 8101,
+       "runs": 21
+      },
+      {
+       "minute": 14,
+       "median": 28.094892501831055,
+       "ticks": 7491,
+       "runs": 20
+      },
+      {
+       "minute": 15,
+       "median": 29.06416130065918,
+       "ticks": 7805,
+       "runs": 22
+      },
+      {
+       "minute": 16,
+       "median": 30.32954216003418,
+       "ticks": 8395,
+       "runs": 21
+      },
+      {
+       "minute": 17,
+       "median": 29.98719596862793,
+       "ticks": 8691,
+       "runs": 24
+      },
+      {
+       "minute": 18,
+       "median": 29.852069854736328,
+       "ticks": 6006,
+       "runs": 13
+      },
+      {
+       "minute": 19,
+       "median": 30.031267166137695,
+       "ticks": 9282,
+       "runs": 24
+      },
+      {
+       "minute": 20,
+       "median": 31.430072784423828,
+       "ticks": 7350,
+       "runs": 24
+      }
+     ]
+    },
+    "node:mem_util": {
+     "ticks": 158841,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.5647651707939847,
+      "lo": 0.5025582888178597,
+      "hi": 0.628131847044734,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 0.04309690743684769,
+       "ticks": 7045,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 0.044325411319732666,
+       "ticks": 8409,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 0.046552225947380066,
+       "ticks": 5686,
+       "runs": 15
+      },
+      {
+       "minute": 3,
+       "median": 0.049385759979486465,
+       "ticks": 8101,
+       "runs": 24
+      },
+      {
+       "minute": 4,
+       "median": 0.051515622064471245,
+       "ticks": 6588,
+       "runs": 17
+      },
+      {
+       "minute": 5,
+       "median": 0.05295909196138382,
+       "ticks": 7491,
+       "runs": 22
+      },
+      {
+       "minute": 6,
+       "median": 0.05597904324531555,
+       "ticks": 7207,
+       "runs": 17
+      },
+      {
+       "minute": 7,
+       "median": 0.05811610817909241,
+       "ticks": 8083,
+       "runs": 21
+      },
+      {
+       "minute": 8,
+       "median": 0.059801969677209854,
+       "ticks": 8096,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 0.06269074231386185,
+       "ticks": 6298,
+       "runs": 16
+      },
+      {
+       "minute": 10,
+       "median": 0.06303013116121292,
+       "ticks": 7194,
+       "runs": 21
+      },
+      {
+       "minute": 11,
+       "median": 0.0635966882109642,
+       "ticks": 6895,
+       "runs": 18
+      },
+      {
+       "minute": 12,
+       "median": 0.06396298483014107,
+       "ticks": 8094,
+       "runs": 21
+      },
+      {
+       "minute": 13,
+       "median": 0.0631265714764595,
+       "ticks": 8101,
+       "runs": 21
+      },
+      {
+       "minute": 14,
+       "median": 0.05627971887588501,
+       "ticks": 7491,
+       "runs": 20
+      },
+      {
+       "minute": 15,
+       "median": 0.055754855275154114,
+       "ticks": 7805,
+       "runs": 22
+      },
+      {
+       "minute": 16,
+       "median": 0.05698157474398613,
+       "ticks": 8395,
+       "runs": 21
+      },
+      {
+       "minute": 17,
+       "median": 0.05642314255237579,
+       "ticks": 8691,
+       "runs": 24
+      },
+      {
+       "minute": 18,
+       "median": 0.056462809443473816,
+       "ticks": 6006,
+       "runs": 13
+      },
+      {
+       "minute": 19,
+       "median": 0.0587148517370224,
+       "ticks": 9282,
+       "runs": 24
+      },
+      {
+       "minute": 20,
+       "median": 0.059261079877614975,
+       "ticks": 7883,
+       "runs": 24
+      }
+     ]
+    },
+    "edge:flow_duration": {
+     "ticks": 158308,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.9096033813739057,
+      "lo": 0.890112942251716,
+      "hi": 0.9340397064443674,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 12.793400764465332,
+       "ticks": 7045,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 15.827006340026855,
+       "ticks": 8409,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 18.700684070587158,
+       "ticks": 5686,
+       "runs": 15
+      },
+      {
+       "minute": 3,
+       "median": 20.288345336914062,
+       "ticks": 8101,
+       "runs": 24
+      },
+      {
+       "minute": 4,
+       "median": 23.59270191192627,
+       "ticks": 6588,
+       "runs": 17
+      },
+      {
+       "minute": 5,
+       "median": 23.819663047790527,
+       "ticks": 7491,
+       "runs": 22
+      },
+      {
+       "minute": 6,
+       "median": 25.32250213623047,
+       "ticks": 7207,
+       "runs": 17
+      },
+      {
+       "minute": 7,
+       "median": 28.58108615875244,
+       "ticks": 8083,
+       "runs": 21
+      },
+      {
+       "minute": 8,
+       "median": 29.182740688323975,
+       "ticks": 8096,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 30.703078269958496,
+       "ticks": 6298,
+       "runs": 16
+      },
+      {
+       "minute": 10,
+       "median": 32.463693618774414,
+       "ticks": 7194,
+       "runs": 21
+      },
+      {
+       "minute": 11,
+       "median": 34.643699645996094,
+       "ticks": 6895,
+       "runs": 18
+      },
+      {
+       "minute": 12,
+       "median": 36.36209774017334,
+       "ticks": 8094,
+       "runs": 21
+      },
+      {
+       "minute": 13,
+       "median": 36.65840148925781,
+       "ticks": 8101,
+       "runs": 21
+      },
+      {
+       "minute": 14,
+       "median": 37.88696479797363,
+       "ticks": 7491,
+       "runs": 20
+      },
+      {
+       "minute": 15,
+       "median": 39.42242240905762,
+       "ticks": 7805,
+       "runs": 22
+      },
+      {
+       "minute": 16,
+       "median": 41.50444221496582,
+       "ticks": 8395,
+       "runs": 21
+      },
+      {
+       "minute": 17,
+       "median": 43.085344314575195,
+       "ticks": 8691,
+       "runs": 24
+      },
+      {
+       "minute": 18,
+       "median": 43.29868698120117,
+       "ticks": 6006,
+       "runs": 13
+      },
+      {
+       "minute": 19,
+       "median": 43.48567581176758,
+       "ticks": 9282,
+       "runs": 24
+      },
+      {
+       "minute": 20,
+       "median": 44.4335880279541,
+       "ticks": 7350,
+       "runs": 24
+      }
+     ]
+    },
+    "edge:packets_per_flow": {
+     "ticks": 158308,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.9560491291542289,
+      "lo": 0.9381244288867466,
+      "hi": 0.9759907906418019,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 321.9378204345703,
+       "ticks": 7045,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 434.6332092285156,
+       "ticks": 8409,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 604.4996643066406,
+       "ticks": 5686,
+       "runs": 15
+      },
+      {
+       "minute": 3,
+       "median": 683.6433715820312,
+       "ticks": 8101,
+       "runs": 24
+      },
+      {
+       "minute": 4,
+       "median": 782.2330474853516,
+       "ticks": 6588,
+       "runs": 17
+      },
+      {
+       "minute": 5,
+       "median": 840.0003051757812,
+       "ticks": 7491,
+       "runs": 22
+      },
+      {
+       "minute": 6,
+       "median": 926.7699279785156,
+       "ticks": 7207,
+       "runs": 17
+      },
+      {
+       "minute": 7,
+       "median": 1048.0706787109375,
+       "ticks": 8083,
+       "runs": 21
+      },
+      {
+       "minute": 8,
+       "median": 1092.37451171875,
+       "ticks": 8096,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 1237.5096740722656,
+       "ticks": 6298,
+       "runs": 16
+      },
+      {
+       "minute": 10,
+       "median": 1286.4574584960938,
+       "ticks": 7194,
+       "runs": 21
+      },
+      {
+       "minute": 11,
+       "median": 1366.3619384765625,
+       "ticks": 6895,
+       "runs": 18
+      },
+      {
+       "minute": 12,
+       "median": 1495.3923034667969,
+       "ticks": 8094,
+       "runs": 21
+      },
+      {
+       "minute": 13,
+       "median": 1566.5267944335938,
+       "ticks": 8101,
+       "runs": 21
+      },
+      {
+       "minute": 14,
+       "median": 1656.470947265625,
+       "ticks": 7491,
+       "runs": 20
+      },
+      {
+       "minute": 15,
+       "median": 1756.1792602539062,
+       "ticks": 7805,
+       "runs": 22
+      },
+      {
+       "minute": 16,
+       "median": 1868.0726928710938,
+       "ticks": 8395,
+       "runs": 21
+      },
+      {
+       "minute": 17,
+       "median": 1912.3527221679688,
+       "ticks": 8691,
+       "runs": 24
+      },
+      {
+       "minute": 18,
+       "median": 1975.7054443359375,
+       "ticks": 6006,
+       "runs": 13
+      },
+      {
+       "minute": 19,
+       "median": 2104.8770141601562,
+       "ticks": 9282,
+       "runs": 24
+      },
+      {
+       "minute": 20,
+       "median": 2130.1044311523438,
+       "ticks": 7350,
+       "runs": 24
+      }
+     ]
+    },
+    "edge:bytes_per_flow": {
+     "ticks": 158308,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.49131033773240007,
+      "lo": 0.39625249017515635,
+      "hi": 0.638717181667371,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 278610.5625,
+       "ticks": 7045,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 359830.34375,
+       "ticks": 8409,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 421855.9375,
+       "ticks": 5686,
+       "runs": 15
+      },
+      {
+       "minute": 3,
+       "median": 422341.5,
+       "ticks": 8101,
+       "runs": 24
+      },
+      {
+       "minute": 4,
+       "median": 451532.5234375,
+       "ticks": 6588,
+       "runs": 17
+      },
+      {
+       "minute": 5,
+       "median": 429863.34375,
+       "ticks": 7491,
+       "runs": 22
+      },
+      {
+       "minute": 6,
+       "median": 460004.515625,
+       "ticks": 7207,
+       "runs": 17
+      },
+      {
+       "minute": 7,
+       "median": 472922.359375,
+       "ticks": 8083,
+       "runs": 21
+      },
+      {
+       "minute": 8,
+       "median": 447933.265625,
+       "ticks": 8096,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 485238.15625,
+       "ticks": 6298,
+       "runs": 16
+      },
+      {
+       "minute": 10,
+       "median": 484475.421875,
+       "ticks": 7194,
+       "runs": 21
+      },
+      {
+       "minute": 11,
+       "median": 484972.90625,
+       "ticks": 6895,
+       "runs": 18
+      },
+      {
+       "minute": 12,
+       "median": 493372.484375,
+       "ticks": 8094,
+       "runs": 21
+      },
+      {
+       "minute": 13,
+       "median": 524530.890625,
+       "ticks": 8101,
+       "runs": 21
+      },
+      {
+       "minute": 14,
+       "median": 531749.34375,
+       "ticks": 7491,
+       "runs": 20
+      },
+      {
+       "minute": 15,
+       "median": 541508.34375,
+       "ticks": 7805,
+       "runs": 22
+      },
+      {
+       "minute": 16,
+       "median": 560887.59375,
+       "ticks": 8395,
+       "runs": 21
+      },
+      {
+       "minute": 17,
+       "median": 552460.0625,
+       "ticks": 8691,
+       "runs": 24
+      },
+      {
+       "minute": 18,
+       "median": 541089.953125,
+       "ticks": 6006,
+       "runs": 13
+      },
+      {
+       "minute": 19,
+       "median": 553736.875,
+       "ticks": 9282,
+       "runs": 24
+      },
+      {
+       "minute": 20,
+       "median": 556432.5625,
+       "ticks": 7350,
+       "runs": 24
+      }
+     ]
+    }
+   }
+  },
+  "d2rdev": {
+   "runs": 24,
+   "normal_ticks": 248693,
+   "features": {
+    "node:rule_age": {
+     "ticks": 248162,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.7447729847525838,
+      "lo": 0.6635517480566664,
+      "hi": 0.8444231322077438,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 14.58398962020874,
+       "ticks": 7040,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 17.671982765197754,
+       "ticks": 9014,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 19.894939422607422,
+       "ticks": 9983,
+       "runs": 22
+      },
+      {
+       "minute": 3,
+       "median": 20.364704132080078,
+       "ticks": 7700,
+       "runs": 23
+      },
+      {
+       "minute": 4,
+       "median": 20.570783615112305,
+       "ticks": 10219,
+       "runs": 22
+      },
+      {
+       "minute": 5,
+       "median": 21.624067306518555,
+       "ticks": 9640,
+       "runs": 24
+      },
+      {
+       "minute": 6,
+       "median": 21.606764793395996,
+       "ticks": 10910,
+       "runs": 24
+      },
+      {
+       "minute": 7,
+       "median": 22.66811180114746,
+       "ticks": 9480,
+       "runs": 24
+      },
+      {
+       "minute": 8,
+       "median": 23.759334564208984,
+       "ticks": 10871,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 24.437213897705078,
+       "ticks": 9729,
+       "runs": 24
+      },
+      {
+       "minute": 10,
+       "median": 24.748044967651367,
+       "ticks": 9704,
+       "runs": 24
+      },
+      {
+       "minute": 11,
+       "median": 24.844167709350586,
+       "ticks": 8800,
+       "runs": 24
+      },
+      {
+       "minute": 12,
+       "median": 26.21227264404297,
+       "ticks": 8626,
+       "runs": 24
+      },
+      {
+       "minute": 13,
+       "median": 26.30794048309326,
+       "ticks": 9744,
+       "runs": 22
+      },
+      {
+       "minute": 14,
+       "median": 27.421855926513672,
+       "ticks": 9157,
+       "runs": 24
+      },
+      {
+       "minute": 15,
+       "median": 28.105276107788086,
+       "ticks": 10428,
+       "runs": 24
+      },
+      {
+       "minute": 16,
+       "median": 29.112789154052734,
+       "ticks": 9301,
+       "runs": 24
+      },
+      {
+       "minute": 17,
+       "median": 29.57547378540039,
+       "ticks": 10429,
+       "runs": 24
+      },
+      {
+       "minute": 18,
+       "median": 30.72054100036621,
+       "ticks": 9565,
+       "runs": 23
+      },
+      {
+       "minute": 19,
+       "median": 30.213947296142578,
+       "ticks": 9946,
+       "runs": 24
+      },
+      {
+       "minute": 20,
+       "median": 31.68994140625,
+       "ticks": 9569,
+       "runs": 24
+      },
+      {
+       "minute": 21,
+       "median": 31.74744987487793,
+       "ticks": 10440,
+       "runs": 23
+      },
+      {
+       "minute": 22,
+       "median": 32.70624923706055,
+       "ticks": 9722,
+       "runs": 24
+      },
+      {
+       "minute": 23,
+       "median": 32.61293411254883,
+       "ticks": 9045,
+       "runs": 22
+      },
+      {
+       "minute": 24,
+       "median": 33.88807678222656,
+       "ticks": 9295,
+       "runs": 23
+      },
+      {
+       "minute": 25,
+       "median": 35.3929443359375,
+       "ticks": 5775,
+       "runs": 18
+      },
+      {
+       "minute": 26,
+       "median": 37.75286674499512,
+       "ticks": 3210,
+       "runs": 9
+      },
+      {
+       "minute": 27,
+       "median": 41.15582275390625,
+       "ticks": 820,
+       "runs": 3
+      }
+     ]
+    },
+    "node:mem_util": {
+     "ticks": 248693,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.5865515579166862,
+      "lo": 0.5011355599955595,
+      "hi": 0.6679518821323909,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 0.043176453560590744,
+       "ticks": 7040,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 0.04438442178070545,
+       "ticks": 9014,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 0.0471440926194191,
+       "ticks": 9983,
+       "runs": 22
+      },
+      {
+       "minute": 3,
+       "median": 0.049112383276224136,
+       "ticks": 7700,
+       "runs": 23
+      },
+      {
+       "minute": 4,
+       "median": 0.052050963044166565,
+       "ticks": 10219,
+       "runs": 22
+      },
+      {
+       "minute": 5,
+       "median": 0.055938657373189926,
+       "ticks": 9640,
+       "runs": 24
+      },
+      {
+       "minute": 6,
+       "median": 0.05796461179852486,
+       "ticks": 10910,
+       "runs": 24
+      },
+      {
+       "minute": 7,
+       "median": 0.05939536727964878,
+       "ticks": 9480,
+       "runs": 24
+      },
+      {
+       "minute": 8,
+       "median": 0.06090620160102844,
+       "ticks": 10871,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 0.06200893595814705,
+       "ticks": 9729,
+       "runs": 24
+      },
+      {
+       "minute": 10,
+       "median": 0.06068267859518528,
+       "ticks": 9704,
+       "runs": 24
+      },
+      {
+       "minute": 11,
+       "median": 0.0608170498162508,
+       "ticks": 8800,
+       "runs": 24
+      },
+      {
+       "minute": 12,
+       "median": 0.05792921781539917,
+       "ticks": 8626,
+       "runs": 24
+      },
+      {
+       "minute": 13,
+       "median": 0.05831815302371979,
+       "ticks": 9744,
+       "runs": 22
+      },
+      {
+       "minute": 14,
+       "median": 0.06067395210266113,
+       "ticks": 9157,
+       "runs": 24
+      },
+      {
+       "minute": 15,
+       "median": 0.0610097236931324,
+       "ticks": 10428,
+       "runs": 24
+      },
+      {
+       "minute": 16,
+       "median": 0.06308955699205399,
+       "ticks": 9301,
+       "runs": 24
+      },
+      {
+       "minute": 17,
+       "median": 0.0654108002781868,
+       "ticks": 10429,
+       "runs": 24
+      },
+      {
+       "minute": 18,
+       "median": 0.06586757302284241,
+       "ticks": 9565,
+       "runs": 23
+      },
+      {
+       "minute": 19,
+       "median": 0.06149481236934662,
+       "ticks": 9946,
+       "runs": 24
+      },
+      {
+       "minute": 20,
+       "median": 0.06250792741775513,
+       "ticks": 9569,
+       "runs": 24
+      },
+      {
+       "minute": 21,
+       "median": 0.064034603536129,
+       "ticks": 10440,
+       "runs": 23
+      },
+      {
+       "minute": 22,
+       "median": 0.06427782773971558,
+       "ticks": 9722,
+       "runs": 24
+      },
+      {
+       "minute": 23,
+       "median": 0.06397250294685364,
+       "ticks": 9067,
+       "runs": 22
+      },
+      {
+       "minute": 24,
+       "median": 0.0607776902616024,
+       "ticks": 9391,
+       "runs": 23
+      },
+      {
+       "minute": 25,
+       "median": 0.06532146036624908,
+       "ticks": 5988,
+       "runs": 19
+      },
+      {
+       "minute": 26,
+       "median": 0.0659744180738926,
+       "ticks": 3344,
+       "runs": 9
+      },
+      {
+       "minute": 27,
+       "median": 0.06559544429183006,
+       "ticks": 886,
+       "runs": 3
+      }
+     ]
+    },
+    "edge:flow_duration": {
+     "ticks": 248162,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.9261033853803715,
+      "lo": 0.9092481871494197,
+      "hi": 0.9483098580316338,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 12.761951684951782,
+       "ticks": 7040,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 16.402657985687256,
+       "ticks": 9014,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 19.77229118347168,
+       "ticks": 9983,
+       "runs": 22
+      },
+      {
+       "minute": 3,
+       "median": 21.35193395614624,
+       "ticks": 7700,
+       "runs": 23
+      },
+      {
+       "minute": 4,
+       "median": 22.201353073120117,
+       "ticks": 10219,
+       "runs": 22
+      },
+      {
+       "minute": 5,
+       "median": 24.277613639831543,
+       "ticks": 9640,
+       "runs": 24
+      },
+      {
+       "minute": 6,
+       "median": 25.646757125854492,
+       "ticks": 10910,
+       "runs": 24
+      },
+      {
+       "minute": 7,
+       "median": 27.465604782104492,
+       "ticks": 9480,
+       "runs": 24
+      },
+      {
+       "minute": 8,
+       "median": 29.10739517211914,
+       "ticks": 10871,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 30.9744873046875,
+       "ticks": 9729,
+       "runs": 24
+      },
+      {
+       "minute": 10,
+       "median": 32.04957342147827,
+       "ticks": 9704,
+       "runs": 24
+      },
+      {
+       "minute": 11,
+       "median": 33.960997581481934,
+       "ticks": 8800,
+       "runs": 24
+      },
+      {
+       "minute": 12,
+       "median": 35.07009983062744,
+       "ticks": 8626,
+       "runs": 24
+      },
+      {
+       "minute": 13,
+       "median": 36.54781150817871,
+       "ticks": 9744,
+       "runs": 22
+      },
+      {
+       "minute": 14,
+       "median": 37.0954475402832,
+       "ticks": 9157,
+       "runs": 24
+      },
+      {
+       "minute": 15,
+       "median": 37.89451599121094,
+       "ticks": 10428,
+       "runs": 24
+      },
+      {
+       "minute": 16,
+       "median": 40.647972106933594,
+       "ticks": 9301,
+       "runs": 24
+      },
+      {
+       "minute": 17,
+       "median": 41.34096717834473,
+       "ticks": 10429,
+       "runs": 24
+      },
+      {
+       "minute": 18,
+       "median": 41.86505317687988,
+       "ticks": 9565,
+       "runs": 23
+      },
+      {
+       "minute": 19,
+       "median": 44.24905014038086,
+       "ticks": 9946,
+       "runs": 24
+      },
+      {
+       "minute": 20,
+       "median": 45.96980285644531,
+       "ticks": 9569,
+       "runs": 24
+      },
+      {
+       "minute": 21,
+       "median": 47.36302089691162,
+       "ticks": 10440,
+       "runs": 23
+      },
+      {
+       "minute": 22,
+       "median": 46.105831146240234,
+       "ticks": 9722,
+       "runs": 24
+      },
+      {
+       "minute": 23,
+       "median": 49.50473976135254,
+       "ticks": 9045,
+       "runs": 22
+      },
+      {
+       "minute": 24,
+       "median": 49.0997257232666,
+       "ticks": 9295,
+       "runs": 23
+      },
+      {
+       "minute": 25,
+       "median": 53.78525161743164,
+       "ticks": 5775,
+       "runs": 18
+      },
+      {
+       "minute": 26,
+       "median": 56.03343677520752,
+       "ticks": 3210,
+       "runs": 9
+      },
+      {
+       "minute": 27,
+       "median": 56.98887920379639,
+       "ticks": 820,
+       "runs": 3
+      }
+     ]
+    },
+    "edge:packets_per_flow": {
+     "ticks": 248162,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.9297201035918595,
+      "lo": 0.8736349124239502,
+      "hi": 0.9727197926614867,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 339.9702453613281,
+       "ticks": 7040,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 451.3546600341797,
+       "ticks": 9014,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 611.4844055175781,
+       "ticks": 9983,
+       "runs": 22
+      },
+      {
+       "minute": 3,
+       "median": 684.653564453125,
+       "ticks": 7700,
+       "runs": 23
+      },
+      {
+       "minute": 4,
+       "median": 774.7395629882812,
+       "ticks": 10219,
+       "runs": 22
+      },
+      {
+       "minute": 5,
+       "median": 867.1603698730469,
+       "ticks": 9640,
+       "runs": 24
+      },
+      {
+       "minute": 6,
+       "median": 961.4008636474609,
+       "ticks": 10910,
+       "runs": 24
+      },
+      {
+       "minute": 7,
+       "median": 1045.6238708496094,
+       "ticks": 9480,
+       "runs": 24
+      },
+      {
+       "minute": 8,
+       "median": 1148.5513305664062,
+       "ticks": 10871,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 1242.0570678710938,
+       "ticks": 9729,
+       "runs": 24
+      },
+      {
+       "minute": 10,
+       "median": 1313.8074645996094,
+       "ticks": 9704,
+       "runs": 24
+      },
+      {
+       "minute": 11,
+       "median": 1417.8307800292969,
+       "ticks": 8800,
+       "runs": 24
+      },
+      {
+       "minute": 12,
+       "median": 1502.1307678222656,
+       "ticks": 8626,
+       "runs": 24
+      },
+      {
+       "minute": 13,
+       "median": 1552.6084594726562,
+       "ticks": 9744,
+       "runs": 22
+      },
+      {
+       "minute": 14,
+       "median": 1635.33203125,
+       "ticks": 9157,
+       "runs": 24
+      },
+      {
+       "minute": 15,
+       "median": 1746.9214477539062,
+       "ticks": 10428,
+       "runs": 24
+      },
+      {
+       "minute": 16,
+       "median": 1844.3013305664062,
+       "ticks": 9301,
+       "runs": 24
+      },
+      {
+       "minute": 17,
+       "median": 1932.566162109375,
+       "ticks": 10429,
+       "runs": 24
+      },
+      {
+       "minute": 18,
+       "median": 2022.1542358398438,
+       "ticks": 9565,
+       "runs": 23
+      },
+      {
+       "minute": 19,
+       "median": 2135.1752319335938,
+       "ticks": 9946,
+       "runs": 24
+      },
+      {
+       "minute": 20,
+       "median": 2257.3551025390625,
+       "ticks": 9569,
+       "runs": 24
+      },
+      {
+       "minute": 21,
+       "median": 2292.042724609375,
+       "ticks": 10440,
+       "runs": 23
+      },
+      {
+       "minute": 22,
+       "median": 2420.3595581054688,
+       "ticks": 9722,
+       "runs": 24
+      },
+      {
+       "minute": 23,
+       "median": 2437.36474609375,
+       "ticks": 9045,
+       "runs": 22
+      },
+      {
+       "minute": 24,
+       "median": 2623.469970703125,
+       "ticks": 9295,
+       "runs": 23
+      },
+      {
+       "minute": 25,
+       "median": 2657.830810546875,
+       "ticks": 5775,
+       "runs": 18
+      },
+      {
+       "minute": 26,
+       "median": 2816.1848754882812,
+       "ticks": 3210,
+       "runs": 9
+      },
+      {
+       "minute": 27,
+       "median": 2952.5257568359375,
+       "ticks": 820,
+       "runs": 3
+      }
+     ]
+    },
+    "edge:bytes_per_flow": {
+     "ticks": 248162,
+     "runs_with_values": 24,
+     "spearman": {
+      "value": 0.6114991215433545,
+      "lo": 0.5548202516518065,
+      "hi": 0.694709240951496,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 304778.6796875,
+       "ticks": 7040,
+       "runs": 24
+      },
+      {
+       "minute": 1,
+       "median": 378926.96875,
+       "ticks": 9014,
+       "runs": 24
+      },
+      {
+       "minute": 2,
+       "median": 421652.1875,
+       "ticks": 9983,
+       "runs": 22
+      },
+      {
+       "minute": 3,
+       "median": 423200.5625,
+       "ticks": 7700,
+       "runs": 23
+      },
+      {
+       "minute": 4,
+       "median": 450897.734375,
+       "ticks": 10219,
+       "runs": 22
+      },
+      {
+       "minute": 5,
+       "median": 447104.984375,
+       "ticks": 9640,
+       "runs": 24
+      },
+      {
+       "minute": 6,
+       "median": 482886.484375,
+       "ticks": 10910,
+       "runs": 24
+      },
+      {
+       "minute": 7,
+       "median": 491389.4375,
+       "ticks": 9480,
+       "runs": 24
+      },
+      {
+       "minute": 8,
+       "median": 495180.328125,
+       "ticks": 10871,
+       "runs": 23
+      },
+      {
+       "minute": 9,
+       "median": 502697.515625,
+       "ticks": 9729,
+       "runs": 24
+      },
+      {
+       "minute": 10,
+       "median": 521848.2890625,
+       "ticks": 9704,
+       "runs": 24
+      },
+      {
+       "minute": 11,
+       "median": 524145.015625,
+       "ticks": 8800,
+       "runs": 24
+      },
+      {
+       "minute": 12,
+       "median": 524128.90625,
+       "ticks": 8626,
+       "runs": 24
+      },
+      {
+       "minute": 13,
+       "median": 530232.4140625,
+       "ticks": 9744,
+       "runs": 22
+      },
+      {
+       "minute": 14,
+       "median": 516181.0625,
+       "ticks": 9157,
+       "runs": 24
+      },
+      {
+       "minute": 15,
+       "median": 555595.0625,
+       "ticks": 10428,
+       "runs": 24
+      },
+      {
+       "minute": 16,
+       "median": 551104.03125,
+       "ticks": 9301,
+       "runs": 24
+      },
+      {
+       "minute": 17,
+       "median": 573218.28125,
+       "ticks": 10429,
+       "runs": 24
+      },
+      {
+       "minute": 18,
+       "median": 581896.34375,
+       "ticks": 9565,
+       "runs": 23
+      },
+      {
+       "minute": 19,
+       "median": 602527.796875,
+       "ticks": 9946,
+       "runs": 24
+      },
+      {
+       "minute": 20,
+       "median": 592162.59375,
+       "ticks": 9569,
+       "runs": 24
+      },
+      {
+       "minute": 21,
+       "median": 624452.515625,
+       "ticks": 10440,
+       "runs": 23
+      },
+      {
+       "minute": 22,
+       "median": 612728.1875,
+       "ticks": 9722,
+       "runs": 24
+      },
+      {
+       "minute": 23,
+       "median": 606969.65625,
+       "ticks": 9045,
+       "runs": 22
+      },
+      {
+       "minute": 24,
+       "median": 627613.71875,
+       "ticks": 9295,
+       "runs": 23
+      },
+      {
+       "minute": 25,
+       "median": 663651.84375,
+       "ticks": 5775,
+       "runs": 18
+      },
+      {
+       "minute": 26,
+       "median": 751859.90625,
+       "ticks": 3210,
+       "runs": 9
+      },
+      {
+       "minute": 27,
+       "median": 789573.5625,
+       "ticks": 820,
+       "runs": 3
+      }
+     ]
+    }
+   }
+  },
+  "d2rfresh": {
+   "runs": 96,
+   "normal_ticks": 808087,
+   "features": {
+    "node:rule_age": {
+     "ticks": 805967,
+     "runs_with_values": 96,
+     "spearman": {
+      "value": 0.7074699793150326,
+      "lo": 0.6688578057725282,
+      "hi": 0.753052711101909,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 14.210373878479004,
+       "ticks": 28144,
+       "runs": 96
+      },
+      {
+       "minute": 1,
+       "median": 17.05067253112793,
+       "ticks": 37254,
+       "runs": 96
+      },
+      {
+       "minute": 2,
+       "median": 19.945035934448242,
+       "ticks": 30518,
+       "runs": 74
+      },
+      {
+       "minute": 3,
+       "median": 20.748531341552734,
+       "ticks": 33903,
+       "runs": 96
+      },
+      {
+       "minute": 4,
+       "median": 21.76340103149414,
+       "ticks": 28482,
+       "runs": 70
+      },
+      {
+       "minute": 5,
+       "median": 21.30718421936035,
+       "ticks": 33290,
+       "runs": 90
+      },
+      {
+       "minute": 6,
+       "median": 21.611766815185547,
+       "ticks": 33285,
+       "runs": 82
+      },
+      {
+       "minute": 7,
+       "median": 23.29430103302002,
+       "ticks": 33864,
+       "runs": 88
+      },
+      {
+       "minute": 8,
+       "median": 24.10943031311035,
+       "ticks": 32084,
+       "runs": 83
+      },
+      {
+       "minute": 9,
+       "median": 24.56218147277832,
+       "ticks": 30281,
+       "runs": 78
+      },
+      {
+       "minute": 10,
+       "median": 24.411279678344727,
+       "ticks": 30587,
+       "runs": 82
+      },
+      {
+       "minute": 11,
+       "median": 25.44460391998291,
+       "ticks": 31472,
+       "runs": 81
+      },
+      {
+       "minute": 12,
+       "median": 26.197802543640137,
+       "ticks": 33878,
+       "runs": 83
+      },
+      {
+       "minute": 13,
+       "median": 27.10626220703125,
+       "ticks": 33900,
+       "runs": 82
+      },
+      {
+       "minute": 14,
+       "median": 27.901338577270508,
+       "ticks": 34473,
+       "runs": 87
+      },
+      {
+       "minute": 15,
+       "median": 27.840505599975586,
+       "ticks": 34194,
+       "runs": 83
+      },
+      {
+       "minute": 16,
+       "median": 28.76462745666504,
+       "ticks": 32690,
+       "runs": 84
+      },
+      {
+       "minute": 17,
+       "median": 29.37652587890625,
+       "ticks": 31485,
+       "runs": 82
+      },
+      {
+       "minute": 18,
+       "median": 30.1007080078125,
+       "ticks": 34483,
+       "runs": 84
+      },
+      {
+       "minute": 19,
+       "median": 30.704692840576172,
+       "ticks": 34201,
+       "runs": 88
+      },
+      {
+       "minute": 20,
+       "median": 31.89639663696289,
+       "ticks": 30567,
+       "runs": 75
+      },
+      {
+       "minute": 21,
+       "median": 31.940744400024414,
+       "ticks": 34157,
+       "runs": 96
+      },
+      {
+       "minute": 22,
+       "median": 30.94106674194336,
+       "ticks": 24351,
+       "runs": 60
+      },
+      {
+       "minute": 23,
+       "median": 32.662004470825195,
+       "ticks": 35000,
+       "runs": 96
+      },
+      {
+       "minute": 24,
+       "median": 34.094078063964844,
+       "ticks": 29424,
+       "runs": 96
+      }
+     ]
+    },
+    "node:mem_util": {
+     "ticks": 808087,
+     "runs_with_values": 96,
+     "spearman": {
+      "value": 0.597452135295344,
+      "lo": 0.5622684744663045,
+      "hi": 0.6314662903421054,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 0.04315855726599693,
+       "ticks": 28144,
+       "runs": 96
+      },
+      {
+       "minute": 1,
+       "median": 0.0443396270275116,
+       "ticks": 37254,
+       "runs": 96
+      },
+      {
+       "minute": 2,
+       "median": 0.046583330258727074,
+       "ticks": 30518,
+       "runs": 74
+      },
+      {
+       "minute": 3,
+       "median": 0.04883981868624687,
+       "ticks": 33903,
+       "runs": 96
+      },
+      {
+       "minute": 4,
+       "median": 0.05077469162642956,
+       "ticks": 28482,
+       "runs": 70
+      },
+      {
+       "minute": 5,
+       "median": 0.05268955044448376,
+       "ticks": 33290,
+       "runs": 90
+      },
+      {
+       "minute": 6,
+       "median": 0.0557539276778698,
+       "ticks": 33285,
+       "runs": 82
+      },
+      {
+       "minute": 7,
+       "median": 0.05806262418627739,
+       "ticks": 33864,
+       "runs": 88
+      },
+      {
+       "minute": 8,
+       "median": 0.05977942608296871,
+       "ticks": 32084,
+       "runs": 83
+      },
+      {
+       "minute": 9,
+       "median": 0.060582198202610016,
+       "ticks": 30281,
+       "runs": 78
+      },
+      {
+       "minute": 10,
+       "median": 0.061303652822971344,
+       "ticks": 30587,
+       "runs": 82
+      },
+      {
+       "minute": 11,
+       "median": 0.06172030791640282,
+       "ticks": 31472,
+       "runs": 81
+      },
+      {
+       "minute": 12,
+       "median": 0.061467425897717476,
+       "ticks": 33878,
+       "runs": 83
+      },
+      {
+       "minute": 13,
+       "median": 0.0603792630136013,
+       "ticks": 33900,
+       "runs": 82
+      },
+      {
+       "minute": 14,
+       "median": 0.05903526395559311,
+       "ticks": 34473,
+       "runs": 87
+      },
+      {
+       "minute": 15,
+       "median": 0.05768648535013199,
+       "ticks": 34194,
+       "runs": 83
+      },
+      {
+       "minute": 16,
+       "median": 0.05767122656106949,
+       "ticks": 32690,
+       "runs": 84
+      },
+      {
+       "minute": 17,
+       "median": 0.0572531595826149,
+       "ticks": 31485,
+       "runs": 82
+      },
+      {
+       "minute": 18,
+       "median": 0.05767122656106949,
+       "ticks": 34483,
+       "runs": 84
+      },
+      {
+       "minute": 19,
+       "median": 0.057903144508600235,
+       "ticks": 34201,
+       "runs": 88
+      },
+      {
+       "minute": 20,
+       "median": 0.05878809094429016,
+       "ticks": 30567,
+       "runs": 75
+      },
+      {
+       "minute": 21,
+       "median": 0.05971356853842735,
+       "ticks": 34157,
+       "runs": 96
+      },
+      {
+       "minute": 22,
+       "median": 0.061317771673202515,
+       "ticks": 24351,
+       "runs": 60
+      },
+      {
+       "minute": 23,
+       "median": 0.06117745488882065,
+       "ticks": 35000,
+       "runs": 96
+      },
+      {
+       "minute": 24,
+       "median": 0.05962531268596649,
+       "ticks": 31544,
+       "runs": 96
+      }
+     ]
+    },
+    "edge:flow_duration": {
+     "ticks": 805967,
+     "runs_with_values": 96,
+     "spearman": {
+      "value": 0.9093939067601843,
+      "lo": 0.8957783262475626,
+      "hi": 0.9232827842510319,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 12.468454360961914,
+       "ticks": 28144,
+       "runs": 96
+      },
+      {
+       "minute": 1,
+       "median": 15.721711158752441,
+       "ticks": 37254,
+       "runs": 96
+      },
+      {
+       "minute": 2,
+       "median": 19.343077659606934,
+       "ticks": 30518,
+       "runs": 74
+      },
+      {
+       "minute": 3,
+       "median": 20.9423828125,
+       "ticks": 33903,
+       "runs": 96
+      },
+      {
+       "minute": 4,
+       "median": 23.409499168395996,
+       "ticks": 28482,
+       "runs": 70
+      },
+      {
+       "minute": 5,
+       "median": 24.402143001556396,
+       "ticks": 33290,
+       "runs": 90
+      },
+      {
+       "minute": 6,
+       "median": 25.681626319885254,
+       "ticks": 33285,
+       "runs": 82
+      },
+      {
+       "minute": 7,
+       "median": 28.02009916305542,
+       "ticks": 33864,
+       "runs": 88
+      },
+      {
+       "minute": 8,
+       "median": 29.288549423217773,
+       "ticks": 32084,
+       "runs": 83
+      },
+      {
+       "minute": 9,
+       "median": 31.53805160522461,
+       "ticks": 30281,
+       "runs": 78
+      },
+      {
+       "minute": 10,
+       "median": 32.98782730102539,
+       "ticks": 30587,
+       "runs": 82
+      },
+      {
+       "minute": 11,
+       "median": 34.46443748474121,
+       "ticks": 31472,
+       "runs": 81
+      },
+      {
+       "minute": 12,
+       "median": 35.60378646850586,
+       "ticks": 33878,
+       "runs": 83
+      },
+      {
+       "minute": 13,
+       "median": 37.01798725128174,
+       "ticks": 33900,
+       "runs": 82
+      },
+      {
+       "minute": 14,
+       "median": 38.10854148864746,
+       "ticks": 34473,
+       "runs": 87
+      },
+      {
+       "minute": 15,
+       "median": 39.37227439880371,
+       "ticks": 34194,
+       "runs": 83
+      },
+      {
+       "minute": 16,
+       "median": 41.53071594238281,
+       "ticks": 32690,
+       "runs": 84
+      },
+      {
+       "minute": 17,
+       "median": 41.644649505615234,
+       "ticks": 31485,
+       "runs": 82
+      },
+      {
+       "minute": 18,
+       "median": 43.186527252197266,
+       "ticks": 34483,
+       "runs": 84
+      },
+      {
+       "minute": 19,
+       "median": 44.002723693847656,
+       "ticks": 34201,
+       "runs": 88
+      },
+      {
+       "minute": 20,
+       "median": 44.82259559631348,
+       "ticks": 30567,
+       "runs": 75
+      },
+      {
+       "minute": 21,
+       "median": 46.96188735961914,
+       "ticks": 34157,
+       "runs": 96
+      },
+      {
+       "minute": 22,
+       "median": 46.503238677978516,
+       "ticks": 24351,
+       "runs": 60
+      },
+      {
+       "minute": 23,
+       "median": 49.78984355926514,
+       "ticks": 35000,
+       "runs": 96
+      },
+      {
+       "minute": 24,
+       "median": 50.859458923339844,
+       "ticks": 29424,
+       "runs": 96
+      }
+     ]
+    },
+    "edge:packets_per_flow": {
+     "ticks": 805967,
+     "runs_with_values": 96,
+     "spearman": {
+      "value": 0.9632928812174341,
+      "lo": 0.9565440864203163,
+      "hi": 0.9704565296110789,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 317.0448455810547,
+       "ticks": 28144,
+       "runs": 96
+      },
+      {
+       "minute": 1,
+       "median": 422.4625701904297,
+       "ticks": 37254,
+       "runs": 96
+      },
+      {
+       "minute": 2,
+       "median": 587.2893676757812,
+       "ticks": 30518,
+       "runs": 74
+      },
+      {
+       "minute": 3,
+       "median": 662.4563293457031,
+       "ticks": 33903,
+       "runs": 96
+      },
+      {
+       "minute": 4,
+       "median": 779.3733215332031,
+       "ticks": 28482,
+       "runs": 70
+      },
+      {
+       "minute": 5,
+       "median": 853.7946472167969,
+       "ticks": 33290,
+       "runs": 90
+      },
+      {
+       "minute": 6,
+       "median": 918.3182678222656,
+       "ticks": 33285,
+       "runs": 82
+      },
+      {
+       "minute": 7,
+       "median": 1035.9132080078125,
+       "ticks": 33864,
+       "runs": 88
+      },
+      {
+       "minute": 8,
+       "median": 1108.2310791015625,
+       "ticks": 32084,
+       "runs": 83
+      },
+      {
+       "minute": 9,
+       "median": 1218.7989501953125,
+       "ticks": 30281,
+       "runs": 78
+      },
+      {
+       "minute": 10,
+       "median": 1279.8661499023438,
+       "ticks": 30587,
+       "runs": 82
+      },
+      {
+       "minute": 11,
+       "median": 1372.0765991210938,
+       "ticks": 31472,
+       "runs": 81
+      },
+      {
+       "minute": 12,
+       "median": 1459.8648071289062,
+       "ticks": 33878,
+       "runs": 83
+      },
+      {
+       "minute": 13,
+       "median": 1559.10693359375,
+       "ticks": 33900,
+       "runs": 82
+      },
+      {
+       "minute": 14,
+       "median": 1650.5723876953125,
+       "ticks": 34473,
+       "runs": 87
+      },
+      {
+       "minute": 15,
+       "median": 1716.0387268066406,
+       "ticks": 34194,
+       "runs": 83
+      },
+      {
+       "minute": 16,
+       "median": 1798.1286010742188,
+       "ticks": 32690,
+       "runs": 84
+      },
+      {
+       "minute": 17,
+       "median": 1899.279052734375,
+       "ticks": 31485,
+       "runs": 82
+      },
+      {
+       "minute": 18,
+       "median": 1978.5364379882812,
+       "ticks": 34483,
+       "runs": 84
+      },
+      {
+       "minute": 19,
+       "median": 2083.8245849609375,
+       "ticks": 34201,
+       "runs": 88
+      },
+      {
+       "minute": 20,
+       "median": 2179.5704345703125,
+       "ticks": 30567,
+       "runs": 75
+      },
+      {
+       "minute": 21,
+       "median": 2260.8155517578125,
+       "ticks": 34157,
+       "runs": 96
+      },
+      {
+       "minute": 22,
+       "median": 2325.551513671875,
+       "ticks": 24351,
+       "runs": 60
+      },
+      {
+       "minute": 23,
+       "median": 2404.14794921875,
+       "ticks": 35000,
+       "runs": 96
+      },
+      {
+       "minute": 24,
+       "median": 2470.3070068359375,
+       "ticks": 29424,
+       "runs": 96
+      }
+     ]
+    },
+    "edge:bytes_per_flow": {
+     "ticks": 805967,
+     "runs_with_values": 96,
+     "spearman": {
+      "value": 0.5160337969454185,
+      "lo": 0.47120406552639277,
+      "hi": 0.5717829832988965,
+      "replicates_finite": 10000
+     },
+     "minutes": [
+      {
+       "minute": 0,
+       "median": 279912.1484375,
+       "ticks": 28144,
+       "runs": 96
+      },
+      {
+       "minute": 1,
+       "median": 344590.625,
+       "ticks": 37254,
+       "runs": 96
+      },
+      {
+       "minute": 2,
+       "median": 401076.0859375,
+       "ticks": 30518,
+       "runs": 74
+      },
+      {
+       "minute": 3,
+       "median": 414580.515625,
+       "ticks": 33903,
+       "runs": 96
+      },
+      {
+       "minute": 4,
+       "median": 439837.9375,
+       "ticks": 28482,
+       "runs": 70
+      },
+      {
+       "minute": 5,
+       "median": 430335.234375,
+       "ticks": 33290,
+       "runs": 90
+      },
+      {
+       "minute": 6,
+       "median": 431069.71875,
+       "ticks": 33285,
+       "runs": 82
+      },
+      {
+       "minute": 7,
+       "median": 444354.9453125,
+       "ticks": 33864,
+       "runs": 88
+      },
+      {
+       "minute": 8,
+       "median": 448269.8125,
+       "ticks": 32084,
+       "runs": 83
+      },
+      {
+       "minute": 9,
+       "median": 464005.40625,
+       "ticks": 30281,
+       "runs": 78
+      },
+      {
+       "minute": 10,
+       "median": 475100.3125,
+       "ticks": 30587,
+       "runs": 82
+      },
+      {
+       "minute": 11,
+       "median": 487554.671875,
+       "ticks": 31472,
+       "runs": 81
+      },
+      {
+       "minute": 12,
+       "median": 489796.140625,
+       "ticks": 33878,
+       "runs": 83
+      },
+      {
+       "minute": 13,
+       "median": 508921.921875,
+       "ticks": 33900,
+       "runs": 82
+      },
+      {
+       "minute": 14,
+       "median": 503569.0625,
+       "ticks": 34473,
+       "runs": 87
+      },
+      {
+       "minute": 15,
+       "median": 508798.2109375,
+       "ticks": 34194,
+       "runs": 83
+      },
+      {
+       "minute": 16,
+       "median": 505852.96875,
+       "ticks": 32690,
+       "runs": 84
+      },
+      {
+       "minute": 17,
+       "median": 523744.15625,
+       "ticks": 31485,
+       "runs": 82
+      },
+      {
+       "minute": 18,
+       "median": 547960.21875,
+       "ticks": 34483,
+       "runs": 84
+      },
+      {
+       "minute": 19,
+       "median": 566795.65625,
+       "ticks": 34201,
+       "runs": 88
+      },
+      {
+       "minute": 20,
+       "median": 578518.09375,
+       "ticks": 30567,
+       "runs": 75
+      },
+      {
+       "minute": 21,
+       "median": 577263.15625,
+       "ticks": 34157,
+       "runs": 96
+      },
+      {
+       "minute": 22,
+       "median": 571201.25,
+       "ticks": 24351,
+       "runs": 60
+      },
+      {
+       "minute": 23,
+       "median": 588781.109375,
+       "ticks": 35000,
+       "runs": 96
+      },
+      {
+       "minute": 24,
+       "median": 588678.609375,
+       "ticks": 29424,
+       "runs": 96
+      }
+     ]
+    }
+   }
+  }
+ },
+ "selfcheck": {
+  "check": "корреляции разбора 08.11 (results/article_d2/flash/diag/build.json)",
+  "compared": 5,
+  "failed": 0,
+  "rows": [
+   {
+    "what": "node.rule_age",
+    "got": 0.8017718223432254,
+    "want": 0.8017718223432254,
+    "ok": true
+   },
+   {
+    "what": "node.mem_util",
+    "got": 0.4567166086334955,
+    "want": 0.4567166086334955,
+    "ok": true
+   },
+   {
+    "what": "edge.flow_duration",
+    "got": 0.9199464685026854,
+    "want": 0.9199464685026854,
+    "ok": true
+   },
+   {
+    "what": "edge.packets_per_flow",
+    "got": 0.8348438489598176,
+    "want": 0.8348438489598176,
+    "ok": true
+   },
+   {
+    "what": "edge.bytes_per_flow",
+    "got": 0.561863297799379,
+    "want": 0.561863297799379,
+    "ok": true
+   }
+  ]
+ },
+ "meta": {
+  "item": "p04t",
+  "plan": "docs/article_d2/protocol_posthoc.md (main repository, declared 13.11.2026)",
+  "script": "scripts/d2p_04t_time_features.py",
+  "argv": [],
+  "mode": "main",
+  "rng_seed": 20261513,
+  "n_boot": 10000,
+  "code": {
+   "commit": "4271682107f49443d9f8a30646503eca4c5b77a3",
+   "describe": "d2posthoc1",
+   "tags_at_head": [
+    "d2posthoc1"
+   ],
+   "dirty": []
+  },
+  "time": "2026-11-13 17:28:17 +0500",
+  "inputs": {
+   "data/d2dev_fig3_1/meta.json": "44356026315afd3caafcbfd8e53f57a4e2c66d932f4ccb6707b2ba3c125c7f50",
+   "data/d2dev_fig3_1/ticks.npz": "3970435542776abfa354794236117b9c6eb635c1f4a67ac32ac9ae06e98409ed",
+   "data/d2fdevu_fig3_1/meta.json": "06ed3127f04530f2ad97ce963a22eed284b286833026b9181b8457562c20b849",
+   "data/d2fdevu_fig3_1/ticks.npz": "346055cf396532e5f4f2a5fde9610ef5d8f7f27c6196557cdae27d44f2bd81dc",
+   "data/d2ffresh_fig3_1/meta.json": "2ff5b35cec3eb0a742bd5c22ce60eee842b932a910fd999240dbdd8b28cadf18",
+   "data/d2ffresh_fig3_1/ticks.npz": "bfe78023fa4a6d915f3f431fe3233502dc34ba9a400700b5da5c669b154901a5",
+   "data/d2fresh_fig3_1/meta.json": "26dbda9c6e11f565a0493cd249e9a06eca9165e4fb50c4174dd493f31e3b4562",
+   "data/d2fresh_fig3_1/ticks.npz": "a75bef0940d984502e7064165b68994ebdde7b15b88bfc9f418e6323b39d1b53",
+   "data/d2rdevu_fig3_1/meta.json": "0dabb7c81e37cacc0133490db64b9dfdce7b654e85e7e5366b648852e65e6ad0",
+   "data/d2rdevu_fig3_1/ticks.npz": "6b11eabdb88fa21bbdc9a681001defdb47447035c3b4048f5bc9e0c37479e171",
+   "data/d2rfresh_fig3_1/meta.json": "849fed7241569abee8caec76a29cdacdb16daac37c8e2c49b32daa2b6f792193",
+   "data/d2rfresh_fig3_1/ticks.npz": "bb67820fbb477ce46b2575695e7fc96f2226f821e9c991ff05ed5da6f73da442",
+   "data/d2s_scaled_10x50/meta.json": "840781417165d88796f8293890616b271f879c46853cb78ae4d995e9ebe25672",
+   "data/d2s_scaled_10x50/ticks.npz": "6d3a130afdb5c046f83ed591c3450d75c66ee3e01653855d716da28dd99df7c8",
+   "data/d2u_fig3_1/meta.json": "16914eab5b6dcf48bcc00ce3e3c8707d5cc2c9b6222b9186472f543dbc9689a6",
+   "data/d2u_fig3_1/ticks.npz": "432aa5a8b4f540c7dcc48994a0b1adf12a25df01051c425542abacfb49dda753",
+   "results/article_d2/flash/diag/build.json": "fea7d4389cae2ff93dadf6ebe6a911c173af0fa674207d09700c2504dd9b7374",
+   "results/article_d2/flash/freeze/manifest.json": "057de784c8481d6557b9f8c9bd28dae19ebfc493e49e4561aaf9ec567861d11f",
+   "results/article_d2/freeze/manifest.json": "6b90de84c2ddf7f1a08e7178bfb2d3a1c6e3749a9bd928f42eaf109cc1f10ee1",
+   "results/article_d2/random/freeze/manifest.json": "94079e8556e0993eaee5a9cd765c37aca1376d2c4e3694dad0444274b13fb685",
+   "results/article_d2/unseen/freeze/manifest.json": "de1a7c496150d78e0e6fa521a42d628e8f89e621cccbc529e9f16b3d16967ccb"
+  }
+ }
+}

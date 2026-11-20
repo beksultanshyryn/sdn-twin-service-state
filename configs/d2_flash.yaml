@@ -1,0 +1,15 @@
+# Article D2, series with flash crowds in training (docs/article_d2/protocol_flash.md, section 3): training on the union
+# of d2dev and d2fdev; validation the 8 runs of d2dev and three runs of d2fdev chosen before the declaration
+# (numpy default_rng(1901)). The model, training, telemetry, twin and calibration blocks are those of
+# configs/stand_offline.yaml, as for the models of the D2 series. The variant with S runs with DTCG_SERVICE=1 and its own
+# runs directory (paths.runs_dir).
+extends: stand_offline.yaml
+paths:
+  runs_dir: runs/article_d2/flash/noS
+  results_dir: results/article_d2/flash
+data:
+  dataset: d2fdevu_fig3_1
+  split:
+    val_runs: [r1410, r1420, r1423, r1425, r1431, r1432, r1433, r1434, r1902, r1908, r1912]
+train:
+  save_models: true

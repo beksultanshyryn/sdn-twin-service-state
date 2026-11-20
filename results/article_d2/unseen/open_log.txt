@@ -1,0 +1,248 @@
+=== d2u open 07.11 01:18:47, HEAD 4743e16, манифест sha256 de1a7c496150d78e
+01:18:59 d2u dtcatgard_S #0: 230435 windows
+01:19:09 d2u dtcatgard_S #1: 230435 windows
+01:19:19 d2u dtcatgard_S #2: 230435 windows
+01:19:30 d2u dtcatgard_S #3: 230435 windows
+01:19:40 d2u dtcatgard_S #4: 230435 windows
+01:19:50 d2u dtcatgard_S #5: 230435 windows
+01:20:00 d2u dtcatgard_S #6: 230435 windows
+01:20:11 d2u dtcatgard_S #7: 230435 windows
+01:20:21 d2u dtcatgard_S #8: 230435 windows
+01:20:31 d2u dtcatgard_S #9: 230435 windows
+01:20:41 d2u lowo_S #0: 230435 windows
+01:20:52 d2u lowo_S #1: 230435 windows
+01:21:02 d2u lowo_S #2: 230435 windows
+01:21:12 d2u lowo_S #3: 230435 windows
+01:21:23 d2u lowo_S #4: 230435 windows
+01:21:36 d2u hgb_S #0: 230435 windows
+01:21:48 d2u hgb_S #1: 230435 windows
+01:21:59 d2u hgb_S #2: 230435 windows
+01:22:10 d2u hgb_S #3: 230435 windows
+01:22:21 d2u hgb_S #4: 230435 windows
+01:22:30 d2u ae_S #0: 230435 windows
+01:22:38 d2u ae_S #1: 230435 windows
+01:22:47 d2u ae_S #2: 230435 windows
+01:22:55 d2u ae_S #3: 230435 windows
+01:23:03 d2u ae_S #4: 230435 windows
+01:23:14 d2u dtcatgard_noS #0: 230435 windows
+01:23:23 d2u dtcatgard_noS #1: 230435 windows
+01:23:32 d2u dtcatgard_noS #2: 230435 windows
+01:23:41 d2u dtcatgard_noS #3: 230435 windows
+01:23:50 d2u dtcatgard_noS #4: 230435 windows
+01:23:59 d2u dtcatgard_noS #5: 230435 windows
+01:24:08 d2u dtcatgard_noS #6: 230435 windows
+01:24:17 d2u dtcatgard_noS #7: 230435 windows
+01:24:26 d2u dtcatgard_noS #8: 230435 windows
+01:24:35 d2u dtcatgard_noS #9: 230435 windows
+01:24:44 d2u lowo_noS #0: 230435 windows
+01:24:53 d2u lowo_noS #1: 230435 windows
+01:25:02 d2u lowo_noS #2: 230435 windows
+01:25:11 d2u lowo_noS #3: 230435 windows
+01:25:20 d2u lowo_noS #4: 230435 windows
+01:25:30 d2u hgb_noS #0: 230435 windows
+01:25:40 d2u hgb_noS #1: 230435 windows
+01:25:50 d2u hgb_noS #2: 230435 windows
+01:26:00 d2u hgb_noS #3: 230435 windows
+01:26:10 d2u hgb_noS #4: 230435 windows
+01:26:19 d2u article #0: 230435 windows
+01:26:28 d2u article #1: 230435 windows
+01:26:37 d2u article #2: 230435 windows
+01:26:46 d2u article #3: 230435 windows
+01:26:55 d2u article #4: 230435 windows
+01:27:04 d2u article #5: 230435 windows
+01:27:13 d2u article #6: 230435 windows
+01:27:22 d2u article #7: 230435 windows
+01:27:31 d2u article #8: 230435 windows
+01:27:40 d2u article #9: 230435 windows
+[W1107 01:27:53.208622626 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 807403520 bytes (free: 192348160, total: 25250627584).
+[W1107 01:27:53.208685133 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 807403520 bytes (free: 192348160, total: 25250627584).
+Traceback (most recent call last):
+  File "/home/bshyryn/DT-CATGARD-d2/scripts/d2u_apply.py", line 72, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/bshyryn/DT-CATGARD-d2/scripts/d2u_apply.py", line 62, in main
+    df = as_recorded(apply_model(str(d), str(TREE / ds["dir"]), None, a.device))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD-d2/src/dt_catgard/article/apply.py", line 109, in apply_model
+    pred = predict(model, data, ends, lambda_z=cfg.train.lambda_z)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD-d2/src/dt_catgard/training/trainer.py", line 63, in predict
+    out = model(batch["node"], batch["edge"], batch["fresh"], edge_index)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD-d2/src/dt_catgard/models/detector.py", line 112, in forward
+    enc = self.encode(node, edge, fresh, edge_index, return_alpha=return_alpha)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD-d2/src/dt_catgard/models/detector.py", line 93, in encode
+    x, a = layer(x, ef, edge_index, return_alpha=return_alpha and i == len(self.gat) - 1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD-d2/src/dt_catgard/models/layers.py", line 73, in forward
+    s = (h1[:, dst] * self.a_dst).sum(-1) + (msg * self.a_src).sum(-1) + (ee * self.a_edge).sum(-1)
+         ~~~~~~~~~~~^~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 770.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 183.44 MiB is free. Process 3549915 has 5.31 GiB memory in use. Process 3549912 has 14.45 GiB memory in use. Including non-PyTorch memory, this process has 3.54 GiB memory in use. Of the allocated memory 3.07 GiB is allocated by PyTorch, and 25.44 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+=== d2u open 07.11 01:29:09, HEAD 4743e16, манифест sha256 de1a7c496150d78e
+01:41:25 d2s dtcatgard_S #0: 135244 windows
+01:53:39 d2s dtcatgard_S #1: 135244 windows
+02:05:57 d2s dtcatgard_S #2: 135244 windows
+02:18:18 d2s dtcatgard_S #3: 135244 windows
+02:30:39 d2s dtcatgard_S #4: 135244 windows
+02:43:00 d2s dtcatgard_S #5: 135244 windows
+02:55:17 d2s dtcatgard_S #6: 135244 windows
+03:07:39 d2s dtcatgard_S #7: 135244 windows
+03:20:00 d2s dtcatgard_S #8: 135244 windows
+03:32:21 d2s dtcatgard_S #9: 135244 windows
+03:44:46 d2s lowo_S #0: 135244 windows
+03:57:06 d2s lowo_S #1: 135244 windows
+04:09:33 d2s lowo_S #2: 135244 windows
+04:21:56 d2s lowo_S #3: 135244 windows
+04:34:18 d2s lowo_S #4: 135244 windows
+Traceback (most recent call last):
+  File "/home/bshyryn/DT-CATGARD-d2/scripts/d2u_apply.py", line 72, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/bshyryn/DT-CATGARD-d2/scripts/d2u_apply.py", line 62, in main
+    df = as_recorded(apply_model(str(d), str(TREE / ds["dir"]), None, a.device))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD-d2/src/dt_catgard/article/apply.py", line 157, in apply_model
+    proba = clf.predict_proba(stats)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 925, in predict_proba
+    Xt = transform.transform(Xt)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 327, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD/.venv/lib/python3.12/site-packages/sklearn/feature_selection/_base.py", line 109, in transform
+    X = validate_data(
+        ^^^^^^^^^^^^^^
+  File "/home/bshyryn/DT-CATGARD/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py", line 3062, in validate_data
+    _check_n_features(_estimator, X, reset=reset)
+  File "/home/bshyryn/DT-CATGARD/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py", line 2926, in _check_n_features
+    raise ValueError(
+ValueError: X has 6610 features, but VarianceThreshold is expecting 970 features as input.
+=== d2u open 07.11 04:37:28, HEAD 10b5a39, манифест sha256 de1a7c496150d78e
+d2s hgb_S: not applied (input tied to the topology of training, deviation 3)
+d2s ae_S: not applied (input tied to the topology of training, deviation 3)
+04:48:58 d2s dtcatgard_noS #0: 135244 windows
+05:00:18 d2s dtcatgard_noS #1: 135244 windows
+05:11:42 d2s dtcatgard_noS #2: 135244 windows
+05:23:04 d2s dtcatgard_noS #3: 135244 windows
+05:34:27 d2s dtcatgard_noS #4: 135244 windows
+05:45:49 d2s dtcatgard_noS #5: 135244 windows
+05:57:13 d2s dtcatgard_noS #6: 135244 windows
+06:08:34 d2s dtcatgard_noS #7: 135244 windows
+06:19:57 d2s dtcatgard_noS #8: 135244 windows
+06:31:20 d2s dtcatgard_noS #9: 135244 windows
+06:42:40 d2s lowo_noS #0: 135244 windows
+06:54:03 d2s lowo_noS #1: 135244 windows
+07:05:25 d2s lowo_noS #2: 135244 windows
+07:16:47 d2s lowo_noS #3: 135244 windows
+07:28:11 d2s lowo_noS #4: 135244 windows
+d2s hgb_noS: not applied (input tied to the topology of training, deviation 3)
+07:39:36 d2s article #0: 135244 windows
+07:51:02 d2s article #1: 135244 windows
+08:02:26 d2s article #2: 135244 windows
+08:13:49 d2s article #3: 135244 windows
+08:25:16 d2s article #4: 135244 windows
+08:36:43 d2s article #5: 135244 windows
+08:48:07 d2s article #6: 135244 windows
+08:59:33 d2s article #7: 135244 windows
+09:10:58 d2s article #8: 135244 windows
+09:22:23 d2s article #9: 135244 windows
+rule_s: 230435 windows, called attack 0.3876
+rule_refl: 230435 windows, called attack 0.0626
+binding: 230435 windows, called attack 0.0729
+rule_s: 135244 windows, called attack 0.0490
+rule_refl: 135244 windows, called attack 0.0762
+binding: 135244 windows, called attack 0.0619
+# Статья Д2, серия с невиданными вариантами: итоги
+
+`d2u`: прогонов 24, окон 230435; `d2s` (10 × 50): прогонов 10, окон 135244; бутстреп 10000 повторов (прогоны, затем seed). Семейство U1: slow_post, slow_read.
+
+## U1 (главная): доля найденных окон при FPR 1 %, DT-CATGARD с S минус без S
+
+| Вариант | Прогонов | Разность, п. п. | 95 % интервал | p | p по Холму | Подтверждён |
+|---|---|---|---|---|---|---|
+| slow_post | 24 | 51.1 | [37.6; 64.4] | 0.0001 | 0.0002 | да |
+| slow_read | 24 | 75.0 | [66.3; 82.4] | 0.0001 | 0.0002 | да |
+
+**U1**: подтверждена (подтверждена, если подтверждены оба варианта).
+
+## U2 (специфичность): флеш-толпа, «не хуже» на 10 п. п.
+
+Окон флеш-толпы 14409, прогонов 24. Разность доли окон с тревогой (с S минус без S) 59.0 п. п., верхняя граница одностороннего 95 % интервала 69.7 п. п. (граница +10.0): **не подтверждена**.
+
+## Описательно, `d2u`: доля найденных окон по вариантам, FPR 1 %
+
+| Модель | slow_post | slow_read | reflection_np | pulse_feint | slow_http | тревоги на флеш-толпе |
+|---|---|---|---|---|---|---|
+| dtcatgard_S | 100.0 | 94.1 | 100.0 | 80.1 | 99.6 | 94.6 |
+| dtcatgard_noS | 48.8 | 19.0 | 43.9 | 78.8 | 22.1 | 35.6 |
+| lowo_S | 4.7 | 2.4 | 100.0 | 41.0 | 4.9 | 6.9 |
+| lowo_noS | 10.1 | 5.5 | 14.0 | 43.9 | 8.0 | 2.3 |
+| hgb_S | 12.1 | 7.4 | 42.4 | 73.8 | 5.9 | 29.8 |
+| hgb_noS | 11.4 | 7.3 | 42.1 | 74.5 | 5.8 | 31.4 |
+| ae_S | 2.7 | 12.0 | 0.0 | 63.1 | 0.2 | 0.5 |
+| article | 8.6 | 5.7 | 27.8 | 77.6 | 6.8 | 26.5 |
+| rule_s | 99.0 | 96.9 | 4.5 | 2.1 | 94.0 | 8.1 |
+| rule_refl | 0.0 | 0.0 | 99.9 | 0.0 | 0.0 | 0.0 |
+| binding | 0.0 | 0.0 | 99.7 | 0.0 | 0.0 | 0.0 |
+
+## Описательно, `d2s` (10 × 50, перенос моделей fig3_1)
+
+| Группа | Прогонов | Разность с S минус без S, п. п. | 95 % интервал |
+|---|---|---|---|
+| slow_http | 5 | 3.7 | [0.0; 11.7] |
+| http_flood | 8 | 4.7 | [0.0; 15.5] |
+| floods | 7 | 5.6 | [-0.1; 18.2] |
+
+| Модель | macro-F1 `d2u` | macro-F1 `d2s` | TPR 1 % `d2s` | FPR 1 % `d2s` |
+|---|---|---|---|---|
+| dtcatgard_S | 36.4 | 9.8 | 100.0 | 99.7 |
+| dtcatgard_noS | 24.2 | 7.5 | 95.8 | 95.8 |
+| lowo_S | 19.2 | 13.6 | 98.8 | 97.9 |
+| lowo_noS | 15.6 | 5.0 | 99.9 | 99.6 |
+| hgb_S | 19.3 | не применяется | — | — |
+| hgb_noS | 19.3 | не применяется | — | — |
+| ae_S | 17.8 | не применяется | — | — |
+| article | 18.9 | 8.8 | 85.9 | 82.3 |
+| rule_s | — | — | 13.7 | 0.0 |
+| rule_refl | — | — | 21.2 | 0.1 |
+| binding | — | — | 14.6 | 1.5 |
+
+## Видимость канала S, `d2u` (AUC по отсчётам жертвы)
+
+| Признак | slow_post | slow_read | reflection_np | pulse_feint | slow_http |
+|---|---|---|---|---|---|
+| svc_established | 0.997 | 1.000 | 0.516 | 0.505 | 0.991 |
+| svc_reading | 1.000 | 0.496 | 0.500 | 0.501 | 1.000 |
+| svc_reading_long | 0.978 | 0.498 | 0.499 | 0.498 | 0.977 |
+| svc_busy | 0.997 | 0.996 | 0.513 | 0.505 | 0.991 |
+| svc_accept_queue | 0.984 | 0.949 | 0.500 | 0.500 | 0.927 |
+| svc_done_rate | 0.052 | 0.051 | 0.518 | 0.483 | 0.139 |
+| svc_p95_ms | 0.399 | 0.259 | 0.502 | 0.514 | 0.425 |
+| svc_last_recv_ms | 0.989 | 0.993 | 0.507 | 0.512 | 0.988 |
+| svc_bytes_recv | 0.075 | 0.004 | 0.505 | 0.490 | 0.018 |
+| svc_half_open | 0.742 | 0.718 | 0.502 | 0.520 | 0.601 |
+| tcp_retrans | 0.575 | 0.514 | 0.509 | 0.648 | 0.509 |
+| tcp_timeouts | 0.591 | 0.517 | 0.500 | 0.522 | 0.520 |
+| udp_noports | 0.500 | 0.500 | 1.000 | 0.500 | 0.500 |
+| icmp_unreach | 0.500 | 0.500 | 0.550 | 0.500 | 0.500 |
+
+Такты со всей группой «Сервис» у всех хостов: `d2u` от 99.7 %, `d2s` от 99.6 %.
+
+=== d2u open done 07.11 09:34:14

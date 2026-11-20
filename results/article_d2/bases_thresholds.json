@@ -1,0 +1,17 @@
+{
+ "rule_s": {
+  "0.01": 0.5,
+  "0.001": 0.5
+ },
+ "binding": {
+  "0.01": 0.5,
+  "0.001": 0.5
+ },
+ "rule_refl": {
+  "0.01": 0.0,
+  "0.001": 0.0
+ },
+ "rule_refl_val_normal_windows": 69938,
+ "dataset": "d2dev_fig3_1",
+ "dataset_fingerprint": "6fb5f6f5f7f7a40a46aebec87d309a60faed342c1c195ca866dcdfdef70cc7cf"
+}

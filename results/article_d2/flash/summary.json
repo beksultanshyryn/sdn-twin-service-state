@@ -1,0 +1,5994 @@
+{
+ "F1": {
+  "delta": 0.3026096081383774,
+  "upper_one_sided_95": 0.40440678598952867,
+  "lo": 0.18232922268431379,
+  "hi": 0.4246522179955263,
+  "margin": 0.1,
+  "runs": 24,
+  "flash_windows": 28824,
+  "confirmed": false
+ },
+ "F2": {
+  "slow_http": {
+   "delta": 0.4705867188222778,
+   "lo": 0.33859102534635516,
+   "hi": 0.6008377466116199,
+   "p": 9.999000099990002e-05,
+   "runs": 24,
+   "p_holm": 0.00039996000399960006,
+   "confirmed": true
+  },
+  "http_flood": {
+   "delta": 0.0557477699205029,
+   "lo": 0.004291138900443743,
+   "hi": 0.1417819265344796,
+   "p": 0.010698930106989302,
+   "runs": 24,
+   "p_holm": 0.010698930106989302,
+   "confirmed": true
+  },
+  "slow_post": {
+   "delta": 0.3084626179572579,
+   "lo": 0.17940154443056697,
+   "hi": 0.4461758736209409,
+   "p": 9.999000099990002e-05,
+   "runs": 24,
+   "p_holm": 0.00039996000399960006,
+   "confirmed": true
+  },
+  "slow_read": {
+   "delta": 0.6528440907471468,
+   "lo": 0.5356056500782461,
+   "hi": 0.7661482809583298,
+   "p": 9.999000099990002e-05,
+   "runs": 24,
+   "p_holm": 0.00039996000399960006,
+   "confirmed": true
+  }
+ },
+ "flash_alarms": {
+  "flash_crowd": {
+   "dtcatgard_Sf": {
+    "value": 0.6109955976150859,
+    "lo": 0.44590449424570155,
+    "hi": 0.7662475911097245,
+    "runs": 24
+   },
+   "dtcatgard_noSf": {
+    "value": 0.24653658254760585,
+    "lo": 0.1189158168099464,
+    "hi": 0.3863602436332963,
+    "runs": 24
+   },
+   "dtcatgard_S": {
+    "value": 0.8601730564799408,
+    "lo": 0.7492385488884268,
+    "hi": 0.9510287073627288,
+    "runs": 24
+   },
+   "dtcatgard_noS": {
+    "value": 0.22584421797004992,
+    "lo": 0.10753850642447771,
+    "hi": 0.3598965069791089,
+    "runs": 24
+   },
+   "lowo_S": {
+    "value": 0.04608973470142355,
+    "lo": 0.01661629113514513,
+    "hi": 0.08702142898410056,
+    "runs": 24
+   },
+   "lowo_noS": {
+    "value": 0.006483522832316509,
+    "lo": 0.003330675725642447,
+    "hi": 0.01095594957478277,
+    "runs": 24
+   },
+   "hgb_S": {
+    "value": 0.168701423553337,
+    "lo": 0.08043577544370492,
+    "hi": 0.2754425101682381,
+    "runs": 24
+   },
+   "hgb_noS": {
+    "value": 0.1654684322425587,
+    "lo": 0.0784040540072102,
+    "hi": 0.26879946674523936,
+    "runs": 24
+   },
+   "ae_S": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "runs": 24
+   },
+   "article": {
+    "value": 0.18946039009058974,
+    "lo": 0.07575468952209281,
+    "hi": 0.3181110874237382,
+    "runs": 24
+   },
+   "rule_s": {
+    "value": 0.27437384451839525,
+    "lo": 0.1259417983915696,
+    "hi": 0.44008340843963767,
+    "runs": 24
+   },
+   "rule_refl": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "runs": 24
+   },
+   "binding": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "runs": 24
+   }
+  },
+  "flash_half": {
+   "dtcatgard_Sf": {
+    "value": 0.6086581969865039,
+    "lo": 0.4428707039193936,
+    "hi": 0.7714526422975596,
+    "runs": 24
+   },
+   "dtcatgard_noSf": {
+    "value": 0.3679163777962655,
+    "lo": 0.21811164061055646,
+    "hi": 0.530365585424755,
+    "runs": 24
+   },
+   "dtcatgard_S": {
+    "value": 0.8110228438713255,
+    "lo": 0.674363524623313,
+    "hi": 0.924354064117674,
+    "runs": 24
+   },
+   "dtcatgard_noS": {
+    "value": 0.34615001617674246,
+    "lo": 0.19713247192179698,
+    "hi": 0.5015885644874283,
+    "runs": 24
+   },
+   "lowo_S": {
+    "value": 0.0356652338694768,
+    "lo": 0.012158525721020517,
+    "hi": 0.06779691255315215,
+    "runs": 24
+   },
+   "lowo_noS": {
+    "value": 0.009838694767979295,
+    "lo": 0.005104134313181734,
+    "hi": 0.01590049454612682,
+    "runs": 24
+   },
+   "hgb_S": {
+    "value": 0.31565608245516735,
+    "lo": 0.16907485267609543,
+    "hi": 0.47608943369846557,
+    "runs": 24
+   },
+   "hgb_noS": {
+    "value": 0.32434722222222223,
+    "lo": 0.1761745926927343,
+    "hi": 0.4839768990340174,
+    "runs": 24
+   },
+   "ae_S": {
+    "value": 0.0006666666666666666,
+    "lo": 0.0,
+    "hi": 0.0021249999999999997,
+    "runs": 24
+   },
+   "article": {
+    "value": 0.1722720465890183,
+    "lo": 0.0763227060801442,
+    "hi": 0.28837413338879647,
+    "runs": 24
+   },
+   "rule_s": {
+    "value": 0.19114981974486966,
+    "lo": 0.05818551834904788,
+    "hi": 0.3485972251109262,
+    "runs": 24
+   },
+   "rule_refl": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "runs": 24
+   },
+   "binding": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "runs": 24
+   }
+  },
+  "both": {
+   "dtcatgard_Sf": {
+    "value": 0.6098619146663077,
+    "lo": 0.4904795036878672,
+    "hi": 0.7230129033223692,
+    "runs": 24
+   },
+   "dtcatgard_noSf": {
+    "value": 0.30725230652793034,
+    "lo": 0.2130080425704823,
+    "hi": 0.40067008838743967,
+    "runs": 24
+   },
+   "dtcatgard_S": {
+    "value": 0.8356055417426919,
+    "lo": 0.7348639355727269,
+    "hi": 0.9165067318097322,
+    "runs": 24
+   },
+   "dtcatgard_noS": {
+    "value": 0.2860216021326823,
+    "lo": 0.19300114969132862,
+    "hi": 0.3836997884201097,
+    "runs": 24
+   },
+   "lowo_S": {
+    "value": 0.04087895209344404,
+    "lo": 0.019324686290592714,
+    "hi": 0.0666143065772091,
+    "runs": 24
+   },
+   "lowo_noS": {
+    "value": 0.008161961778400294,
+    "lo": 0.004908055124198206,
+    "hi": 0.01270098070202367,
+    "runs": 24
+   },
+   "hgb_S": {
+    "value": 0.24219628308410338,
+    "lo": 0.16365395460019452,
+    "hi": 0.3235888157438246,
+    "runs": 24
+   },
+   "hgb_noS": {
+    "value": 0.2449274265286877,
+    "lo": 0.164059545397939,
+    "hi": 0.3273690817218358,
+    "runs": 24
+   },
+   "ae_S": {
+    "value": 0.0003332986400222037,
+    "lo": 0.0,
+    "hi": 0.0010623620940882598,
+    "runs": 24
+   },
+   "article": {
+    "value": 0.18086292214332236,
+    "lo": 0.09886665009522286,
+    "hi": 0.2782943124327155,
+    "runs": 24
+   },
+   "rule_s": {
+    "value": 0.2327503389861687,
+    "lo": 0.09941516996682219,
+    "hi": 0.38599337069849116,
+    "runs": 24
+   },
+   "rule_refl": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "runs": 24
+   },
+   "binding": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "runs": 24
+   }
+  }
+ },
+ "per_kind": {
+  "dtcatgard_Sf": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.9947418538546866,
+     "lo": 0.9773820949459234,
+     "hi": 1.0,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.9997986833888426,
+     "lo": 0.9996320136865113,
+     "hi": 0.9999305989221945,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.9995592503931907,
+     "lo": 0.9993199070219264,
+     "hi": 0.9997640537543945,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.9314703890570778,
+     "lo": 0.8853758455921412,
+     "hi": 0.970483006348876,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.9999792358803987,
+     "lo": 0.9998961794019934,
+     "hi": 1.0,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.7791111111111112,
+     "lo": 0.7359512152777777,
+     "hi": 0.8236739583333332,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.9997986833888426,
+     "lo": 0.9996320512709319,
+     "hi": 0.9999306987377419,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.9947418538546866,
+     "lo": 0.977518186991588,
+     "hi": 1.0,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.9995592503931907,
+     "lo": 0.9993198450076327,
+     "hi": 0.9997639871866039,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.9314703890570778,
+     "lo": 0.883542925455639,
+     "hi": 0.971141860483279,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.9999792358803987,
+     "lo": 0.9998961794019934,
+     "hi": 1.0,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.7791111111111112,
+     "lo": 0.7361871527777778,
+     "hi": 0.8240800347222221,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.9214641800702533,
+     "lo": 0.8376935665672952,
+     "hi": 0.9830075658046775,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.9910157131788324,
+     "lo": 0.9732359369217785,
+     "hi": 0.9970329608861828,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.9961548998519753,
+     "lo": 0.9943891253816264,
+     "hi": 0.9974356298136969,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.8259490209478386,
+     "lo": 0.7061958727969747,
+     "hi": 0.9164655925049412,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.9891168937427121,
+     "lo": 0.9794012612636566,
+     "hi": 0.99608867135838,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.08393055555555555,
+     "lo": 0.04920104166666666,
+     "hi": 0.12250694444444446,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.9910157131788324,
+     "lo": 0.972972002642474,
+     "hi": 0.9970813785098066,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.9214641800702533,
+     "lo": 0.8347009160080421,
+     "hi": 0.9840524337331303,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.9961548998519753,
+     "lo": 0.9944748618049774,
+     "hi": 0.99743545829864,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.8259490209478386,
+     "lo": 0.7064105780484218,
+     "hi": 0.9128328847099602,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.9891168937427121,
+     "lo": 0.9789503720238095,
+     "hi": 0.9960761626646464,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.08393055555555555,
+     "lo": 0.04959010416666667,
+     "hi": 0.12287638888888887,
+     "runs": 24
+    }
+   }
+  },
+  "dtcatgard_noSf": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.9389940839341837,
+     "lo": 0.8506538347545756,
+     "hi": 0.9892453899172676,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.5292119645665649,
+     "lo": 0.3999692352004116,
+     "hi": 0.6591495575157276,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.6910966324359331,
+     "lo": 0.5483204796061152,
+     "hi": 0.8208368962641086,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.2786262983099311,
+     "lo": 0.16022149599684465,
+     "hi": 0.40969013881149224,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.3771042361859781,
+     "lo": 0.24064776918259348,
+     "hi": 0.5222352096328097,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.7683680555555555,
+     "lo": 0.7270536458333333,
+     "hi": 0.8109444444444444,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.5292119645665649,
+     "lo": 0.39954294706668053,
+     "hi": 0.6606691531651863,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.9389940839341837,
+     "lo": 0.8509876614785543,
+     "hi": 0.98898652072934,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.6910966324359331,
+     "lo": 0.5517469484341753,
+     "hi": 0.8207415353380284,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.2786262983099311,
+     "lo": 0.1598548667067774,
+     "hi": 0.41141297646976627,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.3771042361859781,
+     "lo": 0.2421770533789136,
+     "hi": 0.5232861901797783,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.7683680555555555,
+     "lo": 0.7268454861111111,
+     "hi": 0.8099727430555557,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.2263737058606027,
+     "lo": 0.13809589572933997,
+     "hi": 0.33058713313459037,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.2384664255481543,
+     "lo": 0.12638930990667502,
+     "hi": 0.3651669801351882,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.36646674935239154,
+     "lo": 0.2386756508609723,
+     "hi": 0.5007883505643443,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.0727610715065191,
+     "lo": 0.030086374777932526,
+     "hi": 0.1281213654895771,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.08958229512735327,
+     "lo": 0.030474498200442963,
+     "hi": 0.16485870593392396,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.27712499999999995,
+     "lo": 0.18295989583333333,
+     "hi": 0.37388211805555555,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.2384664255481543,
+     "lo": 0.12680610175837265,
+     "hi": 0.361893191365413,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.2263737058606027,
+     "lo": 0.13893546808559804,
+     "hi": 0.329713502380292,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.36646674935239154,
+     "lo": 0.2406830924316542,
+     "hi": 0.4991302167898278,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.0727610715065191,
+     "lo": 0.029746502191460817,
+     "hi": 0.127306533007333,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.08958229512735327,
+     "lo": 0.03122596264765596,
+     "hi": 0.16452598917958647,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.27712499999999995,
+     "lo": 0.18328038194444443,
+     "hi": 0.3737038194444444,
+     "runs": 24
+    }
+   }
+  },
+  "dtcatgard_S": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.9992153355518579,
+     "lo": 0.9963960046334812,
+     "hi": 1.0,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.9997466578776943,
+     "lo": 0.9994829879903324,
+     "hi": 0.9999201649811501,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.9996147828198723,
+     "lo": 0.9994309081263302,
+     "hi": 0.9997848465399205,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.9449728835508485,
+     "lo": 0.9027470735811746,
+     "hi": 0.9780911167834531,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.9999792128091547,
+     "lo": 0.9999307401255078,
+     "hi": 1.0,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.7552708333333334,
+     "lo": 0.7095546875,
+     "hi": 0.8007850694444445,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.9997466578776943,
+     "lo": 0.9994795246582711,
+     "hi": 0.9999201735822,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.9992153355518579,
+     "lo": 0.9963958561540951,
+     "hi": 1.0,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.9996147828198723,
+     "lo": 0.9994309021272781,
+     "hi": 0.9997848292655427,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.9449728835508485,
+     "lo": 0.9045164526638392,
+     "hi": 0.9788813910253896,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.9999792128091547,
+     "lo": 0.9999307862679956,
+     "hi": 1.0,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.7552708333333334,
+     "lo": 0.7109123263888889,
+     "hi": 0.8001251736111112,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.9515518695692364,
+     "lo": 0.90082998272555,
+     "hi": 0.9839475763773341,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.9824184418077527,
+     "lo": 0.9535532065292812,
+     "hi": 0.9957056487938295,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.996099581367379,
+     "lo": 0.9942294601865344,
+     "hi": 0.9975672159774264,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.8104232228517197,
+     "lo": 0.688208538142109,
+     "hi": 0.899109824651844,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.9839535267223065,
+     "lo": 0.9540600742229423,
+     "hi": 0.9959176060826496,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.07747222222222222,
+     "lo": 0.03357621527777777,
+     "hi": 0.1342435763888889,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.9824184418077527,
+     "lo": 0.9533995327244656,
+     "hi": 0.9957169755816913,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.9515518695692364,
+     "lo": 0.8982645787114069,
+     "hi": 0.9844337562396007,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.996099581367379,
+     "lo": 0.9941940802369554,
+     "hi": 0.997542880932556,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.8104232228517197,
+     "lo": 0.6911385310793309,
+     "hi": 0.8999755672123856,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.9839535267223065,
+     "lo": 0.9546244287880841,
+     "hi": 0.995892053110004,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.07747222222222222,
+     "lo": 0.033596875,
+     "hi": 0.13531944444444446,
+     "runs": 24
+    }
+   }
+  },
+  "dtcatgard_noS": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.9074864577555926,
+     "lo": 0.8107238066763726,
+     "hi": 0.9728797262086337,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.4965730409843649,
+     "lo": 0.36477338155703576,
+     "hi": 0.6318034720776669,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.6386446132852251,
+     "lo": 0.49141618211675453,
+     "hi": 0.777006981956587,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.24596555483400392,
+     "lo": 0.13927827504857068,
+     "hi": 0.3664862979694146,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.30593242447910934,
+     "lo": 0.1707066183186594,
+     "hi": 0.44927520217132494,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.7459583333333334,
+     "lo": 0.7046729166666666,
+     "hi": 0.7876741319444445,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.4965730409843649,
+     "lo": 0.3617422612232862,
+     "hi": 0.6291940214751595,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.9074864577555926,
+     "lo": 0.8076444649542429,
+     "hi": 0.9739923469564614,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.6386446132852251,
+     "lo": 0.4910709520856461,
+     "hi": 0.7781778499109538,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.24596555483400392,
+     "lo": 0.13620380475241842,
+     "hi": 0.36569683037742284,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.30593242447910934,
+     "lo": 0.1746590638552446,
+     "hi": 0.453860413782761,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.7459583333333334,
+     "lo": 0.7049565972222223,
+     "hi": 0.7879180555555555,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.12482102745424291,
+     "lo": 0.06701076851081532,
+     "hi": 0.1942845757649288,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.17433124306133777,
+     "lo": 0.08951876590110093,
+     "hi": 0.2794414403650893,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.2712776014201129,
+     "lo": 0.15342691839555,
+     "hi": 0.40540080018676555,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.045104435467730436,
+     "lo": 0.016131686196109725,
+     "hi": 0.0885672216952977,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.07831826781100037,
+     "lo": 0.021883256044665927,
+     "hi": 0.1535927192921742,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.248625,
+     "lo": 0.13296510416666665,
+     "hi": 0.36797256944444445,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.17433124306133777,
+     "lo": 0.08892138539064669,
+     "hi": 0.27912683043355074,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.12482102745424291,
+     "lo": 0.06800321252773156,
+     "hi": 0.1958912888241819,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.2712776014201129,
+     "lo": 0.1547859077215746,
+     "hi": 0.40266698982040416,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.045104435467730436,
+     "lo": 0.015934703719122957,
+     "hi": 0.08893581811683408,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.07831826781100037,
+     "lo": 0.02242739133444075,
+     "hi": 0.15246307043650792,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.248625,
+     "lo": 0.13223611111111114,
+     "hi": 0.37167534722222206,
+     "runs": 24
+    }
+   }
+  },
+  "lowo_S": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.20212733407284153,
+     "lo": 0.06847054966259937,
+     "hi": 0.3644147485672028,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.03074203788509576,
+     "lo": 0.01682387723771857,
+     "hi": 0.0452030119576279,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.04599225182718105,
+     "lo": 0.026070980201683778,
+     "hi": 0.06913063072439633,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.022830664889953854,
+     "lo": 0.01622129307882574,
+     "hi": 0.030651045858775088,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.9999861111111111,
+     "lo": 0.9999166666666668,
+     "hi": 1.0,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.36284722222222227,
+     "lo": 0.30670729166666666,
+     "hi": 0.42512534722222217,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.03074203788509576,
+     "lo": 0.016803692235636974,
+     "hi": 0.045120062997270796,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.20212733407284153,
+     "lo": 0.07013943889813275,
+     "hi": 0.3731562401784063,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.04599225182718105,
+     "lo": 0.02572284915926543,
+     "hi": 0.07003896897261543,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.022830664889953854,
+     "lo": 0.01612275283413783,
+     "hi": 0.030532639033444352,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.9999861111111111,
+     "lo": 0.9999166666666668,
+     "hi": 1.0,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.36284722222222227,
+     "lo": 0.30820590277777776,
+     "hi": 0.42704166666666665,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.02346991125901276,
+     "lo": 5.5532445923460906e-05,
+     "hi": 0.07071374156498426,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.005982543482283282,
+     "lo": 0.0016654483532241647,
+     "hi": 0.011756860457720418,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.007015750763252846,
+     "lo": 0.0016238335819687296,
+     "hi": 0.014191506932880005,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.003858451838532081,
+     "lo": 0.002726986892849752,
+     "hi": 0.004947312520720818,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.9853437007253232,
+     "lo": 0.956735912117812,
+     "hi": 0.9971868444252542,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.042874999999999996,
+     "lo": 0.013361111111111112,
+     "hi": 0.07696076388888885,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.005982543482283282,
+     "lo": 0.0016583840723008608,
+     "hi": 0.011855274395179936,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.02346991125901276,
+     "lo": 5.555555555555556e-05,
+     "hi": 0.06935754471713808,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.007015750763252846,
+     "lo": 0.0016653127601998336,
+     "hi": 0.0141861647411879,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.003858451838532081,
+     "lo": 0.0027274457338791742,
+     "hi": 0.004968511543687386,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.9853437007253232,
+     "lo": 0.955244996473614,
+     "hi": 0.9971878692468571,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.042874999999999996,
+     "lo": 0.013194444444444444,
+     "hi": 0.07633437499999998,
+     "runs": 24
+    }
+   }
+  },
+  "lowo_noS": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.2475726797929377,
+     "lo": 0.10649240039748567,
+     "hi": 0.4161813060408577,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.07433082385049496,
+     "lo": 0.05448086851813304,
+     "hi": 0.09635606048778796,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.09556616014432416,
+     "lo": 0.07031808836964565,
+     "hi": 0.12382369755527803,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.05597541867876335,
+     "lo": 0.039703315107737294,
+     "hi": 0.07774480679884789,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.13247808659631008,
+     "lo": 0.04217961738098905,
+     "hi": 0.2510098388007597,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.3829861111111111,
+     "lo": 0.3291666666666667,
+     "hi": 0.43854236111111117,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.07433082385049496,
+     "lo": 0.054088870964011486,
+     "hi": 0.09684676672795817,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.2475726797929377,
+     "lo": 0.10719850422906267,
+     "hi": 0.42291301303383255,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.09556616014432416,
+     "lo": 0.07095408629382921,
+     "hi": 0.12413342917360531,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.05597541867876335,
+     "lo": 0.03959787802457613,
+     "hi": 0.07774934640094532,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.13247808659631008,
+     "lo": 0.0410670002447691,
+     "hi": 0.24938335745118667,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.3829861111111111,
+     "lo": 0.3284572916666667,
+     "hi": 0.4380142361111111,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.055064290996487325,
+     "lo": 0.005551072286929192,
+     "hi": 0.13605195969680162,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.02878748612267555,
+     "lo": 0.019722298547506706,
+     "hi": 0.03806190529882506,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.027958888426311407,
+     "lo": 0.018494004995836807,
+     "hi": 0.037656218053242665,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.008236980145390064,
+     "lo": 0.006529535379708054,
+     "hi": 0.01064442659923475,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.04044578257659653,
+     "lo": 0.0009133155684754524,
+     "hi": 0.11356726190476182,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.13468055555555558,
+     "lo": 0.094596875,
+     "hi": 0.17522430555555552,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.02878748612267555,
+     "lo": 0.01983918768503099,
+     "hi": 0.0379094438084004,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.055064290996487325,
+     "lo": 0.005832736527084489,
+     "hi": 0.1345735446709188,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.027958888426311407,
+     "lo": 0.018814502526829494,
+     "hi": 0.03757634046280878,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.008236980145390064,
+     "lo": 0.0065359671104382394,
+     "hi": 0.010658644416689794,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.04044578257659653,
+     "lo": 0.001259762596899225,
+     "hi": 0.11470669642857143,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.13468055555555558,
+     "lo": 0.09376284722222224,
+     "hi": 0.17501458333333328,
+     "runs": 24
+    }
+   }
+  },
+  "hgb_S": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.8869135699759659,
+     "lo": 0.7906400443704935,
+     "hi": 0.9544629783693843,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.13764103409196038,
+     "lo": 0.0818962476292904,
+     "hi": 0.20443088673212134,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.1994986122675548,
+     "lo": 0.1233566786069479,
+     "hi": 0.28701737643399006,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.10068741465099393,
+     "lo": 0.04759959206448329,
+     "hi": 0.17736438630603965,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.4115203949796973,
+     "lo": 0.26856606104651165,
+     "hi": 0.5602928490679218,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.6639444444444443,
+     "lo": 0.5487666666666667,
+     "hi": 0.7702510416666666,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.13764103409196038,
+     "lo": 0.08325712586155055,
+     "hi": 0.20606463233763522,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.8869135699759659,
+     "lo": 0.7922328884729156,
+     "hi": 0.9555854761739694,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.1994986122675548,
+     "lo": 0.12246384552224998,
+     "hi": 0.2880080722661671,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.10068741465099393,
+     "lo": 0.04805898484480526,
+     "hi": 0.17603671844304492,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.4115203949796973,
+     "lo": 0.266318294342931,
+     "hi": 0.562699677002584,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.6639444444444443,
+     "lo": 0.5432614583333334,
+     "hi": 0.7691548611111111,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.15352967276760954,
+     "lo": 0.062258294624699576,
+     "hi": 0.2623154204797559,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.010000815292811546,
+     "lo": 0.0049759459709501335,
+     "hi": 0.01551800163636784,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.010242911000092513,
+     "lo": 0.00566295983092793,
+     "hi": 0.01544598063535017,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.005146551034985392,
+     "lo": 0.002248596511009344,
+     "hi": 0.009818050397701275,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.05092017349575489,
+     "lo": 0.004346609680693983,
+     "hi": 0.13515895279623477,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.2129722222222222,
+     "lo": 0.10999861111111113,
+     "hi": 0.323245486111111,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.010000815292811546,
+     "lo": 0.005079984995142937,
+     "hi": 0.015412163908548427,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.15352967276760954,
+     "lo": 0.0638780758920318,
+     "hi": 0.2617821466537253,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.010242911000092513,
+     "lo": 0.005586542030946434,
+     "hi": 0.01531730603547969,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.005146551034985392,
+     "lo": 0.002241854588768619,
+     "hi": 0.009643952961637904,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.05092017349575489,
+     "lo": 0.004096586609449983,
+     "hi": 0.1342695171188631,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.2129722222222222,
+     "lo": 0.11252604166666667,
+     "hi": 0.3238753472222222,
+     "runs": 24
+    }
+   }
+  },
+  "hgb_noS": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.8901044555370679,
+     "lo": 0.7922426436263634,
+     "hi": 0.960066919717138,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.13692783213063187,
+     "lo": 0.08190597606739754,
+     "hi": 0.20453129090919606,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.18655754463872698,
+     "lo": 0.11330282605930245,
+     "hi": 0.27049913194444447,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.10143675412264971,
+     "lo": 0.04792720100148024,
+     "hi": 0.1761996009605923,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.4063538205980066,
+     "lo": 0.2637824220191953,
+     "hi": 0.5607457698874122,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.6648888888888889,
+     "lo": 0.5446920138888887,
+     "hi": 0.7723493055555554,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.13692783213063187,
+     "lo": 0.08171540657669532,
+     "hi": 0.20328254131395132,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.8901044555370679,
+     "lo": 0.7958783480079499,
+     "hi": 0.9604278869707894,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.18655754463872698,
+     "lo": 0.11475350387986863,
+     "hi": 0.2750716012119529,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.10143675412264971,
+     "lo": 0.04879801322971598,
+     "hi": 0.1776409003723893,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.4063538205980066,
+     "lo": 0.26515657415097826,
+     "hi": 0.5546429817275746,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.6648888888888889,
+     "lo": 0.5468305555555555,
+     "hi": 0.7730833333333332,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.14937805047143649,
+     "lo": 0.062201174547051215,
+     "hi": 0.2632338411674986,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.010535381395133684,
+     "lo": 0.005365359017948007,
+     "hi": 0.016269510939957436,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.011256152280506986,
+     "lo": 0.006384319635257655,
+     "hi": 0.016713049021648628,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.004799640850690371,
+     "lo": 0.00204046902465538,
+     "hi": 0.008989886487768575,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.04936221853082318,
+     "lo": 0.002758681709117755,
+     "hi": 0.13444350083056472,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.2157083333333333,
+     "lo": 0.11488715277777778,
+     "hi": 0.32319513888888884,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.010535381395133684,
+     "lo": 0.0055113692871681,
+     "hi": 0.0163858311071792,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.14937805047143649,
+     "lo": 0.06206569837308191,
+     "hi": 0.25971819074690333,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.011256152280506986,
+     "lo": 0.00627316024262189,
+     "hi": 0.016730598343972614,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.004799640850690371,
+     "lo": 0.002074776431818617,
+     "hi": 0.009100181014802134,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.04936221853082318,
+     "lo": 0.0027855539405684756,
+     "hi": 0.13617670842561833,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.2157083333333333,
+     "lo": 0.11259722222222221,
+     "hi": 0.32604479166666656,
+     "runs": 24
+    }
+   }
+  },
+  "ae_S": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.018474972268441487,
+     "lo": 0.0019444444444444444,
+     "hi": 0.05207598389258641,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.024980294199278382,
+     "lo": 0.000478973106901656,
+     "hi": 0.07600143832685723,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.047433943935609214,
+     "lo": 0.008547996027615875,
+     "hi": 0.10765603663613656,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.14876078846620147,
+     "lo": 0.06891398357271718,
+     "hi": 0.24222108931294034,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.005611064968623109,
+     "lo": 0.0,
+     "hi": 0.022208333333333333,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.5135694444444445,
+     "lo": 0.4086663194444445,
+     "hi": 0.6186607638888887,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.024980294199278382,
+     "lo": 0.0005274172564529558,
+     "hi": 0.0751689912630678,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.018474972268441487,
+     "lo": 0.0019444444444444444,
+     "hi": 0.05176128385561102,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.047433943935609214,
+     "lo": 0.008444047206032012,
+     "hi": 0.10895417244888515,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.14876078846620147,
+     "lo": 0.06984162604658155,
+     "hi": 0.24276879866580417,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.005611064968623109,
+     "lo": 0.0,
+     "hi": 0.02234752214839424,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.5135694444444445,
+     "lo": 0.40687430555555554,
+     "hi": 0.6214354166666666,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    }
+   }
+  },
+  "article": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.6626710574967647,
+     "lo": 0.5033728692919208,
+     "hi": 0.8042586516685152,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.07013625797946157,
+     "lo": 0.04800577817096864,
+     "hi": 0.09627406971331759,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.08628022943843093,
+     "lo": 0.05828950650210473,
+     "hi": 0.1171352972638542,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.06321248004918317,
+     "lo": 0.04657542506533907,
+     "hi": 0.08426935584474288,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.15331442408063384,
+     "lo": 0.04431449450904392,
+     "hi": 0.2851539885253411,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.7098680555555555,
+     "lo": 0.6417753472222223,
+     "hi": 0.7708824652777779,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.07013625797946157,
+     "lo": 0.04783944347592284,
+     "hi": 0.09588019337184289,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.6626710574967647,
+     "lo": 0.5064298642886855,
+     "hi": 0.8056642363999814,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.08628022943843093,
+     "lo": 0.05810556827643631,
+     "hi": 0.11737301308516052,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.06321248004918317,
+     "lo": 0.04655350556694984,
+     "hi": 0.08471191463959535,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.15331442408063384,
+     "lo": 0.04680270745250074,
+     "hi": 0.2845848328266827,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.7098680555555555,
+     "lo": 0.6421317708333334,
+     "hi": 0.7699791666666667,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.20217496302458865,
+     "lo": 0.12276441925494545,
+     "hi": 0.2926254454381586,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.02351616130076788,
+     "lo": 0.014505727865667499,
+     "hi": 0.033117358220001857,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.02114945878434638,
+     "lo": 0.012400060568739013,
+     "hi": 0.030709619515565723,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.012994586682694226,
+     "lo": 0.00995481126056488,
+     "hi": 0.01652167925622184,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.07497561675088435,
+     "lo": 0.012985715385800093,
+     "hi": 0.16057695586471027,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.39339583333333333,
+     "lo": 0.29556875,
+     "hi": 0.4932362847222221,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.02351616130076788,
+     "lo": 0.014548316434799704,
+     "hi": 0.03355321115505597,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.20217496302458865,
+     "lo": 0.12303548397347014,
+     "hi": 0.2895292732598447,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.02114945878434638,
+     "lo": 0.012546098448052547,
+     "hi": 0.030942384529096124,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.012994586682694226,
+     "lo": 0.009910913691426847,
+     "hi": 0.016466255666105517,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.07497561675088435,
+     "lo": 0.013737038842501938,
+     "hi": 0.16074920692598743,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.39339583333333333,
+     "lo": 0.29338003472222224,
+     "hi": 0.49265920138888875,
+     "runs": 24
+    }
+   }
+  },
+  "rule_s": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.4403170641523387,
+     "lo": 0.24812633458125344,
+     "hi": 0.631932363884267,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.9853841416874826,
+     "lo": 0.9714588024158108,
+     "hi": 0.9956629609873716,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.9933715827088537,
+     "lo": 0.9910812423385607,
+     "hi": 0.9955236962542788,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.9886466426997313,
+     "lo": 0.9683344303651028,
+     "hi": 0.9989939802815389,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.1489121908453304,
+     "lo": 0.03558185677371724,
+     "hi": 0.28657487195459574,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.163125,
+     "lo": 0.04388541666666667,
+     "hi": 0.30876041666666654,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.9853841416874826,
+     "lo": 0.9717391048547507,
+     "hi": 0.9956623964982885,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.4403170641523387,
+     "lo": 0.25547534491125895,
+     "hi": 0.6307627016315399,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.9933715827088537,
+     "lo": 0.9911146028483209,
+     "hi": 0.9955233485983902,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.9886466426997313,
+     "lo": 0.9684717755422365,
+     "hi": 0.9989938072439634,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.1489121908453304,
+     "lo": 0.0360076769564415,
+     "hi": 0.2862179309708379,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.163125,
+     "lo": 0.043541666666666666,
+     "hi": 0.3103472222222222,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.4403170641523387,
+     "lo": 0.25283900963671657,
+     "hi": 0.6354137548530228,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.9853841416874826,
+     "lo": 0.9717046825851142,
+     "hi": 0.9957333414284393,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.9933715827088537,
+     "lo": 0.9910803207974835,
+     "hi": 0.9955235249560551,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.9886466426997313,
+     "lo": 0.9684024445738307,
+     "hi": 0.9989938070997684,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.1489121908453304,
+     "lo": 0.03541351744186046,
+     "hi": 0.2877489387227759,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.163125,
+     "lo": 0.044097222222222225,
+     "hi": 0.30875694444444435,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.9853841416874826,
+     "lo": 0.971287429746045,
+     "hi": 0.995523384737256,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.4403170641523387,
+     "lo": 0.25443699158809385,
+     "hi": 0.6396003189129225,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.9933715827088537,
+     "lo": 0.9910820540174856,
+     "hi": 0.995488713832223,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.9886466426997313,
+     "lo": 0.9684033263657601,
+     "hi": 0.9989937494217781,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.1489121908453304,
+     "lo": 0.03601859542266519,
+     "hi": 0.29047133974713896,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.163125,
+     "lo": 0.04270833333333333,
+     "hi": 0.31118402777777776,
+     "runs": 24
+    }
+   }
+  },
+  "rule_refl": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.999031006224041,
+     "lo": 0.9986851682764589,
+     "hi": 0.9993770748840632,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.999031006224041,
+     "lo": 0.9986853974610019,
+     "hi": 0.9993770748840632,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.999031006224041,
+     "lo": 0.9986853902416889,
+     "hi": 0.9993768456995201,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.999031006224041,
+     "lo": 0.998685395933105,
+     "hi": 0.9993770748840632,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    }
+   }
+  },
+  "binding": {
+   "1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.996465711547723,
+     "lo": 0.995977512603622,
+     "hi": 0.9970180417128093,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.996465711547723,
+     "lo": 0.9959166066585139,
+     "hi": 0.9970189645625691,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    }
+   },
+   "0.1": {
+    "DDoS:syn": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:syn_spoof": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:udp_fixed": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:icmp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:http_flood": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:slow_http": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:pulse": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:reflection": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:burst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "FlowTableSaturation:keepalive": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:unknown_dst": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "ControlPlaneFlood:arp": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_bypass": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:rewrite_tunnel": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:acl_tamper": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:mirror": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:hijack": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "PolicyViolation:blackhole": {
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "runs": 0
+    },
+    "DDoS:slow_post": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:slow_read": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "DDoS:reflection_np": {
+     "value": 0.996465711547723,
+     "lo": 0.9959753304993901,
+     "hi": 0.9970185031376891,
+     "runs": 24
+    },
+    "DDoS:pulse_feint": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_http": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "http_flood": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_post": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "slow_read": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    },
+    "reflection_np": {
+     "value": 0.996465711547723,
+     "lo": 0.9959791287748222,
+     "hi": 0.9969534388300343,
+     "runs": 24
+    },
+    "pulse_feint": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "runs": 24
+    }
+   }
+  }
+ },
+ "table": {
+  "dtcatgard_Sf": {
+   "macro_f1": {
+    "value": 0.3675602603047373,
+    "lo": 0.3627652822737884,
+    "hi": 0.37236945884033323,
+    "seeds": 10
+   },
+   "mcc": {
+    "value": 0.8381509025108006,
+    "lo": 0.8150697529070102,
+    "hi": 0.8619070440586375,
+    "seeds": 10
+   },
+   "tpr_at_fpr1": {
+    "value": 0.9595156029517222,
+    "lo": 0.9467777754371094,
+    "hi": 0.9705943705816873,
+    "seeds": 10
+   },
+   "fpr_at_fpr1": {
+    "value": 0.12208346756109731,
+    "lo": 0.10100771234752039,
+    "hi": 0.14302313647299994,
+    "seeds": 10
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.8468134816905317,
+    "lo": 0.8210443228980778,
+    "hi": 0.8688873809482822,
+    "seeds": 10
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.053519294056710444,
+    "lo": 0.035159721959045494,
+    "hi": 0.07359956729991195,
+    "seeds": 10
+   },
+   "episodes_detected_half": {
+    "value": 0.9673611111111111,
+    "lo": 0.9409722222222221,
+    "hi": 0.9895833333333333,
+    "seeds": 10
+   },
+   "episodes_detected_any": {
+    "value": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "seeds": 10
+   },
+   "delay_median_s": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "seeds": 10
+   },
+   "delay_p95_s": {
+    "value": 0.18,
+    "lo": 0.12000000000000002,
+    "hi": 0.24000000000000005,
+    "seeds": 10
+   },
+   "alarms_per_hour": {
+    "value": 24.633221496496013,
+    "lo": 20.202762195746924,
+    "hi": 29.419977794757035,
+    "seeds": 10
+   }
+  },
+  "dtcatgard_noSf": {
+   "macro_f1": {
+    "value": 0.29364032460520406,
+    "lo": 0.28033658645246856,
+    "hi": 0.3076650756383376,
+    "seeds": 10
+   },
+   "mcc": {
+    "value": 0.5154488613093526,
+    "lo": 0.4614437076796068,
+    "hi": 0.5740862424787619,
+    "seeds": 10
+   },
+   "tpr_at_fpr1": {
+    "value": 0.564662610747415,
+    "lo": 0.5101073592491109,
+    "hi": 0.6215091457955682,
+    "seeds": 10
+   },
+   "fpr_at_fpr1": {
+    "value": 0.07442345227492372,
+    "lo": 0.05762141401262924,
+    "hi": 0.09126676103324519,
+    "seeds": 10
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.2164765936446984,
+    "lo": 0.16761268241921623,
+    "hi": 0.26698067850867835,
+    "seeds": 10
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.0071731317074403235,
+    "lo": 0.0027772167489896436,
+    "hi": 0.013481765909640718,
+    "seeds": 10
+   },
+   "episodes_detected_half": {
+    "value": 0.6194444444444445,
+    "lo": 0.5597222222222222,
+    "hi": 0.6798611111111111,
+    "seeds": 10
+   },
+   "episodes_detected_any": {
+    "value": 0.9680555555555557,
+    "lo": 0.9451388888888888,
+    "hi": 0.9868055555555555,
+    "seeds": 10
+   },
+   "delay_median_s": {
+    "value": 0.05,
+    "lo": 0.0,
+    "hi": 0.1,
+    "seeds": 10
+   },
+   "delay_p95_s": {
+    "value": 17.64,
+    "lo": 9.120000000000001,
+    "hi": 27.540499999999994,
+    "seeds": 10
+   },
+   "alarms_per_hour": {
+    "value": 48.09910464354492,
+    "lo": 38.904605197680425,
+    "hi": 58.19875733938316,
+    "seeds": 10
+   }
+  },
+  "dtcatgard_S": {
+   "macro_f1": {
+    "value": 0.35763057787668984,
+    "lo": 0.3530048584223616,
+    "hi": 0.3623955924121011,
+    "seeds": 10
+   },
+   "mcc": {
+    "value": 0.7920843600739818,
+    "lo": 0.7696016676647633,
+    "hi": 0.8148671533787962,
+    "seeds": 10
+   },
+   "tpr_at_fpr1": {
+    "value": 0.9603668833422008,
+    "lo": 0.9488946828356551,
+    "hi": 0.9706998663241663,
+    "seeds": 10
+   },
+   "fpr_at_fpr1": {
+    "value": 0.161372091994972,
+    "lo": 0.1438363266090429,
+    "hi": 0.1764715514481992,
+    "seeds": 10
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.8434962640819819,
+    "lo": 0.8137133566894243,
+    "hi": 0.8676915810739954,
+    "seeds": 10
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.09126350962965771,
+    "lo": 0.06716266672012357,
+    "hi": 0.11622215268598284,
+    "seeds": 10
+   },
+   "episodes_detected_half": {
+    "value": 0.9659722222222221,
+    "lo": 0.9368055555555556,
+    "hi": 0.9895833333333334,
+    "seeds": 10
+   },
+   "episodes_detected_any": {
+    "value": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "seeds": 10
+   },
+   "delay_median_s": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "seeds": 10
+   },
+   "delay_p95_s": {
+    "value": 0.16000000000000003,
+    "lo": 0.12,
+    "hi": 0.22000000000000003,
+    "seeds": 10
+   },
+   "alarms_per_hour": {
+    "value": 24.061463937583145,
+    "lo": 20.036120076764846,
+    "hi": 28.422822239999842,
+    "seeds": 10
+   }
+  },
+  "dtcatgard_noS": {
+   "macro_f1": {
+    "value": 0.2842757188261258,
+    "lo": 0.27125091395237233,
+    "hi": 0.2970685665074086,
+    "seeds": 10
+   },
+   "mcc": {
+    "value": 0.4861721604233236,
+    "lo": 0.43381077596373435,
+    "hi": 0.5391304992134904,
+    "seeds": 10
+   },
+   "tpr_at_fpr1": {
+    "value": 0.5245907454101028,
+    "lo": 0.47389545891668866,
+    "hi": 0.5743287094705086,
+    "seeds": 10
+   },
+   "fpr_at_fpr1": {
+    "value": 0.0675566756994056,
+    "lo": 0.04984755477447929,
+    "hi": 0.08713198652998769,
+    "seeds": 10
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.1592310717342525,
+    "lo": 0.10812512391436832,
+    "hi": 0.21170484235257994,
+    "seeds": 10
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.0059249714173820215,
+    "lo": 0.002191748764135961,
+    "hi": 0.011831398772159454,
+    "seeds": 10
+   },
+   "episodes_detected_half": {
+    "value": 0.5819444444444445,
+    "lo": 0.5284722222222222,
+    "hi": 0.6333333333333334,
+    "seeds": 10
+   },
+   "episodes_detected_any": {
+    "value": 0.9506944444444445,
+    "lo": 0.923611111111111,
+    "hi": 0.9749999999999999,
+    "seeds": 10
+   },
+   "delay_median_s": {
+    "value": 0.05,
+    "lo": 0.01,
+    "hi": 0.1,
+    "seeds": 10
+   },
+   "delay_p95_s": {
+    "value": 15.05,
+    "lo": 8.07975,
+    "hi": 26.639999999999997,
+    "seeds": 10
+   },
+   "alarms_per_hour": {
+    "value": 41.35713009469737,
+    "lo": 28.227552185173757,
+    "hi": 58.228550461169,
+    "seeds": 10
+   }
+  },
+  "lowo_S": {
+   "macro_f1": {
+    "value": 0.1962046052296252,
+    "lo": 0.19190607383313518,
+    "hi": 0.20144047092911413,
+    "seeds": 5
+   },
+   "mcc": {
+    "value": 0.2797546672581716,
+    "lo": 0.26650253208313845,
+    "hi": 0.2957721487909742,
+    "seeds": 5
+   },
+   "tpr_at_fpr1": {
+    "value": 0.19612451517885368,
+    "lo": 0.17747753600558172,
+    "hi": 0.21800236282928856,
+    "seeds": 5
+   },
+   "fpr_at_fpr1": {
+    "value": 0.01876283059508695,
+    "lo": 0.012474324388190019,
+    "hi": 0.025671119981906815,
+    "seeds": 5
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.12073685103364254,
+    "lo": 0.11278322199461183,
+    "hi": 0.12957027777181274,
+    "seeds": 5
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.00014275517487508923,
+    "lo": 8.590685422996507e-05,
+    "hi": 0.0002096755807281745,
+    "seeds": 5
+   },
+   "episodes_detected_half": {
+    "value": 0.1847222222222222,
+    "lo": 0.16666666666666666,
+    "hi": 0.21114583333333284,
+    "seeds": 5
+   },
+   "episodes_detected_any": {
+    "value": 0.85,
+    "lo": 0.7721874999999999,
+    "hi": 0.9277777777777778,
+    "seeds": 5
+   },
+   "delay_median_s": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.04,
+    "seeds": 5
+   },
+   "delay_p95_s": {
+    "value": 2.66,
+    "lo": 1.1800000000000002,
+    "hi": 12.400999999999987,
+    "seeds": 5
+   },
+   "alarms_per_hour": {
+    "value": 5.765222052371406,
+    "lo": 4.049837485593594,
+    "hi": 7.956802713950551,
+    "seeds": 5
+   }
+  },
+  "lowo_noS": {
+   "macro_f1": {
+    "value": 0.16580952832595225,
+    "lo": 0.16087952220740026,
+    "hi": 0.17176657159492006,
+    "seeds": 5
+   },
+   "mcc": {
+    "value": 0.1714129229419859,
+    "lo": 0.15118338432655892,
+    "hi": 0.19446103734525094,
+    "seeds": 5
+   },
+   "tpr_at_fpr1": {
+    "value": 0.13495878538326894,
+    "lo": 0.1164157740030609,
+    "hi": 0.15778052905209566,
+    "seeds": 5
+   },
+   "fpr_at_fpr1": {
+    "value": 0.010973198663407301,
+    "lo": 0.009038415952617965,
+    "hi": 0.013278162546874398,
+    "seeds": 5
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.04001172052711528,
+    "lo": 0.03149480196727515,
+    "hi": 0.0515786291971707,
+    "seeds": 5
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.0005811272605534606,
+    "lo": 0.0004105305358748525,
+    "hi": 0.0007567097590142593,
+    "seeds": 5
+   },
+   "episodes_detected_half": {
+    "value": 0.043055555555555555,
+    "lo": 0.01666666666666667,
+    "hi": 0.07503472222222173,
+    "seeds": 5
+   },
+   "episodes_detected_any": {
+    "value": 0.8222222222222222,
+    "lo": 0.7791666666666667,
+    "hi": 0.8625,
+    "seeds": 5
+   },
+   "delay_median_s": {
+    "value": 0.08,
+    "lo": 0.02,
+    "hi": 0.16,
+    "seeds": 5
+   },
+   "delay_p95_s": {
+    "value": 9.24,
+    "lo": 4.0,
+    "hi": 28.419999999999998,
+    "seeds": 5
+   },
+   "alarms_per_hour": {
+    "value": 10.101050207460647,
+    "lo": 5.955847318545188,
+    "hi": 15.149978735189121,
+    "seeds": 5
+   }
+  },
+  "hgb_S": {
+   "macro_f1": {
+    "value": 0.23207230394615014,
+    "lo": 0.22289924957400195,
+    "hi": 0.24083338325560402,
+    "seeds": 5
+   },
+   "mcc": {
+    "value": 0.32225004882394803,
+    "lo": 0.2832600813390808,
+    "hi": 0.3609841839814245,
+    "seeds": 5
+   },
+   "tpr_at_fpr1": {
+    "value": 0.315329986814407,
+    "lo": 0.2837699454048138,
+    "hi": 0.3454080716914043,
+    "seeds": 5
+   },
+   "fpr_at_fpr1": {
+    "value": 0.05080315577368884,
+    "lo": 0.036026527030319076,
+    "hi": 0.06627541117086698,
+    "seeds": 5
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.05200521255021706,
+    "lo": 0.034001182772035114,
+    "hi": 0.07261946897025709,
+    "seeds": 5
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.003040811556852564,
+    "lo": 0.0004434140927046114,
+    "hi": 0.008002308133880575,
+    "seeds": 5
+   },
+   "episodes_detected_half": {
+    "value": 0.3625,
+    "lo": 0.31805555555555554,
+    "hi": 0.4083333333333334,
+    "seeds": 5
+   },
+   "episodes_detected_any": {
+    "value": 0.9430555555555555,
+    "lo": 0.9097222222222221,
+    "hi": 0.9722222222222223,
+    "seeds": 5
+   },
+   "delay_median_s": {
+    "value": 0.26,
+    "lo": 0.13999999999999999,
+    "hi": 0.4,
+    "seeds": 5
+   },
+   "delay_p95_s": {
+    "value": 11.459999999999999,
+    "lo": 5.08,
+    "hi": 23.080000000000002,
+    "seeds": 5
+   },
+   "alarms_per_hour": {
+    "value": 40.213614976871625,
+    "lo": 33.01941419316792,
+    "hi": 48.45491398432368,
+    "seeds": 5
+   }
+  },
+  "hgb_noS": {
+   "macro_f1": {
+    "value": 0.23114775577010271,
+    "lo": 0.2218198071465506,
+    "hi": 0.23999053065381795,
+    "seeds": 5
+   },
+   "mcc": {
+    "value": 0.31828908631933645,
+    "lo": 0.2782692229642603,
+    "hi": 0.35746187045757516,
+    "seeds": 5
+   },
+   "tpr_at_fpr1": {
+    "value": 0.3123443367492501,
+    "lo": 0.28184431748252026,
+    "hi": 0.34228472353769496,
+    "seeds": 5
+   },
+   "fpr_at_fpr1": {
+    "value": 0.051480295364246774,
+    "lo": 0.03687040987614074,
+    "hi": 0.06684667063621315,
+    "seeds": 5
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.05194044121615891,
+    "lo": 0.034080544452812445,
+    "hi": 0.07266093522789428,
+    "seeds": 5
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.002953642467769545,
+    "lo": 0.00041935069627558697,
+    "hi": 0.0077253133483675815,
+    "seeds": 5
+   },
+   "episodes_detected_half": {
+    "value": 0.35277777777777775,
+    "lo": 0.30694444444444446,
+    "hi": 0.39861111111111114,
+    "seeds": 5
+   },
+   "episodes_detected_any": {
+    "value": 0.9569444444444445,
+    "lo": 0.9305555555555556,
+    "hi": 0.9819444444444443,
+    "seeds": 5
+   },
+   "delay_median_s": {
+    "value": 0.26,
+    "lo": 0.13999999999999999,
+    "hi": 0.4,
+    "seeds": 5
+   },
+   "delay_p95_s": {
+    "value": 22.32,
+    "lo": 7.4,
+    "hi": 37.36,
+    "seeds": 5
+   },
+   "alarms_per_hour": {
+    "value": 39.59421095471602,
+    "lo": 32.82862498868172,
+    "hi": 47.88984008506016,
+    "seeds": 5
+   }
+  },
+  "ae_S": {
+   "macro_f1": {
+    "value": 0.18444097431403425,
+    "lo": 0.17190613166814292,
+    "hi": 0.1985594499202434,
+    "seeds": 5
+   },
+   "mcc": {
+    "value": 0.21790206138592452,
+    "lo": 0.17492602119514825,
+    "hi": 0.2622563722512748,
+    "seeds": 5
+   },
+   "tpr_at_fpr1": {
+    "value": 0.10886673298017535,
+    "lo": 0.07478801518047508,
+    "hi": 0.14933987108219954,
+    "seeds": 5
+   },
+   "fpr_at_fpr1": {
+    "value": 0.009553226835446236,
+    "lo": 0.007094909843617235,
+    "hi": 0.012429651711734243,
+    "seeds": 5
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "seeds": 5
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.0008691642505669148,
+    "lo": 0.00044847850509023866,
+    "hi": 0.0013569781873189334,
+    "seeds": 5
+   },
+   "episodes_detected_half": {
+    "value": 0.12638888888888888,
+    "lo": 0.075,
+    "hi": 0.1861111111111111,
+    "seeds": 5
+   },
+   "episodes_detected_any": {
+    "value": 0.49444444444444446,
+    "lo": 0.42777777777777787,
+    "hi": 0.5638888888888889,
+    "seeds": 5
+   },
+   "delay_median_s": {
+    "value": 0.30000000000000004,
+    "lo": 0.21999999999999997,
+    "hi": 0.30000000000000004,
+    "seeds": 5
+   },
+   "delay_p95_s": {
+    "value": 29.76,
+    "lo": 4.1000000000000005,
+    "hi": 40.64,
+    "seeds": 5
+   },
+   "alarms_per_hour": {
+    "value": 7.528141192352746,
+    "lo": 6.00325573392978,
+    "hi": 9.576748987532756,
+    "seeds": 5
+   }
+  },
+  "article": {
+   "macro_f1": {
+    "value": 0.20665506475389644,
+    "lo": 0.1987056256963631,
+    "hi": 0.2146409628316703,
+    "seeds": 10
+   },
+   "mcc": {
+    "value": 0.2514432927658034,
+    "lo": 0.21741024520593674,
+    "hi": 0.285978539715857,
+    "seeds": 10
+   },
+   "tpr_at_fpr1": {
+    "value": 0.21829481752218802,
+    "lo": 0.19109991871407236,
+    "hi": 0.2451055114309594,
+    "seeds": 10
+   },
+   "fpr_at_fpr1": {
+    "value": 0.03899742914353212,
+    "lo": 0.023746312824108284,
+    "hi": 0.05690976430717154,
+    "seeds": 10
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.08729248112763807,
+    "lo": 0.06748073366782038,
+    "hi": 0.10847357932159216,
+    "seeds": 10
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.004553005754423199,
+    "lo": 0.0018683694635326178,
+    "hi": 0.008293859544154934,
+    "seeds": 10
+   },
+   "episodes_detected_half": {
+    "value": 0.2791666666666667,
+    "lo": 0.22847222222222224,
+    "hi": 0.32708333333333334,
+    "seeds": 10
+   },
+   "episodes_detected_any": {
+    "value": 0.8604166666666666,
+    "lo": 0.8194444444444444,
+    "hi": 0.8979166666666666,
+    "seeds": 10
+   },
+   "delay_median_s": {
+    "value": 0.07,
+    "lo": 0.02,
+    "hi": 0.1,
+    "seeds": 10
+   },
+   "delay_p95_s": {
+    "value": 24.98,
+    "lo": 9.85975,
+    "hi": 35.62025,
+    "seeds": 10
+   },
+   "alarms_per_hour": {
+    "value": 25.18115582378751,
+    "lo": 16.771192532904188,
+    "hi": 35.37945243985566,
+    "seeds": 10
+   }
+  },
+  "rule_s": {
+   "macro_f1": {
+    "value": 0.3138292835767057,
+    "lo": 0.29242040295253946,
+    "hi": 0.3310817847312207,
+    "seeds": 1
+   },
+   "mcc": {
+    "value": 0.5697322059281962,
+    "lo": 0.47128998849033144,
+    "hi": 0.6723808320793638,
+    "seeds": 1
+   },
+   "tpr_at_fpr1": {
+    "value": 0.7429657560125533,
+    "lo": 0.6998395256403966,
+    "hi": 0.7911987576699013,
+    "seeds": 1
+   },
+   "fpr_at_fpr1": {
+    "value": 0.17584152912268733,
+    "lo": 0.061047589595985476,
+    "hi": 0.3154608196230196,
+    "seeds": 1
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.7429657560125533,
+    "lo": 0.6998395256403966,
+    "hi": 0.7911987576699013,
+    "seeds": 1
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.17584152912268733,
+    "lo": 0.061047589595985476,
+    "hi": 0.3154608196230196,
+    "seeds": 1
+   },
+   "episodes_detected_half": {
+    "value": 0.625,
+    "lo": 0.5555555555555556,
+    "hi": 0.7013888888888888,
+    "seeds": 1
+   },
+   "episodes_detected_any": {
+    "value": 0.7083333333333334,
+    "lo": 0.6319444444444444,
+    "hi": 0.7916666666666666,
+    "seeds": 1
+   },
+   "delay_median_s": {
+    "value": 0.30000000000000004,
+    "lo": 0.1,
+    "hi": 0.4,
+    "seeds": 1
+   },
+   "delay_p95_s": {
+    "value": 20.200000000000003,
+    "lo": 2.0,
+    "hi": 47.7,
+    "seeds": 1
+   },
+   "alarms_per_hour": {
+    "value": 33.82898890234462,
+    "lo": 14.769807390582109,
+    "hi": 56.4618529290344,
+    "seeds": 1
+   }
+  },
+  "rule_refl": {
+   "macro_f1": {
+    "value": 0.1866191157555938,
+    "lo": 0.1866025849778957,
+    "hi": 0.18663565953160796,
+    "seeds": 1
+   },
+   "mcc": {
+    "value": 0.253285314779728,
+    "lo": 0.25309496190573033,
+    "hi": 0.25346972219569563,
+    "seeds": 1
+   },
+   "tpr_at_fpr1": {
+    "value": 0.11114452489455381,
+    "lo": 0.11109997223850211,
+    "hi": 0.11119249926750659,
+    "seeds": 1
+   },
+   "fpr_at_fpr1": {
+    "value": 8.843240921465704e-05,
+    "lo": 5.053055503728756e-05,
+    "hi": 0.00013264274886306215,
+    "seeds": 1
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.11114452489455381,
+    "lo": 0.11109997223850211,
+    "hi": 0.11119249926750659,
+    "seeds": 1
+   },
+   "fpr_at_fpr0.1": {
+    "value": 8.843240921465704e-05,
+    "lo": 5.053055503728756e-05,
+    "hi": 0.00013264274886306215,
+    "seeds": 1
+   },
+   "episodes_detected_half": {
+    "value": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "seeds": 1
+   },
+   "episodes_detected_any": {
+    "value": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "seeds": 1
+   },
+   "delay_median_s": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "seeds": 1
+   },
+   "delay_p95_s": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.1,
+    "seeds": 1
+   },
+   "alarms_per_hour": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "seeds": 1
+   }
+  },
+  "binding": {
+   "macro_f1": {
+    "value": 0.18443905143835496,
+    "lo": 0.1844066619918241,
+    "hi": 0.18447259393241905,
+    "seeds": 1
+   },
+   "mcc": {
+    "value": 0.2028985048882916,
+    "lo": 0.20258172055266585,
+    "hi": 0.20321658592352215,
+    "seeds": 1
+   },
+   "tpr_at_fpr1": {
+    "value": 0.11085922258977383,
+    "lo": 0.1107743796172057,
+    "hi": 0.11094406537912957,
+    "seeds": 1
+   },
+   "fpr_at_fpr1": {
+    "value": 0.015286173592819289,
+    "lo": 0.015204153822830866,
+    "hi": 0.015368952114150757,
+    "seeds": 1
+   },
+   "tpr_at_fpr0.1": {
+    "value": 0.11085922258977383,
+    "lo": 0.1107743796172057,
+    "hi": 0.11094406537912957,
+    "seeds": 1
+   },
+   "fpr_at_fpr0.1": {
+    "value": 0.015286173592819289,
+    "lo": 0.015204153822830866,
+    "hi": 0.015368952114150757,
+    "seeds": 1
+   },
+   "episodes_detected_half": {
+    "value": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "seeds": 1
+   },
+   "episodes_detected_any": {
+    "value": 0.16666666666666666,
+    "lo": 0.16666666666666666,
+    "hi": 0.16666666666666666,
+    "seeds": 1
+   },
+   "delay_median_s": {
+    "value": 0.2,
+    "lo": 0.2,
+    "hi": 0.30000000000000004,
+    "seeds": 1
+   },
+   "delay_p95_s": {
+    "value": 0.30000000000000004,
+    "lo": 0.30000000000000004,
+    "hi": 0.30000000000000004,
+    "seeds": 1
+   },
+   "alarms_per_hour": {
+    "value": 5.717575589128668,
+    "lo": 5.71697027043122,
+    "hi": 5.718181036023219,
+    "seeds": 1
+   }
+  }
+ },
+ "episodes_per_kind": {
+  "dtcatgard_Sf": {
+   "DDoS:http_flood": 0.9875,
+   "DDoS:slow_http": 1.0,
+   "DDoS:slow_post": 1.0,
+   "DDoS:slow_read": 0.9958333333333333,
+   "DDoS:reflection_np": 1.0,
+   "DDoS:pulse_feint": 0.8208333333333332
+  },
+  "dtcatgard_noSf": {
+   "DDoS:http_flood": 0.9583333333333334,
+   "DDoS:slow_http": 0.4708333333333333,
+   "DDoS:slow_post": 0.6875,
+   "DDoS:slow_read": 0.25833333333333336,
+   "DDoS:reflection_np": 0.3416666666666667,
+   "DDoS:pulse_feint": 1.0
+  },
+  "dtcatgard_S": {
+   "DDoS:http_flood": 1.0,
+   "DDoS:slow_http": 1.0,
+   "DDoS:slow_post": 1.0,
+   "DDoS:slow_read": 0.9958333333333333,
+   "DDoS:reflection_np": 1.0,
+   "DDoS:pulse_feint": 0.8
+  },
+  "dtcatgard_noS": {
+   "DDoS:http_flood": 0.9291666666666668,
+   "DDoS:slow_http": 0.4708333333333333,
+   "DDoS:slow_post": 0.6208333333333333,
+   "DDoS:slow_read": 0.20833333333333331,
+   "DDoS:reflection_np": 0.26249999999999996,
+   "DDoS:pulse_feint": 1.0
+  },
+  "lowo_S": {
+   "DDoS:http_flood": 0.10833333333333332,
+   "DDoS:slow_http": 0.0,
+   "DDoS:slow_post": 0.0,
+   "DDoS:slow_read": 0.0,
+   "DDoS:reflection_np": 1.0,
+   "DDoS:pulse_feint": 0.0
+  },
+  "lowo_noS": {
+   "DDoS:http_flood": 0.14166666666666666,
+   "DDoS:slow_http": 0.0,
+   "DDoS:slow_post": 0.0,
+   "DDoS:slow_read": 0.0,
+   "DDoS:reflection_np": 0.08333333333333334,
+   "DDoS:pulse_feint": 0.03333333333333333
+  },
+  "hgb_S": {
+   "DDoS:http_flood": 0.925,
+   "DDoS:slow_http": 0.06666666666666667,
+   "DDoS:slow_post": 0.06666666666666667,
+   "DDoS:slow_read": 0.041666666666666664,
+   "DDoS:reflection_np": 0.3083333333333333,
+   "DDoS:pulse_feint": 0.7666666666666667
+  },
+  "hgb_noS": {
+   "DDoS:http_flood": 0.925,
+   "DDoS:slow_http": 0.06666666666666667,
+   "DDoS:slow_post": 0.05,
+   "DDoS:slow_read": 0.041666666666666664,
+   "DDoS:reflection_np": 0.30000000000000004,
+   "DDoS:pulse_feint": 0.7333333333333334
+  },
+  "ae_S": {
+   "DDoS:http_flood": 0.008333333333333333,
+   "DDoS:slow_http": 0.03333333333333333,
+   "DDoS:slow_post": 0.041666666666666664,
+   "DDoS:slow_read": 0.1583333333333333,
+   "DDoS:reflection_np": 0.0,
+   "DDoS:pulse_feint": 0.5166666666666666
+  },
+  "article": {
+   "DDoS:http_flood": 0.6541666666666667,
+   "DDoS:slow_http": 0.0,
+   "DDoS:slow_post": 0.0,
+   "DDoS:slow_read": 0.0,
+   "DDoS:reflection_np": 0.15,
+   "DDoS:pulse_feint": 0.8708333333333333
+  },
+  "rule_s": {
+   "DDoS:http_flood": 0.4166666666666667,
+   "DDoS:slow_http": 1.0,
+   "DDoS:slow_post": 1.0,
+   "DDoS:slow_read": 1.0,
+   "DDoS:reflection_np": 0.16666666666666666,
+   "DDoS:pulse_feint": 0.16666666666666666
+  },
+  "rule_refl": {
+   "DDoS:http_flood": 0.0,
+   "DDoS:slow_http": 0.0,
+   "DDoS:slow_post": 0.0,
+   "DDoS:slow_read": 0.0,
+   "DDoS:reflection_np": 1.0,
+   "DDoS:pulse_feint": 0.0
+  },
+  "binding": {
+   "DDoS:http_flood": 0.0,
+   "DDoS:slow_http": 0.0,
+   "DDoS:slow_post": 0.0,
+   "DDoS:slow_read": 0.0,
+   "DDoS:reflection_np": 1.0,
+   "DDoS:pulse_feint": 0.0
+  }
+ },
+ "visibility": {
+  "slow_http": {
+   "svc_established": 0.9950448300717775,
+   "svc_reading": 0.9998677599169348,
+   "svc_reading_long": 0.9770451126500733,
+   "svc_busy": 0.9949101150129919,
+   "svc_accept_queue": 0.9184946066877059,
+   "svc_done_rate": 0.09387288943871348,
+   "svc_p95_ms": 0.44787919625366596,
+   "svc_last_recv_ms": 0.9856717142831655,
+   "svc_bytes_recv": 0.025728317734579974,
+   "svc_half_open": 0.7192903435108682,
+   "tcp_retrans": 0.5578756424743657,
+   "tcp_timeouts": 0.5704876409076864,
+   "udp_noports": 0.49997471283260525,
+   "icmp_unreach": 0.49998735641630265
+  },
+  "http_flood": {
+   "svc_established": 0.7985608943795038,
+   "svc_reading": 0.49802424576982485,
+   "svc_reading_long": 0.49831215626777925,
+   "svc_busy": 0.7967256710735727,
+   "svc_accept_queue": 0.5000944338711061,
+   "svc_done_rate": 0.9953804202134234,
+   "svc_p95_ms": 0.5238488006281128,
+   "svc_last_recv_ms": 0.18398841818822578,
+   "svc_bytes_recv": 0.9163325573214208,
+   "svc_half_open": 0.657645637042602,
+   "tcp_retrans": 0.5075588368481347,
+   "tcp_timeouts": 0.5118336795301597,
+   "udp_noports": 0.499984195420465,
+   "icmp_unreach": 0.499984195420465
+  },
+  "slow_post": {
+   "svc_established": 0.9972769306655066,
+   "svc_reading": 0.9998053679995674,
+   "svc_reading_long": 0.9784024189530286,
+   "svc_busy": 0.9973373589476447,
+   "svc_accept_queue": 0.9874755647591571,
+   "svc_done_rate": 0.042897594428060654,
+   "svc_p95_ms": 0.3934514500114689,
+   "svc_last_recv_ms": 0.9869251456897649,
+   "svc_bytes_recv": 0.06854781467893745,
+   "svc_half_open": 0.8095357425396367,
+   "tcp_retrans": 0.596000979945524,
+   "tcp_timeouts": 0.6133138199726345,
+   "udp_noports": 0.499990517312227,
+   "icmp_unreach": 0.499990517312227
+  },
+  "slow_read": {
+   "svc_established": 0.9995402214701077,
+   "svc_reading": 0.4923125701175015,
+   "svc_reading_long": 0.4949490479682403,
+   "svc_busy": 0.9962588617233432,
+   "svc_accept_queue": 0.9596490642780156,
+   "svc_done_rate": 0.048657164223069205,
+   "svc_p95_ms": 0.3434128118775886,
+   "svc_last_recv_ms": 0.9900736012090776,
+   "svc_bytes_recv": 0.007172105580451374,
+   "svc_half_open": 0.7495459588488885,
+   "tcp_retrans": 0.5199298536947112,
+   "tcp_timeouts": 0.5233015829842734,
+   "udp_noports": 0.49997787358865103,
+   "icmp_unreach": 0.499990517252279
+  },
+  "reflection_np": {
+   "svc_established": 0.49328482317370703,
+   "svc_reading": 0.4972934263439186,
+   "svc_reading_long": 0.4966559835138091,
+   "svc_busy": 0.49194335800882744,
+   "svc_accept_queue": 0.4998922938077701,
+   "svc_done_rate": 0.4786484274048942,
+   "svc_p95_ms": 0.5035372914761409,
+   "svc_last_recv_ms": 0.5060344977815111,
+   "svc_bytes_recv": 0.5005142975717829,
+   "svc_half_open": 0.5001690498755743,
+   "tcp_retrans": 0.5101468299514986,
+   "tcp_timeouts": 0.5004038206663043,
+   "udp_noports": 0.9995085065352841,
+   "icmp_unreach": 0.5495187217411895
+  },
+  "pulse_feint": {
+   "svc_established": 0.5251978807990515,
+   "svc_reading": 0.5002215061399053,
+   "svc_reading_long": 0.4981414871895367,
+   "svc_busy": 0.5244085632856624,
+   "svc_accept_queue": 0.5000881522374369,
+   "svc_done_rate": 0.5025671292052716,
+   "svc_p95_ms": 0.5190012324236735,
+   "svc_last_recv_ms": 0.5108907399563652,
+   "svc_bytes_recv": 0.4922925697227806,
+   "svc_half_open": 0.5217487251411524,
+   "tcp_retrans": 0.6402383947411491,
+   "tcp_timeouts": 0.5250160930131114,
+   "udp_noports": 0.49997787358865103,
+   "icmp_unreach": 0.49998735633637204
+  }
+ },
+ "runs": 24,
+ "windows": 288000,
+ "boot": 10000,
+ "service_present": {
+  "min": 0.9975,
+  "mean": 0.9977158333333332,
+  "runs": 24
+ }
+}
