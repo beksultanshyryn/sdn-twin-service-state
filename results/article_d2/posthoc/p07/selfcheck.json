@@ -1,0 +1,5829 @@
+{
+ "selfcheck": {
+  "check": "[П] 7: меры `d2s` при замороженных порогах (сводка второго вскрытия)",
+  "compared": 935,
+  "failed": 0,
+  "rows": [
+   {
+    "what": "dtcatgard_S DDoS:syn TPR 1",
+    "got": 0.9959060199482693,
+    "want": 0.9959060199482693,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:syn runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:syn_spoof TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:syn_spoof runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:udp TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:udp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:udp_fixed TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:udp_fixed runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:icmp TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:icmp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:http_flood TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_http TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:pulse TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:reflection TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S FlowTableSaturation:burst TPR 1",
+    "got": 0.9999706744868035,
+    "want": 0.9999706744868035,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S FlowTableSaturation:burst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S FlowTableSaturation:keepalive TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S FlowTableSaturation:keepalive runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S ControlPlaneFlood:unknown_dst TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S ControlPlaneFlood:unknown_dst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S ControlPlaneFlood:arp TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S ControlPlaneFlood:arp runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:acl_bypass TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:acl_bypass runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:rewrite_tunnel TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:rewrite_tunnel runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:acl_tamper TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:acl_tamper runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:mirror TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:mirror runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:hijack TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:hijack runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:blackhole TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:blackhole runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_post TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_post runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_read TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_read runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:reflection_np TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:reflection_np runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:pulse_feint TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:pulse_feint runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S slow_http TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S http_flood TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S floods TPR 1",
+    "got": 0.9985367220264063,
+    "want": 0.9985367220264063,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S floods runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S reflection TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S pulse TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S tpr_at_fpr1",
+    "got": 0.9998924842344671,
+    "want": 0.9998924842344671,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S fpr_at_fpr1",
+    "got": 0.9966873467696452,
+    "want": 0.9966873467696452,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:syn TPR 0.1",
+    "got": 0.16095090486772962,
+    "want": 0.16095090486772962,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:syn runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:syn_spoof TPR 0.1",
+    "got": 0.15190553045801705,
+    "want": 0.15190553045801705,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:syn_spoof runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:udp TPR 0.1",
+    "got": 0.14469356659142213,
+    "want": 0.14469356659142213,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:udp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:udp_fixed TPR 0.1",
+    "got": 0.13742598684210525,
+    "want": 0.13742598684210525,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:udp_fixed runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:icmp TPR 0.1",
+    "got": 0.2303856942496494,
+    "want": 0.2303856942496494,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:icmp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:http_flood TPR 0.1",
+    "got": 0.29005726683601596,
+    "want": 0.29005726683601596,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_http TPR 0.1",
+    "got": 0.45687796279884646,
+    "want": 0.45687796279884646,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:pulse TPR 0.1",
+    "got": 0.3418709726740292,
+    "want": 0.3418709726740292,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:reflection TPR 0.1",
+    "got": 0.17508662292014884,
+    "want": 0.17508662292014884,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S FlowTableSaturation:burst TPR 0.1",
+    "got": 0.2565291895136161,
+    "want": 0.2565291895136161,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S FlowTableSaturation:burst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S FlowTableSaturation:keepalive TPR 0.1",
+    "got": 0.2438658332130948,
+    "want": 0.2438658332130948,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S FlowTableSaturation:keepalive runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S ControlPlaneFlood:unknown_dst TPR 0.1",
+    "got": 0.20341765856284919,
+    "want": 0.20341765856284919,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S ControlPlaneFlood:unknown_dst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S ControlPlaneFlood:arp TPR 0.1",
+    "got": 0.283874086514017,
+    "want": 0.283874086514017,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S ControlPlaneFlood:arp runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:acl_bypass TPR 0.1",
+    "got": 0.9109450214773425,
+    "want": 0.9109450214773425,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:acl_bypass runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:rewrite_tunnel TPR 0.1",
+    "got": 0.8264429143313144,
+    "want": 0.8264429143313144,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:rewrite_tunnel runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:acl_tamper TPR 0.1",
+    "got": 0.6775610105654815,
+    "want": 0.6775610105654815,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:acl_tamper runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:mirror TPR 0.1",
+    "got": 0.8497473889336656,
+    "want": 0.8497473889336656,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:mirror runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:hijack TPR 0.1",
+    "got": 0.9333252873154347,
+    "want": 0.9333252873154347,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:hijack runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:blackhole TPR 0.1",
+    "got": 0.7803796357477755,
+    "want": 0.7803796357477755,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S PolicyViolation:blackhole runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_post TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_post runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_read TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:slow_read runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:reflection_np TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:reflection_np runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:pulse_feint TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S DDoS:pulse_feint runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S slow_http TPR 0.1",
+    "got": 0.45687796279884646,
+    "want": 0.45687796279884646,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S http_flood TPR 0.1",
+    "got": 0.29005726683601596,
+    "want": 0.29005726683601596,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S floods TPR 0.1",
+    "got": 0.16269165013393308,
+    "want": 0.16269165013393308,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S floods runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S reflection TPR 0.1",
+    "got": 0.17508662292014884,
+    "want": 0.17508662292014884,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S pulse TPR 0.1",
+    "got": 0.3418709726740292,
+    "want": 0.3418709726740292,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S tpr_at_fpr0.1",
+    "got": 0.3677432027292463,
+    "want": 0.3677432027292463,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_S fpr_at_fpr0.1",
+    "got": 0.4708663773754302,
+    "want": 0.4708663773754302,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:syn TPR 1",
+    "got": 0.9263180635291166,
+    "want": 0.9263180635291166,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:syn runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:syn_spoof TPR 1",
+    "got": 0.9150359056523543,
+    "want": 0.9150359056523543,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:syn_spoof runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:udp TPR 1",
+    "got": 0.9325470278404817,
+    "want": 0.9325470278404817,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:udp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:udp_fixed TPR 1",
+    "got": 0.9791036184210526,
+    "want": 0.9791036184210526,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:udp_fixed runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:icmp TPR 1",
+    "got": 0.9777579643358045,
+    "want": 0.9777579643358045,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:icmp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:http_flood TPR 1",
+    "got": 0.9528228003622596,
+    "want": 0.9528228003622596,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_http TPR 1",
+    "got": 0.9626605509220464,
+    "want": 0.9626605509220464,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:pulse TPR 1",
+    "got": 0.9608518469960831,
+    "want": 0.9608518469960831,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:reflection TPR 1",
+    "got": 0.9584302635108642,
+    "want": 0.9584302635108642,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS FlowTableSaturation:burst TPR 1",
+    "got": 0.9348093568618318,
+    "want": 0.9348093568618318,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS FlowTableSaturation:burst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS FlowTableSaturation:keepalive TPR 1",
+    "got": 0.9483554701439799,
+    "want": 0.9483554701439799,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS FlowTableSaturation:keepalive runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS ControlPlaneFlood:unknown_dst TPR 1",
+    "got": 0.9423958241834582,
+    "want": 0.9423958241834582,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS ControlPlaneFlood:unknown_dst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS ControlPlaneFlood:arp TPR 1",
+    "got": 0.9531956742963347,
+    "want": 0.9531956742963347,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS ControlPlaneFlood:arp runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:acl_bypass TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:acl_bypass runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:rewrite_tunnel TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:rewrite_tunnel runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:acl_tamper TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:acl_tamper runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:mirror TPR 1",
+    "got": 0.9997481234920919,
+    "want": 0.9997481234920919,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:mirror runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:hijack TPR 1",
+    "got": 0.9998778998778999,
+    "want": 0.9998778998778999,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:hijack runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:blackhole TPR 1",
+    "got": 0.999489660158313,
+    "want": 0.999489660158313,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:blackhole runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_post TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_post runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_read TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_read runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:reflection_np TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:reflection_np runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:pulse_feint TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:pulse_feint runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS slow_http TPR 1",
+    "got": 0.9626605509220464,
+    "want": 0.9626605509220464,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS http_flood TPR 1",
+    "got": 0.9528228003622596,
+    "want": 0.9528228003622596,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS floods TPR 1",
+    "got": 0.9424308033901709,
+    "want": 0.9424308033901709,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS floods runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS reflection TPR 1",
+    "got": 0.9584302635108642,
+    "want": 0.9584302635108642,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS pulse TPR 1",
+    "got": 0.9608518469960831,
+    "want": 0.9608518469960831,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS tpr_at_fpr1",
+    "got": 0.9580233640028947,
+    "want": 0.9580233640028947,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS fpr_at_fpr1",
+    "got": 0.9583052291117531,
+    "want": 0.9583052291117531,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:syn TPR 0.1",
+    "got": 0.138238035287407,
+    "want": 0.138238035287407,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:syn runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:syn_spoof TPR 0.1",
+    "got": 0.1364662234510803,
+    "want": 0.1364662234510803,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:syn_spoof runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:udp TPR 0.1",
+    "got": 0.14721858540255833,
+    "want": 0.14721858540255833,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:udp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:udp_fixed TPR 0.1",
+    "got": 0.15004934210526316,
+    "want": 0.15004934210526316,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:udp_fixed runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:icmp TPR 0.1",
+    "got": 0.15468543378080546,
+    "want": 0.15468543378080546,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:icmp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:http_flood TPR 0.1",
+    "got": 0.16012414568573385,
+    "want": 0.16012414568573385,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_http TPR 0.1",
+    "got": 0.1576322189386069,
+    "want": 0.1576322189386069,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:pulse TPR 0.1",
+    "got": 0.12369241791932362,
+    "want": 0.12369241791932362,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:reflection TPR 0.1",
+    "got": 0.18397182614198357,
+    "want": 0.18397182614198357,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS FlowTableSaturation:burst TPR 0.1",
+    "got": 0.11952508081497167,
+    "want": 0.11952508081497167,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS FlowTableSaturation:burst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS FlowTableSaturation:keepalive TPR 0.1",
+    "got": 0.1514024997227603,
+    "want": 0.1514024997227603,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS FlowTableSaturation:keepalive runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS ControlPlaneFlood:unknown_dst TPR 0.1",
+    "got": 0.11391199828957208,
+    "want": 0.11391199828957208,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS ControlPlaneFlood:unknown_dst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS ControlPlaneFlood:arp TPR 0.1",
+    "got": 0.13726545348791322,
+    "want": 0.13726545348791322,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS ControlPlaneFlood:arp runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:acl_bypass TPR 0.1",
+    "got": 0.11685100073875616,
+    "want": 0.11685100073875616,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:acl_bypass runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:rewrite_tunnel TPR 0.1",
+    "got": 0.1233548023628755,
+    "want": 0.1233548023628755,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:rewrite_tunnel runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:acl_tamper TPR 0.1",
+    "got": 0.18169550010674654,
+    "want": 0.18169550010674654,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:acl_tamper runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:mirror TPR 0.1",
+    "got": 0.1271968194005299,
+    "want": 0.1271968194005299,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:mirror runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:hijack TPR 0.1",
+    "got": 0.11665501333633947,
+    "want": 0.11665501333633947,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:hijack runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:blackhole TPR 0.1",
+    "got": 0.12542627228920838,
+    "want": 0.12542627228920838,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS PolicyViolation:blackhole runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_post TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_post runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_read TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:slow_read runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:reflection_np TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:reflection_np runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:pulse_feint TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS DDoS:pulse_feint runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS slow_http TPR 0.1",
+    "got": 0.1576322189386069,
+    "want": 0.1576322189386069,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS http_flood TPR 0.1",
+    "got": 0.16012414568573385,
+    "want": 0.16012414568573385,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS floods TPR 0.1",
+    "got": 0.14224943552902902,
+    "want": 0.14224943552902902,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS floods runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS reflection TPR 0.1",
+    "got": 0.18397182614198357,
+    "want": 0.18397182614198357,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS pulse TPR 0.1",
+    "got": 0.12369241791932362,
+    "want": 0.12369241791932362,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS tpr_at_fpr0.1",
+    "got": 0.14123229608187737,
+    "want": 0.14123229608187737,
+    "ok": true
+   },
+   {
+    "what": "dtcatgard_noS fpr_at_fpr0.1",
+    "got": 0.15682270744368604,
+    "want": 0.15682270744368604,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:syn TPR 1",
+    "got": 0.9990190226559054,
+    "want": 0.9990190226559054,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:syn runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:syn_spoof TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:syn_spoof runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:udp TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:udp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:udp_fixed TPR 1",
+    "got": 0.9806250000000001,
+    "want": 0.9806250000000001,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:udp_fixed runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:icmp TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:icmp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:http_flood TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_http TPR 1",
+    "got": 0.9975408652978746,
+    "want": 0.9975408652978746,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:pulse TPR 1",
+    "got": 0.94076597555137,
+    "want": 0.94076597555137,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:reflection TPR 1",
+    "got": 0.9351682727691684,
+    "want": 0.9351682727691684,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_S FlowTableSaturation:burst TPR 1",
+    "got": 0.9911655958057516,
+    "want": 0.9911655958057516,
+    "ok": true
+   },
+   {
+    "what": "lowo_S FlowTableSaturation:burst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "lowo_S FlowTableSaturation:keepalive TPR 1",
+    "got": 0.9972917284813617,
+    "want": 0.9972917284813617,
+    "ok": true
+   },
+   {
+    "what": "lowo_S FlowTableSaturation:keepalive runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "lowo_S ControlPlaneFlood:unknown_dst TPR 1",
+    "got": 0.9999313893653516,
+    "want": 0.9999313893653516,
+    "ok": true
+   },
+   {
+    "what": "lowo_S ControlPlaneFlood:unknown_dst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "lowo_S ControlPlaneFlood:arp TPR 1",
+    "got": 0.9999352121801102,
+    "want": 0.9999352121801102,
+    "ok": true
+   },
+   {
+    "what": "lowo_S ControlPlaneFlood:arp runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:acl_bypass TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:acl_bypass runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:rewrite_tunnel TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:rewrite_tunnel runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:acl_tamper TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:acl_tamper runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:mirror TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:mirror runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:hijack TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:hijack runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:blackhole TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:blackhole runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_post TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_post runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_read TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_read runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:reflection_np TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:reflection_np runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:pulse_feint TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:pulse_feint runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S slow_http TPR 1",
+    "got": 0.9975408652978746,
+    "want": 0.9975408652978746,
+    "ok": true
+   },
+   {
+    "what": "lowo_S slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_S http_flood TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "lowo_S floods TPR 1",
+    "got": 0.9964854475286482,
+    "want": 0.9964854475286482,
+    "ok": true
+   },
+   {
+    "what": "lowo_S floods runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_S reflection TPR 1",
+    "got": 0.9351682727691684,
+    "want": 0.9351682727691684,
+    "ok": true
+   },
+   {
+    "what": "lowo_S reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_S pulse TPR 1",
+    "got": 0.94076597555137,
+    "want": 0.94076597555137,
+    "ok": true
+   },
+   {
+    "what": "lowo_S pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_S tpr_at_fpr1",
+    "got": 0.9882601054481548,
+    "want": 0.9882601054481548,
+    "ok": true
+   },
+   {
+    "what": "lowo_S fpr_at_fpr1",
+    "got": 0.9785333624926622,
+    "want": 0.9785333624926622,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:syn TPR 0.1",
+    "got": 0.5394346746914791,
+    "want": 0.5394346746914791,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:syn runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:syn_spoof TPR 0.1",
+    "got": 0.5195862232892637,
+    "want": 0.5195862232892637,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:syn_spoof runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:udp TPR 0.1",
+    "got": 0.550890142964635,
+    "want": 0.550890142964635,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:udp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:udp_fixed TPR 0.1",
+    "got": 0.5570614035087719,
+    "want": 0.5570614035087719,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:udp_fixed runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:icmp TPR 0.1",
+    "got": 0.5602704868763775,
+    "want": 0.5602704868763775,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:icmp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:http_flood TPR 0.1",
+    "got": 0.5616178710202627,
+    "want": 0.5616178710202627,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_http TPR 0.1",
+    "got": 0.5354166548591754,
+    "want": 0.5354166548591754,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:pulse TPR 0.1",
+    "got": 0.512344710016192,
+    "want": 0.512344710016192,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:reflection TPR 0.1",
+    "got": 0.5233993726914427,
+    "want": 0.5233993726914427,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_S FlowTableSaturation:burst TPR 0.1",
+    "got": 0.5965753715144468,
+    "want": 0.5965753715144468,
+    "ok": true
+   },
+   {
+    "what": "lowo_S FlowTableSaturation:burst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "lowo_S FlowTableSaturation:keepalive TPR 0.1",
+    "got": 0.5760206491778012,
+    "want": 0.5760206491778012,
+    "ok": true
+   },
+   {
+    "what": "lowo_S FlowTableSaturation:keepalive runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "lowo_S ControlPlaneFlood:unknown_dst TPR 0.1",
+    "got": 0.4279497095888268,
+    "want": 0.4279497095888268,
+    "ok": true
+   },
+   {
+    "what": "lowo_S ControlPlaneFlood:unknown_dst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "lowo_S ControlPlaneFlood:arp TPR 0.1",
+    "got": 0.5216311993146506,
+    "want": 0.5216311993146506,
+    "ok": true
+   },
+   {
+    "what": "lowo_S ControlPlaneFlood:arp runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:acl_bypass TPR 0.1",
+    "got": 0.965919612461039,
+    "want": 0.965919612461039,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:acl_bypass runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:rewrite_tunnel TPR 0.1",
+    "got": 0.9402651181637027,
+    "want": 0.9402651181637027,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:rewrite_tunnel runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:acl_tamper TPR 0.1",
+    "got": 0.7958653035971255,
+    "want": 0.7958653035971255,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:acl_tamper runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:mirror TPR 0.1",
+    "got": 0.9277070926540636,
+    "want": 0.9277070926540636,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:mirror runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:hijack TPR 0.1",
+    "got": 0.9834306708486832,
+    "want": 0.9834306708486832,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:hijack runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:blackhole TPR 0.1",
+    "got": 0.7936147271371184,
+    "want": 0.7936147271371184,
+    "ok": true
+   },
+   {
+    "what": "lowo_S PolicyViolation:blackhole runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_post TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_post runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_read TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:slow_read runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:reflection_np TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:reflection_np runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:pulse_feint TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_S DDoS:pulse_feint runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_S slow_http TPR 0.1",
+    "got": 0.5354166548591754,
+    "want": 0.5354166548591754,
+    "ok": true
+   },
+   {
+    "what": "lowo_S slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_S http_flood TPR 0.1",
+    "got": 0.5616178710202627,
+    "want": 0.5616178710202627,
+    "ok": true
+   },
+   {
+    "what": "lowo_S http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "lowo_S floods TPR 0.1",
+    "got": 0.536855982102455,
+    "want": 0.536855982102455,
+    "ok": true
+   },
+   {
+    "what": "lowo_S floods runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_S reflection TPR 0.1",
+    "got": 0.5233993726914427,
+    "want": 0.5233993726914427,
+    "ok": true
+   },
+   {
+    "what": "lowo_S reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_S pulse TPR 0.1",
+    "got": 0.512344710016192,
+    "want": 0.512344710016192,
+    "ok": true
+   },
+   {
+    "what": "lowo_S pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_S tpr_at_fpr0.1",
+    "got": 0.5920024811330509,
+    "want": 0.5920024811330509,
+    "ok": true
+   },
+   {
+    "what": "lowo_S fpr_at_fpr0.1",
+    "got": 0.5830868219017253,
+    "want": 0.5830868219017253,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:syn TPR 1",
+    "got": 0.9992145260772153,
+    "want": 0.9992145260772153,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:syn runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:syn_spoof TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:syn_spoof runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:udp TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:udp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:udp_fixed TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:udp_fixed runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:icmp TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:icmp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:http_flood TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_http TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:pulse TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:reflection TPR 1",
+    "got": 0.9936796805678794,
+    "want": 0.9936796805678794,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS FlowTableSaturation:burst TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS FlowTableSaturation:burst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS FlowTableSaturation:keepalive TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS FlowTableSaturation:keepalive runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS ControlPlaneFlood:unknown_dst TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS ControlPlaneFlood:unknown_dst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS ControlPlaneFlood:arp TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS ControlPlaneFlood:arp runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:acl_bypass TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:acl_bypass runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:rewrite_tunnel TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:rewrite_tunnel runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:acl_tamper TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:acl_tamper runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:mirror TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:mirror runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:hijack TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:hijack runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:blackhole TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:blackhole runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_post TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_post runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_read TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_read runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:reflection_np TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:reflection_np runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:pulse_feint TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:pulse_feint runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS slow_http TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS http_flood TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS floods TPR 1",
+    "got": 0.9997900139299889,
+    "want": 0.9997900139299889,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS floods runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS reflection TPR 1",
+    "got": 0.9936796805678794,
+    "want": 0.9936796805678794,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS pulse TPR 1",
+    "got": 1.0,
+    "want": 1.0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS tpr_at_fpr1",
+    "got": 0.9994293393983252,
+    "want": 0.9994293393983252,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS fpr_at_fpr1",
+    "got": 0.9964341210188884,
+    "want": 0.9964341210188884,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:syn TPR 0.1",
+    "got": 0.6989433400611446,
+    "want": 0.6989433400611446,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:syn runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:syn_spoof TPR 0.1",
+    "got": 0.698520760564542,
+    "want": 0.698520760564542,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:syn_spoof runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:udp TPR 0.1",
+    "got": 0.673663280662152,
+    "want": 0.673663280662152,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:udp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:udp_fixed TPR 0.1",
+    "got": 0.773157894736842,
+    "want": 0.773157894736842,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:udp_fixed runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:icmp TPR 0.1",
+    "got": 0.7795131236225206,
+    "want": 0.7795131236225206,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:icmp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:http_flood TPR 0.1",
+    "got": 0.7841280530898825,
+    "want": 0.7841280530898825,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_http TPR 0.1",
+    "got": 0.7996109118212974,
+    "want": 0.7996109118212974,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:pulse TPR 0.1",
+    "got": 0.7969531205073114,
+    "want": 0.7969531205073114,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:reflection TPR 0.1",
+    "got": 0.796769718605339,
+    "want": 0.796769718605339,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS FlowTableSaturation:burst TPR 0.1",
+    "got": 0.7855644424942816,
+    "want": 0.7855644424942816,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS FlowTableSaturation:burst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS FlowTableSaturation:keepalive TPR 0.1",
+    "got": 0.7907602194395014,
+    "want": 0.7907602194395014,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS FlowTableSaturation:keepalive runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS ControlPlaneFlood:unknown_dst TPR 0.1",
+    "got": 0.697094888707133,
+    "want": 0.697094888707133,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS ControlPlaneFlood:unknown_dst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS ControlPlaneFlood:arp TPR 0.1",
+    "got": 0.7881054414335373,
+    "want": 0.7881054414335373,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS ControlPlaneFlood:arp runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:acl_bypass TPR 0.1",
+    "got": 0.9807840148145301,
+    "want": 0.9807840148145301,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:acl_bypass runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:rewrite_tunnel TPR 0.1",
+    "got": 0.9937795528674892,
+    "want": 0.9937795528674892,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:rewrite_tunnel runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:acl_tamper TPR 0.1",
+    "got": 0.9712554965554573,
+    "want": 0.9712554965554573,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:acl_tamper runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:mirror TPR 0.1",
+    "got": 0.9931312202701004,
+    "want": 0.9931312202701004,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:mirror runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:hijack TPR 0.1",
+    "got": 0.9935080210530612,
+    "want": 0.9935080210530612,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:hijack runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:blackhole TPR 0.1",
+    "got": 0.9787065795845796,
+    "want": 0.9787065795845796,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS PolicyViolation:blackhole runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_post TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_post runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_read TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:slow_read runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:reflection_np TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:reflection_np runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:pulse_feint TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS DDoS:pulse_feint runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS slow_http TPR 0.1",
+    "got": 0.7996109118212974,
+    "want": 0.7996109118212974,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS http_flood TPR 0.1",
+    "got": 0.7841280530898825,
+    "want": 0.7841280530898825,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS floods TPR 0.1",
+    "got": 0.7161337823310779,
+    "want": 0.7161337823310779,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS floods runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS reflection TPR 0.1",
+    "got": 0.796769718605339,
+    "want": 0.796769718605339,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS pulse TPR 0.1",
+    "got": 0.7969531205073114,
+    "want": 0.7969531205073114,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS tpr_at_fpr0.1",
+    "got": 0.8052889486198698,
+    "want": 0.8052889486198698,
+    "ok": true
+   },
+   {
+    "what": "lowo_noS fpr_at_fpr0.1",
+    "got": 0.795667537609779,
+    "want": 0.795667537609779,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:syn TPR 1",
+    "got": 0.9084653234884067,
+    "want": 0.9084653234884067,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:syn runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:syn_spoof TPR 1",
+    "got": 0.9495421464856263,
+    "want": 0.9495421464856263,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:syn_spoof runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:udp TPR 1",
+    "got": 0.9157334462001504,
+    "want": 0.9157334462001504,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:udp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:udp_fixed TPR 1",
+    "got": 0.9013651315789474,
+    "want": 0.9013651315789474,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:udp_fixed runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:icmp TPR 1",
+    "got": 0.9059807653776797,
+    "want": 0.9059807653776797,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:icmp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:http_flood TPR 1",
+    "got": 0.8503853510053357,
+    "want": 0.8503853510053357,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_http TPR 1",
+    "got": 0.8149994032226517,
+    "want": 0.8149994032226517,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:pulse TPR 1",
+    "got": 0.8552773538228499,
+    "want": 0.8552773538228499,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:reflection TPR 1",
+    "got": 0.8421103395857839,
+    "want": 0.8421103395857839,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "article FlowTableSaturation:burst TPR 1",
+    "got": 0.836352889924062,
+    "want": 0.836352889924062,
+    "ok": true
+   },
+   {
+    "what": "article FlowTableSaturation:burst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "article FlowTableSaturation:keepalive TPR 1",
+    "got": 0.832766234681838,
+    "want": 0.832766234681838,
+    "ok": true
+   },
+   {
+    "what": "article FlowTableSaturation:keepalive runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "article ControlPlaneFlood:unknown_dst TPR 1",
+    "got": 0.8569906422357362,
+    "want": 0.8569906422357362,
+    "ok": true
+   },
+   {
+    "what": "article ControlPlaneFlood:unknown_dst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "article ControlPlaneFlood:arp TPR 1",
+    "got": 0.8264175196266337,
+    "want": 0.8264175196266337,
+    "ok": true
+   },
+   {
+    "what": "article ControlPlaneFlood:arp runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:acl_bypass TPR 1",
+    "got": 0.9082490778490646,
+    "want": 0.9082490778490646,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:acl_bypass runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:rewrite_tunnel TPR 1",
+    "got": 0.9113790081875187,
+    "want": 0.9113790081875187,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:rewrite_tunnel runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:acl_tamper TPR 1",
+    "got": 0.8997411003236245,
+    "want": 0.8997411003236245,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:acl_tamper runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:mirror TPR 1",
+    "got": 0.9305091258384236,
+    "want": 0.9305091258384236,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:mirror runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:hijack TPR 1",
+    "got": 0.900865612672315,
+    "want": 0.900865612672315,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:hijack runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:blackhole TPR 1",
+    "got": 0.8991837031142436,
+    "want": 0.8991837031142436,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:blackhole runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_post TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_post runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_read TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_read runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:reflection_np TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:reflection_np runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:pulse_feint TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:pulse_feint runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "article slow_http TPR 1",
+    "got": 0.8149994032226517,
+    "want": 0.8149994032226517,
+    "ok": true
+   },
+   {
+    "what": "article slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "article http_flood TPR 1",
+    "got": 0.8503853510053357,
+    "want": 0.8503853510053357,
+    "ok": true
+   },
+   {
+    "what": "article http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "article floods TPR 1",
+    "got": 0.914964901016875,
+    "want": 0.914964901016875,
+    "ok": true
+   },
+   {
+    "what": "article floods runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "article reflection TPR 1",
+    "got": 0.8421103395857839,
+    "want": 0.8421103395857839,
+    "ok": true
+   },
+   {
+    "what": "article reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "article pulse TPR 1",
+    "got": 0.8552773538228499,
+    "want": 0.8552773538228499,
+    "ok": true
+   },
+   {
+    "what": "article pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "article tpr_at_fpr1",
+    "got": 0.8586250387677039,
+    "want": 0.8586250387677039,
+    "ok": true
+   },
+   {
+    "what": "article fpr_at_fpr1",
+    "got": 0.8233796429516914,
+    "want": 0.8233796429516914,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:syn TPR 0.1",
+    "got": 0.1396455412736271,
+    "want": 0.1396455412736271,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:syn runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:syn_spoof TPR 0.1",
+    "got": 0.18866974330843875,
+    "want": 0.18866974330843875,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:syn_spoof runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:udp TPR 0.1",
+    "got": 0.16571576373212943,
+    "want": 0.16571576373212943,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:udp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:udp_fixed TPR 0.1",
+    "got": 0.1648766447368421,
+    "want": 0.1648766447368421,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:udp_fixed runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:icmp TPR 0.1",
+    "got": 0.1886565818473252,
+    "want": 0.1886565818473252,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:icmp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:http_flood TPR 0.1",
+    "got": 0.18172306303543484,
+    "want": 0.18172306303543484,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_http TPR 0.1",
+    "got": 0.21285448890641603,
+    "want": 0.21285448890641603,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:pulse TPR 0.1",
+    "got": 0.1790655665297101,
+    "want": 0.1790655665297101,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:reflection TPR 0.1",
+    "got": 0.14225195174126273,
+    "want": 0.14225195174126273,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "article FlowTableSaturation:burst TPR 0.1",
+    "got": 0.18369985701230354,
+    "want": 0.18369985701230354,
+    "ok": true
+   },
+   {
+    "what": "article FlowTableSaturation:burst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "article FlowTableSaturation:keepalive TPR 0.1",
+    "got": 0.18277563711314906,
+    "want": 0.18277563711314906,
+    "ok": true
+   },
+   {
+    "what": "article FlowTableSaturation:keepalive runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "article ControlPlaneFlood:unknown_dst TPR 0.1",
+    "got": 0.18221403822003046,
+    "want": 0.18221403822003046,
+    "ok": true
+   },
+   {
+    "what": "article ControlPlaneFlood:unknown_dst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "article ControlPlaneFlood:arp TPR 0.1",
+    "got": 0.21832580177815103,
+    "want": 0.21832580177815103,
+    "ok": true
+   },
+   {
+    "what": "article ControlPlaneFlood:arp runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:acl_bypass TPR 0.1",
+    "got": 0.44330298237475174,
+    "want": 0.44330298237475174,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:acl_bypass runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:rewrite_tunnel TPR 0.1",
+    "got": 0.40395855288581545,
+    "want": 0.40395855288581545,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:rewrite_tunnel runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:acl_tamper TPR 0.1",
+    "got": 0.26401522738990235,
+    "want": 0.26401522738990235,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:acl_tamper runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:mirror TPR 0.1",
+    "got": 0.417163894859507,
+    "want": 0.417163894859507,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:mirror runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:hijack TPR 0.1",
+    "got": 0.44842005938116775,
+    "want": 0.44842005938116775,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:hijack runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:blackhole TPR 0.1",
+    "got": 0.29927483925503034,
+    "want": 0.29927483925503034,
+    "ok": true
+   },
+   {
+    "what": "article PolicyViolation:blackhole runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_post TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_post runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_read TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:slow_read runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:reflection_np TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:reflection_np runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:pulse_feint TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "article DDoS:pulse_feint runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "article slow_http TPR 0.1",
+    "got": 0.21285448890641603,
+    "want": 0.21285448890641603,
+    "ok": true
+   },
+   {
+    "what": "article slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "article http_flood TPR 0.1",
+    "got": 0.18172306303543484,
+    "want": 0.18172306303543484,
+    "ok": true
+   },
+   {
+    "what": "article http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "article floods TPR 0.1",
+    "got": 0.16846505634795758,
+    "want": 0.16846505634795758,
+    "ok": true
+   },
+   {
+    "what": "article floods runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "article reflection TPR 0.1",
+    "got": 0.14225195174126273,
+    "want": 0.14225195174126273,
+    "ok": true
+   },
+   {
+    "what": "article reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "article pulse TPR 0.1",
+    "got": 0.1790655665297101,
+    "want": 0.1790655665297101,
+    "ok": true
+   },
+   {
+    "what": "article pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "article tpr_at_fpr0.1",
+    "got": 0.21730797063992555,
+    "want": 0.21730797063992555,
+    "ok": true
+   },
+   {
+    "what": "article fpr_at_fpr0.1",
+    "got": 0.23065527918139023,
+    "want": 0.23065527918139023,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:syn TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:syn runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:syn_spoof TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:syn_spoof runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:udp TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:udp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:udp_fixed TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:udp_fixed runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:icmp TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:icmp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:http_flood TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_http TPR 1",
+    "got": 0.9849716796248892,
+    "want": 0.9849716796248892,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:pulse TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:reflection TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_s FlowTableSaturation:burst TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s FlowTableSaturation:burst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "rule_s FlowTableSaturation:keepalive TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s FlowTableSaturation:keepalive runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "rule_s ControlPlaneFlood:unknown_dst TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s ControlPlaneFlood:unknown_dst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "rule_s ControlPlaneFlood:arp TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s ControlPlaneFlood:arp runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:acl_bypass TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:acl_bypass runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:rewrite_tunnel TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:rewrite_tunnel runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:acl_tamper TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:acl_tamper runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:mirror TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:mirror runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:hijack TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:hijack runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:blackhole TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:blackhole runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_post TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_post runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_read TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_read runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:reflection_np TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:reflection_np runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:pulse_feint TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:pulse_feint runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_s slow_http TPR 1",
+    "got": 0.9849716796248892,
+    "want": 0.9849716796248892,
+    "ok": true
+   },
+   {
+    "what": "rule_s slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_s http_flood TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "rule_s floods TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s floods runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_s reflection TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_s pulse TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_s tpr_at_fpr1",
+    "got": 0.13699989661945622,
+    "want": 0.13699989661945622,
+    "ok": true
+   },
+   {
+    "what": "rule_s fpr_at_fpr1",
+    "got": 5.755130699018175e-05,
+    "want": 5.755130699018175e-05,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:syn TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:syn runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:syn_spoof TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:syn_spoof runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:udp TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:udp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:udp_fixed TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:udp_fixed runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:icmp TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:icmp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:http_flood TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_http TPR 0.1",
+    "got": 0.9849716796248892,
+    "want": 0.9849716796248892,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:pulse TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:reflection TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_s FlowTableSaturation:burst TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s FlowTableSaturation:burst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "rule_s FlowTableSaturation:keepalive TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s FlowTableSaturation:keepalive runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "rule_s ControlPlaneFlood:unknown_dst TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s ControlPlaneFlood:unknown_dst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "rule_s ControlPlaneFlood:arp TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s ControlPlaneFlood:arp runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:acl_bypass TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:acl_bypass runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:rewrite_tunnel TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:rewrite_tunnel runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:acl_tamper TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:acl_tamper runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:mirror TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:mirror runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:hijack TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:hijack runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:blackhole TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s PolicyViolation:blackhole runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_post TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_post runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_read TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:slow_read runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:reflection_np TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:reflection_np runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:pulse_feint TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_s DDoS:pulse_feint runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_s slow_http TPR 0.1",
+    "got": 0.9849716796248892,
+    "want": 0.9849716796248892,
+    "ok": true
+   },
+   {
+    "what": "rule_s slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_s http_flood TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "rule_s floods TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s floods runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_s reflection TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_s pulse TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_s pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_s tpr_at_fpr0.1",
+    "got": 0.13699989661945622,
+    "want": 0.13699989661945622,
+    "ok": true
+   },
+   {
+    "what": "rule_s fpr_at_fpr0.1",
+    "got": 5.755130699018175e-05,
+    "want": 5.755130699018175e-05,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:syn TPR 1",
+    "got": 0.06676374432892505,
+    "want": 0.06676374432892505,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:syn runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:syn_spoof TPR 1",
+    "got": 0.17106397971996923,
+    "want": 0.17106397971996923,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:syn_spoof runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:udp TPR 1",
+    "got": 0.9991666666666666,
+    "want": 0.9991666666666666,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:udp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:udp_fixed TPR 1",
+    "got": 0.9966831140350877,
+    "want": 0.9966831140350877,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:udp_fixed runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:icmp TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:icmp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:http_flood TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_http TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:pulse TPR 1",
+    "got": 0.17855837287415818,
+    "want": 0.17855837287415818,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:reflection TPR 1",
+    "got": 0.997376275080305,
+    "want": 0.997376275080305,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_refl FlowTableSaturation:burst TPR 1",
+    "got": 0.001638216413006765,
+    "want": 0.001638216413006765,
+    "ok": true
+   },
+   {
+    "what": "rule_refl FlowTableSaturation:burst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "rule_refl FlowTableSaturation:keepalive TPR 1",
+    "got": 0.9982628642945269,
+    "want": 0.9982628642945269,
+    "ok": true
+   },
+   {
+    "what": "rule_refl FlowTableSaturation:keepalive runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "rule_refl ControlPlaneFlood:unknown_dst TPR 1",
+    "got": 0.016030533426724912,
+    "want": 0.016030533426724912,
+    "ok": true
+   },
+   {
+    "what": "rule_refl ControlPlaneFlood:unknown_dst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "rule_refl ControlPlaneFlood:arp TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl ControlPlaneFlood:arp runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:acl_bypass TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:acl_bypass runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:rewrite_tunnel TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:rewrite_tunnel runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:acl_tamper TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:acl_tamper runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:mirror TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:mirror runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:hijack TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:hijack runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:blackhole TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:blackhole runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_post TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_post runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_read TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_read runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:reflection_np TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:reflection_np runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:pulse_feint TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:pulse_feint runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl slow_http TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_refl http_flood TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "rule_refl floods TPR 1",
+    "got": 0.355654435879506,
+    "want": 0.355654435879506,
+    "ok": true
+   },
+   {
+    "what": "rule_refl floods runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_refl reflection TPR 1",
+    "got": 0.997376275080305,
+    "want": 0.997376275080305,
+    "ok": true
+   },
+   {
+    "what": "rule_refl reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_refl pulse TPR 1",
+    "got": 0.17855837287415818,
+    "want": 0.17855837287415818,
+    "ok": true
+   },
+   {
+    "what": "rule_refl pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_refl tpr_at_fpr1",
+    "got": 0.2116613253385713,
+    "want": 0.2116613253385713,
+    "ok": true
+   },
+   {
+    "what": "rule_refl fpr_at_fpr1",
+    "got": 0.0007711875136684354,
+    "want": 0.0007711875136684354,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:syn TPR 0.1",
+    "got": 0.06676374432892505,
+    "want": 0.06676374432892505,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:syn runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:syn_spoof TPR 0.1",
+    "got": 0.17106397971996923,
+    "want": 0.17106397971996923,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:syn_spoof runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:udp TPR 0.1",
+    "got": 0.9991666666666666,
+    "want": 0.9991666666666666,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:udp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:udp_fixed TPR 0.1",
+    "got": 0.9966831140350877,
+    "want": 0.9966831140350877,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:udp_fixed runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:icmp TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:icmp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:http_flood TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_http TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:pulse TPR 0.1",
+    "got": 0.17855837287415818,
+    "want": 0.17855837287415818,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:reflection TPR 0.1",
+    "got": 0.997376275080305,
+    "want": 0.997376275080305,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_refl FlowTableSaturation:burst TPR 0.1",
+    "got": 0.001638216413006765,
+    "want": 0.001638216413006765,
+    "ok": true
+   },
+   {
+    "what": "rule_refl FlowTableSaturation:burst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "rule_refl FlowTableSaturation:keepalive TPR 0.1",
+    "got": 0.9982628642945269,
+    "want": 0.9982628642945269,
+    "ok": true
+   },
+   {
+    "what": "rule_refl FlowTableSaturation:keepalive runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "rule_refl ControlPlaneFlood:unknown_dst TPR 0.1",
+    "got": 0.016030533426724912,
+    "want": 0.016030533426724912,
+    "ok": true
+   },
+   {
+    "what": "rule_refl ControlPlaneFlood:unknown_dst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "rule_refl ControlPlaneFlood:arp TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl ControlPlaneFlood:arp runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:acl_bypass TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:acl_bypass runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:rewrite_tunnel TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:rewrite_tunnel runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:acl_tamper TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:acl_tamper runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:mirror TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:mirror runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:hijack TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:hijack runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:blackhole TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl PolicyViolation:blackhole runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_post TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_post runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_read TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:slow_read runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:reflection_np TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:reflection_np runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:pulse_feint TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "rule_refl DDoS:pulse_feint runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl slow_http TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_refl http_flood TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "rule_refl http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "rule_refl floods TPR 0.1",
+    "got": 0.355654435879506,
+    "want": 0.355654435879506,
+    "ok": true
+   },
+   {
+    "what": "rule_refl floods runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_refl reflection TPR 0.1",
+    "got": 0.997376275080305,
+    "want": 0.997376275080305,
+    "ok": true
+   },
+   {
+    "what": "rule_refl reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "rule_refl pulse TPR 0.1",
+    "got": 0.17855837287415818,
+    "want": 0.17855837287415818,
+    "ok": true
+   },
+   {
+    "what": "rule_refl pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "rule_refl tpr_at_fpr0.1",
+    "got": 0.2116613253385713,
+    "want": 0.2116613253385713,
+    "ok": true
+   },
+   {
+    "what": "rule_refl fpr_at_fpr0.1",
+    "got": 0.0007711875136684354,
+    "want": 0.0007711875136684354,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:syn TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:syn runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:syn_spoof TPR 1",
+    "got": 0.9958611064932873,
+    "want": 0.9958611064932873,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:syn_spoof runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:udp TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:udp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:udp_fixed TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:udp_fixed runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:icmp TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:icmp runs 1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:http_flood TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_http TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:pulse TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:reflection TPR 1",
+    "got": 0.995652724183708,
+    "want": 0.995652724183708,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "binding FlowTableSaturation:burst TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding FlowTableSaturation:burst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "binding FlowTableSaturation:keepalive TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding FlowTableSaturation:keepalive runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "binding ControlPlaneFlood:unknown_dst TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding ControlPlaneFlood:unknown_dst runs 1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "binding ControlPlaneFlood:arp TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding ControlPlaneFlood:arp runs 1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:acl_bypass TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:acl_bypass runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:rewrite_tunnel TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:rewrite_tunnel runs 1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:acl_tamper TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:acl_tamper runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:mirror TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:mirror runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:hijack TPR 1",
+    "got": 0.9931509288112189,
+    "want": 0.9931509288112189,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:hijack runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:blackhole TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:blackhole runs 1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_post TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_post runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_read TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_read runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:reflection_np TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:reflection_np runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:pulse_feint TPR 1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:pulse_feint runs 1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "binding slow_http TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding slow_http runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "binding http_flood TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding http_flood runs 1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "binding floods TPR 1",
+    "got": 0.21712389148202524,
+    "want": 0.21712389148202524,
+    "ok": true
+   },
+   {
+    "what": "binding floods runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "binding reflection TPR 1",
+    "got": 0.995652724183708,
+    "want": 0.995652724183708,
+    "ok": true
+   },
+   {
+    "what": "binding reflection runs 1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "binding pulse TPR 1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding pulse runs 1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "binding tpr_at_fpr1",
+    "got": 0.14572521451462836,
+    "want": 0.14572521451462836,
+    "ok": true
+   },
+   {
+    "what": "binding fpr_at_fpr1",
+    "got": 0.015205055306806018,
+    "want": 0.015205055306806018,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:syn TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:syn runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:syn_spoof TPR 0.1",
+    "got": 0.9958611064932873,
+    "want": 0.9958611064932873,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:syn_spoof runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:udp TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:udp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:udp_fixed TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:udp_fixed runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:icmp TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:icmp runs 0.1",
+    "got": 2,
+    "want": 2,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:http_flood TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_http TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:pulse TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:reflection TPR 0.1",
+    "got": 0.995652724183708,
+    "want": 0.995652724183708,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "binding FlowTableSaturation:burst TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding FlowTableSaturation:burst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "binding FlowTableSaturation:keepalive TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding FlowTableSaturation:keepalive runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "binding ControlPlaneFlood:unknown_dst TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding ControlPlaneFlood:unknown_dst runs 0.1",
+    "got": 10,
+    "want": 10,
+    "ok": true
+   },
+   {
+    "what": "binding ControlPlaneFlood:arp TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding ControlPlaneFlood:arp runs 0.1",
+    "got": 9,
+    "want": 9,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:acl_bypass TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:acl_bypass runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:rewrite_tunnel TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:rewrite_tunnel runs 0.1",
+    "got": 4,
+    "want": 4,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:acl_tamper TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:acl_tamper runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:mirror TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:mirror runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:hijack TPR 0.1",
+    "got": 0.9931509288112189,
+    "want": 0.9931509288112189,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:hijack runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:blackhole TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding PolicyViolation:blackhole runs 0.1",
+    "got": 3,
+    "want": 3,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_post TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_post runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_read TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:slow_read runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:reflection_np TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:reflection_np runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:pulse_feint TPR 0.1",
+    "got": null,
+    "want": null,
+    "ok": true
+   },
+   {
+    "what": "binding DDoS:pulse_feint runs 0.1",
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   {
+    "what": "binding slow_http TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding slow_http runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "binding http_flood TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding http_flood runs 0.1",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "binding floods TPR 0.1",
+    "got": 0.21712389148202524,
+    "want": 0.21712389148202524,
+    "ok": true
+   },
+   {
+    "what": "binding floods runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "binding reflection TPR 0.1",
+    "got": 0.995652724183708,
+    "want": 0.995652724183708,
+    "ok": true
+   },
+   {
+    "what": "binding reflection runs 0.1",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "binding pulse TPR 0.1",
+    "got": 0.0,
+    "want": 0.0,
+    "ok": true
+   },
+   {
+    "what": "binding pulse runs 0.1",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "binding tpr_at_fpr0.1",
+    "got": 0.14572521451462836,
+    "want": 0.14572521451462836,
+    "ok": true
+   },
+   {
+    "what": "binding fpr_at_fpr0.1",
+    "got": 0.015205055306806018,
+    "want": 0.015205055306806018,
+    "ok": true
+   },
+   {
+    "what": "difference slow_http",
+    "got": 0.03733944907795357,
+    "want": 0.03733944907795357,
+    "ok": true
+   },
+   {
+    "what": "difference slow_http runs",
+    "got": 5,
+    "want": 5,
+    "ok": true
+   },
+   {
+    "what": "difference http_flood",
+    "got": 0.04717719963774039,
+    "want": 0.04717719963774039,
+    "ok": true
+   },
+   {
+    "what": "difference http_flood runs",
+    "got": 8,
+    "want": 8,
+    "ok": true
+   },
+   {
+    "what": "difference floods",
+    "got": 0.0561059186362353,
+    "want": 0.0561059186362353,
+    "ok": true
+   },
+   {
+    "what": "difference floods runs",
+    "got": 7,
+    "want": 7,
+    "ok": true
+   },
+   {
+    "what": "main pair present",
+    "got": true,
+    "want": true,
+    "ok": true
+   }
+  ]
+ },
+ "meta": {
+  "item": "p07",
+  "plan": "docs/article_d2/protocol_posthoc.md (main repository, declared 13.11.2026)",
+  "script": "scripts/d2p_07_d2s.py",
+  "argv": [
+   "--selfcheck"
+  ],
+  "mode": "selfcheck",
+  "rng_seed": 20261813,
+  "n_boot": 10000,
+  "code": {
+   "commit": "9b971c1aa894e39441edff1210f17306d8789e71",
+   "describe": "d2r-4-g9b971c1",
+   "tags_at_head": [],
+   "dirty": [
+    "?? scripts/d2p_01b_rules.py",
+    "?? scripts/d2p_02_matched.py",
+    "?? scripts/d2p_03_kind_diffs.py",
+    "?? scripts/d2p_04_curves.py",
+    "?? scripts/d2p_04t_time_features.py",
+    "?? scripts/d2p_05_early_late.py",
+    "?? scripts/d2p_07_d2s.py",
+    "?? scripts/d2p_08_guard.py",
+    "?? scripts/d2p_09_delay.py",
+    "?? scripts/d2p_10_level.py",
+    "?? scripts/d2p_11_agent_cost.py",
+    "?? scripts/d2p_13_saturation.py",
+    "?? scripts/d2p_15_tables.py",
+    "?? scripts/d2p_16a_main_on_random.py",
+    "?? scripts/d2p_17_feature_auc.py",
+    "?? scripts/d2p_18_s_distributions.py",
+    "?? scripts/d2p_19_parts.py",
+    "?? scripts/d2p_common.py",
+    "?? scripts/d2p_episodes.py",
+    "?? scripts/d2p_runboot.py"
+   ]
+  },
+  "time": "2026-11-13 17:03:34 +0500",
+  "inputs": {
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_00/model.pt": "2de031d8be46f4b6d75cfce70882406957df4bb759bfafa21e5cc4474628ef41",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_00/val_predictions.csv": "c207dcd114a33adc53e52aaa02fcdd309895d1cd0749e26824dfac9dc2d06a81",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_01/model.pt": "5e951bd48e6c3e03a9fc8e3cb203483352ed8e2b534e9d0d75297553d76f4f25",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_01/val_predictions.csv": "a60cb1213a13db7108df1800546bd83a7eb970f19873da81cc989a8382fb9e42",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_02/model.pt": "6f7a1e84815d8a44e65a7fe34dd2decaeb4ec340b34657e5960545deec278490",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_02/val_predictions.csv": "04a42a976122bb9662b23f8dac3d12e7e73083f250c88dcc4fb831356c64215e",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_03/model.pt": "ccee1d32e8d151c7b2638c2ad66d414ce8c27abda31310f23888666f0c8027a8",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_03/val_predictions.csv": "021ee5934a55e8ab83e66a68b39579497f3fc08877d3372cdc93166893d05ebf",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_04/model.pt": "be917bc2598b19f1495ab765fe67fd68676a59b92c11e97ec69f74cebcd87f44",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_04/val_predictions.csv": "90be6e2dbd391b1a05254ed61d406dea6f52311f22846e8c58a0aa0d38f754f9",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_05/model.pt": "92865a2b7d0e87a12da7d14a8d291a4c0b7ea7dca773bba25880a644461c77b8",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_05/val_predictions.csv": "125967ff6c95ae5becafc8b0b154ee5b73340da7bd1de0e86f0955187e078e8c",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_06/model.pt": "2db6055cc0df2787fcedf34006e739349fa73349c1c064d4afb3e3e1a0f6070e",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_06/val_predictions.csv": "618ab3af4ae40aecaf986519189d10a66da3e5cc39bc0047196f641a7cd56470",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_07/model.pt": "868123d2fa3b5e1ad4ea08b6a644186b942637368b8d1d752cceb43d969094d0",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_07/val_predictions.csv": "c6dcd8e97a8dacdbde0f0cf67aa9ae6c1815b9bf4a15522ea289b7991c9537ba",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_08/model.pt": "30760f71a11da5690df6d5845073fdce550d0d915515821f068d05a3918b78d5",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_08/val_predictions.csv": "a8897dabfe6a7ddaa5ada4cfe688c8999aeeff921316020041d2bc4742790d93",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_09/model.pt": "a30bebcfdbfbe33cfc46e6e439a3bb6ae0c78b443abe1f8e2c5a1b2f599df279",
+   "/home/bshyryn/DT-CATGARD/runs/article/stand_v2_fig3_1/dtcatgard/seed_09/val_predictions.csv": "3bc4c484d40e7885545b22163cab7bcd3e4047c9c391c8aa887effeb550c01b4",
+   "data/d2s_scaled_10x50/d2_build.json": "0fc2585513a81dedd642399c8c21c06e9f3208ceeb1e001bdc3632d7e609c8f1",
+   "data/d2s_scaled_10x50/meta.json": "840781417165d88796f8293890616b271f879c46853cb78ae4d995e9ebe25672",
+   "data/d2s_scaled_10x50/ticks.npz": "6d3a130afdb5c046f83ed591c3450d75c66ee3e01653855d716da28dd99df7c8",
+   "data/d2u_fig3_1/d2_build.json": "83110dc2063c26321e5703381212d261d159204c25a16fe555ad7e0eb85e3ae9",
+   "data/d2u_fig3_1/meta.json": "16914eab5b6dcf48bcc00ce3e3c8707d5cc2c9b6222b9186472f543dbc9689a6",
+   "data/d2u_fig3_1/ticks.npz": "432aa5a8b4f540c7dcc48994a0b1adf12a25df01051c425542abacfb49dda753",
+   "results/article_d2/bases_thresholds.json": "27bf4a7f39b7c9b31111c012416c78a62cea2b189b5a05788ce6cfb2cd3ae5c6",
+   "results/article_d2/freeze/manifest.json": "6b90de84c2ddf7f1a08e7178bfb2d3a1c6e3749a9bd928f42eaf109cc1f10ee1",
+   "results/article_d2/posthoc/predictions_sha256.txt": "f59f38262f68bbba76036df84f53c9fa7eaabbd5ab6d8365bf12576b77c3ea15",
+   "results/article_d2/unseen/freeze/manifest.json": "de1a7c496150d78e0e6fa521a42d628e8f89e621cccbc529e9f16b3d16967ccb",
+   "results/article_d2/unseen/predictions/d2s/article/00.npz": "db33b3531c5195845099a8bd7e4dfef7fe0a2e85f462f37008eb2e6493ca558d",
+   "results/article_d2/unseen/predictions/d2s/article/01.npz": "755ae4e34319e48d015d03aa40b0424cfdc49cc91301c5f7fb22846ae90bdd24",
+   "results/article_d2/unseen/predictions/d2s/article/02.npz": "bfdaf5c1957a965fc72fafe006c6aac0154a268de2edaeea196232d3e91191ab",
+   "results/article_d2/unseen/predictions/d2s/article/03.npz": "13563817498d3b8d0028e4a7f171fd2e78fe4e4fa215fdb1e7e36ee47e12e326",
+   "results/article_d2/unseen/predictions/d2s/article/04.npz": "4c2c84ea1faeb75bee5c4cc9b22d3c49d0350331bc610b555df5d34f88341c8d",
+   "results/article_d2/unseen/predictions/d2s/article/05.npz": "6a0632a19034abc004b129cb5a56bf7be2664d5ed8cb5067c62a57b1f0c813da",
+   "results/article_d2/unseen/predictions/d2s/article/06.npz": "40d715230c4f2c7e91a1c6cb0a81ac20781adec6fea27872d4d7dad474740813",
+   "results/article_d2/unseen/predictions/d2s/article/07.npz": "601ee2aaa7e274a2b1512d0af62c6163076082abf2f24d9d70459097fbc1cc71",
+   "results/article_d2/unseen/predictions/d2s/article/08.npz": "38cbfc37145450f1a6b66bc48dcf2ac95fbd030c82d465ab037c82900bc4e6d8",
+   "results/article_d2/unseen/predictions/d2s/article/09.npz": "ccd0a29b97d04a77766bb210d2ae25f92736f8358e1664dce08eb66443771ba2",
+   "results/article_d2/unseen/predictions/d2s/binding/00.npz": "f95d1b96fd52eefa2515d35100a64b11c92f79b5626d0ed378756483474cb328",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_S/00.npz": "ba0504c1fda0275d0a9a753bb1fe4dd031107847b32f11a11eb9f406a32dc946",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_S/01.npz": "ac5e98821d941a56fe269c58c9113990457ba2daf91c27d0d6979754a70a69e3",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_S/02.npz": "037be9bda4e460ce4cda3eb86a858652b3fec973b17067290f52eda7e60f8fdd",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_S/03.npz": "b99e495b0c0aa3ec918b26d283c5e0bd7e85fcfeb428788c6e9547e58e46e346",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_S/04.npz": "9336db941e1a851869ffc8c578e674b8f6aa1955b94e26fcfefbef20c527458b",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_S/05.npz": "a5c5b234aaec01067a4ab8de56d28b47cb7b8990d50859f323a8f36f25a8395a",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_S/06.npz": "fb3ceb9422b6bcd54fa0bcbecb28d9866c258c4caba3f383ea29dd1c0d0696f3",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_S/07.npz": "af6423ec287aa8dd429694944e4b6a87fdb814c28386915002b17840c92b8f0e",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_S/08.npz": "df526d2b1859ce8a09b7453863a37d0c96755280f167920545e2759e9b860c32",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_S/09.npz": "13eb830e7679577dec0f1389a56a0fc85369f30392ee4fb8574940044b61ad97",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_noS/00.npz": "3f8a9317e71b17a88d7f2dfc6f173536ba005934bfa0c8cbdaba1ba81fce627f",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_noS/01.npz": "e82555cc77c1600c5b4b04f76c18766a1a0a842d69797cedc7d6cf14d7d96d0c",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_noS/02.npz": "4348961e98254d8c49a2f7bfb24101c713360242dc73b533e058c7056c4b9d5d",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_noS/03.npz": "a0858932a12bb66794e62865e22ee2c98d6d50f6cc647d91b974e39bb460a0a1",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_noS/04.npz": "310d88b59c062699c5269b18054d49b5a61fa1cc82390f4795a3ad3174593def",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_noS/05.npz": "9f04c587e9b9d77ff6fd4b213c3181daff6c56fab86329b68e3ce0e197c5c7fb",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_noS/06.npz": "3c9d31738ce4a44230d082728091236fad03ea497a5641f7abe5a87dbc475371",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_noS/07.npz": "1fbde6b0a3da43d4458ff86de0eb1b651664629e5ece5eef20f71d5290d0b7ba",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_noS/08.npz": "869a53fece661e72d93648bcdaaf6cd4099d5b0af2a29c5221b3a745cd324e7e",
+   "results/article_d2/unseen/predictions/d2s/dtcatgard_noS/09.npz": "a4bbb9a1181ec078d22d49956725897b4f7c80bbec831d02ab29facd41e4a7e8",
+   "results/article_d2/unseen/predictions/d2s/lowo_S/00.npz": "3081bba334f5f1df4a73d0205ca4b9f120ba489cdb27a431e435a01f9b560124",
+   "results/article_d2/unseen/predictions/d2s/lowo_S/01.npz": "64f80b5cd5ffe13ef4f9b01e0fe957f7073a4f144d80ed5cf070bb5891fb7032",
+   "results/article_d2/unseen/predictions/d2s/lowo_S/02.npz": "574ee0e5d69e5b92dc7704f96b69003ffb9ed389dc9fa17d0ff81217fe6b8809",
+   "results/article_d2/unseen/predictions/d2s/lowo_S/03.npz": "fb5892f281d0b6d64952ff1e457d5abde3bc8e2b693b02c5be8168100662d3f6",
+   "results/article_d2/unseen/predictions/d2s/lowo_S/04.npz": "5ced8e3ccc1fba2b2142573c7a8262928250e60218603377712c046a5d6ed2db",
+   "results/article_d2/unseen/predictions/d2s/lowo_noS/00.npz": "ed86e7319bed266e21116ccdb90fc81ae14a727cb711f30c75255df51bd58e42",
+   "results/article_d2/unseen/predictions/d2s/lowo_noS/01.npz": "0b6bc80219fea5397dd768f95c9d7aa2d59de5ff74b8459a426a290155d3d583",
+   "results/article_d2/unseen/predictions/d2s/lowo_noS/02.npz": "927ba414902125403f86e34b14b98c9b750e0b356d4ddbfb516abef4d840725c",
+   "results/article_d2/unseen/predictions/d2s/lowo_noS/03.npz": "6edd62bdc3389df105d9d65944ed1ba0679c9a2c4234ce43e3d3a45ea0f9aaca",
+   "results/article_d2/unseen/predictions/d2s/lowo_noS/04.npz": "f9386c2147918e5ca2660209b58366f029a684fc9100af976db4bff0140675b5",
+   "results/article_d2/unseen/predictions/d2s/rule_refl/00.npz": "55de5fedc22473673a95de1386af5b016eecbc8e3446c691d2242d83d329f9b8",
+   "results/article_d2/unseen/predictions/d2s/rule_s/00.npz": "209aa7a6c60f5574339c4a63f89ed32e6be93e1b51f21f92b0262456edec1e4e",
+   "results/article_d2/unseen/summary.json": "dbfad1c5926f56270437d41e335d44c4f2789713ad4978e4aa5c313eb9a69d92",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_00/ae_ref.npz": "b082855b587f00f4c3756a4c97835825421c02f3edc05b71d417f931c237efb6",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_00/model.pt": "af1c1533f5de94a6748ef48a577b19aa1f93607b36101bcbfb12ab66ca597e12",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_00/val_predictions.csv": "eef51f876c1607b01ccabed87d94fc6a90908435008ecf461769fda06d0da942",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_01/ae_ref.npz": "f206eaf9cf8c776652dbe7790950e0b321cc3b6f682c3a8c1f01dee33774d2b2",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_01/model.pt": "0859cec90d49bb46d4e657663a371d76c501f80943c80142bea8f81bb39e1c2d",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_01/val_predictions.csv": "2c1e28418b0d65f1cdec7e889cadb91660fac13df4c04eda401c13d57dc63e9b",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_02/ae_ref.npz": "abed69c233fe2650c9e62fd3a7b40bae2c2d43d0dc1f6e117ff2ffddbd850003",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_02/model.pt": "cf96d6fdda03692001b531d4fb919c2905f006bf57279e512050262dbbbbecf2",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_02/val_predictions.csv": "4510b0fea278b419308346536c2ac86c154fa7243cf34e3244ee8374e940463e",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_03/ae_ref.npz": "9a98e24b5026d4248515df87411476e2cecea33ff9bffb1391d2e1416733b1a4",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_03/model.pt": "c5890e013099c7d3834e0a60854b84a1ef3035b2951cd6b13b4c200c908c7343",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_03/val_predictions.csv": "e7a9d3bed921d96016537de8c8047447c3a35dfe82cdf0b91032439506408f13",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_04/ae_ref.npz": "afd1f15aa1e4e8816998647ee81aa006014f57d99cc15ff9028bcc0203e08658",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_04/model.pt": "cfe9f64e89b3ab91a35876bcaf8ed1b6bae47d62f2197d599836932ed7ddec6d",
+   "runs/article_d2/S/d2dev_fig3_1/ae_twin/seed_04/val_predictions.csv": "ff2e0eb3606a80cdb346584a1c5a308a09efcc257df20e36b38d342215095edf",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_00/model.pt": "55e4cb4af2f5fac1878b24a7cf3cd6b7a9e90cc21364a6430cfe3e6432381615",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_00/val_predictions.csv": "99918bb17ce4fdcdb789c281865ba52058868c697cd557a49e24790cf82ce4d8",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_01/model.pt": "e92e747b9016c90ede61e1feffcd95ad3df59f78de0677df4dbc9a6a310750d5",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_01/val_predictions.csv": "e42caacb71c750f7f4136046404e0b5ee1cd16dbe7c8ec098c01968e5df6f9d8",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_02/model.pt": "92d2b10ca671cbbfdf3f894460cd53a4c7631bb2bacbb45df975f1420b59a3b8",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_02/val_predictions.csv": "1b5ba0fb31e31e0ccf170f1f15c67f230515db2517c6edc792b7492b7c412e96",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_03/model.pt": "23468a4a1de39a2e8a5c74c160a888e60b81d84956cb13988173ca13e036775c",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_03/val_predictions.csv": "b4371064903f7a595a5e28b5e4d4acc886c9eecd22b0796bb3c0f15fa983639c",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_04/model.pt": "b5392dc5ae1aaea186f4e384851e4f699e94f346f90ccacda78993dcb49f07a9",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_04/val_predictions.csv": "ae66e217cb15bc3d324734a280ab53e22dac74953327dc6d18cb0c850c5a51ff",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_05/model.pt": "401a802fc091d1d001f4d12ea2e7e4f2c5c72b0e9678d7be518235e856f9691e",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_05/val_predictions.csv": "869a79d5b566cb323949b3f98f3abcaf7cec76754a1b04d793d4d9b930b61a44",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_06/model.pt": "a376dc2b7a628d33da50a5af9829531d03e78ab5d599c7ff45a371ee1cd292ec",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_06/val_predictions.csv": "818c907a444a2b05db28c314e5eb0339745748c96712f8dd4274be0876da5097",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_07/model.pt": "4069c19dd389632ea7384c7f3922e71090e881f3af696f4c150f78d59ee4d3fb",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_07/val_predictions.csv": "f4bcd11a3517f185ca16bf943b0b8da1e619a7c5aa46489b3f66a1b0d1ea99a6",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_08/model.pt": "39fba5ae38b90800d286350d332a106167017d00b59feb95979acdd2ca4a0495",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_08/val_predictions.csv": "130b9006f131559c5fb068896acf0d7b278377787709fba0c82c70b0341faea4",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_09/model.pt": "d22b5600bc9922b997188424085410aac0d23513bf1bbcc14a492c018c6d6d11",
+   "runs/article_d2/S/d2dev_fig3_1/dtcatgard/seed_09/val_predictions.csv": "f2a1b0f92cd99a150943bc218162a637af0ad1c3b66aa996b8554989fdd586fa",
+   "runs/article_d2/S/d2dev_fig3_1/hgb_twin/seed_00/model.pkl": "efaa060d8b31c579ba5493401da2eed9e4bb883b610a415ebfed59e1b89f45b8",
+   "runs/article_d2/S/d2dev_fig3_1/hgb_twin/seed_00/val_predictions.csv": "d22a8d2b9ffb340bd3f7f155c2685d38019caf4cba20b463b361d28260fd9d3f",
+   "runs/article_d2/S/d2dev_fig3_1/hgb_twin/seed_01/model.pkl": "59be2f3c795a9f3495b04f523288e6d3f18c88617914e6b2c7b01ed64f25196f",
+   "runs/article_d2/S/d2dev_fig3_1/hgb_twin/seed_01/val_predictions.csv": "f5c9a01f27365cb02dc6867f9badaf3bdc27b35da3fae877842ce8a5ca53092f",
+   "runs/article_d2/S/d2dev_fig3_1/hgb_twin/seed_02/model.pkl": "b3c2576b3e9510b6baa3cc7fefb75b45107d62c4e5b90a6a8e55b85535cdf93e",
+   "runs/article_d2/S/d2dev_fig3_1/hgb_twin/seed_02/val_predictions.csv": "49b376edc5a6583f5cd6471f6639a6a3644c5a76c8a272e7ea01845eb89c8917",
+   "runs/article_d2/S/d2dev_fig3_1/hgb_twin/seed_03/model.pkl": "1a4f49791ead1557c5db67fabca32abf064051848693bcf6c2f7416026bf59de",
+   "runs/article_d2/S/d2dev_fig3_1/hgb_twin/seed_03/val_predictions.csv": "a2265fd51c62981e0b106e3793b3295c3d115ba9ee0e863ba837dab07697470f",
+   "runs/article_d2/S/d2dev_fig3_1/hgb_twin/seed_04/model.pkl": "1541b5aaa9114fb0feb8d4aea3a8b82c8a28f5cc94c3d78985e1da4f78aa2cd3",
+   "runs/article_d2/S/d2dev_fig3_1/hgb_twin/seed_04/val_predictions.csv": "eca0abcb0d37680f32138a98971940dff5fcf34ef3092a0c6d2aed0fde6c283a",
+   "runs/article_d2/lowo_S/d2dev_fig3_1/dtcatgard/seed_00/model.pt": "8b77b724084c7d32fdfd13bb5b5ac117abd191e78b27633918ebc885111fd0de",
+   "runs/article_d2/lowo_S/d2dev_fig3_1/dtcatgard/seed_00/val_predictions.csv": "65e45d3fa255a08fa61c1b449c35f998e432f3b6f4005d6723cb3810e5ddfc56",
+   "runs/article_d2/lowo_S/d2dev_fig3_1/dtcatgard/seed_01/model.pt": "723429cab5bd5b5b4b2bee4bf8706b91842ecf29e94b895bd25366d1a27bab61",
+   "runs/article_d2/lowo_S/d2dev_fig3_1/dtcatgard/seed_01/val_predictions.csv": "590feb727f90a8da8e6359aa0ec388c131edc618bee278bc8796602c9697cbee",
+   "runs/article_d2/lowo_S/d2dev_fig3_1/dtcatgard/seed_02/model.pt": "3a3f82ed5c26d8b21550f6136241da0c4381e7da122af4095923eb2a467ac098",
+   "runs/article_d2/lowo_S/d2dev_fig3_1/dtcatgard/seed_02/val_predictions.csv": "03f383c7160a73f2bd9b2ceca419f4816b1f1db418dd1d03a70bfafbab1811c1",
+   "runs/article_d2/lowo_S/d2dev_fig3_1/dtcatgard/seed_03/model.pt": "a799bf950964a43fa4b827bd6acd4d151dc7b350e8204f813dcdf31294e55b08",
+   "runs/article_d2/lowo_S/d2dev_fig3_1/dtcatgard/seed_03/val_predictions.csv": "e0e73a4af5f90bc79731feeeb26c9b24055a3dda96c73a69d11ed1bf4307e8c5",
+   "runs/article_d2/lowo_S/d2dev_fig3_1/dtcatgard/seed_04/model.pt": "c5f9837625ac59ecb1580b769c7754bcd862146e2f1e84fafaf766835636fdfa",
+   "runs/article_d2/lowo_S/d2dev_fig3_1/dtcatgard/seed_04/val_predictions.csv": "a02ed0d86eb54b4faab61fb2c057988f7dbfa28ec513b9632720eec728f5ddfb",
+   "runs/article_d2/lowo_noS/d2dev_fig3_1/dtcatgard/seed_00/model.pt": "324f405b3b06b817f8e868d04331f23528e3d34edde037d725700fb2bb92b84f",
+   "runs/article_d2/lowo_noS/d2dev_fig3_1/dtcatgard/seed_00/val_predictions.csv": "7acdd336b1451071cad22a31439f7d6ce73fbbfba62c364ea103e376f5b84052",
+   "runs/article_d2/lowo_noS/d2dev_fig3_1/dtcatgard/seed_01/model.pt": "7cfebc7a1b90b397ad0a2c72bc2482c046ef8b2a3bd0532d817255433eb7243e",
+   "runs/article_d2/lowo_noS/d2dev_fig3_1/dtcatgard/seed_01/val_predictions.csv": "6c2dfe4267209acddb5f12f150102b7fb116903ddc35e6d6c72d96cf40ef99db",
+   "runs/article_d2/lowo_noS/d2dev_fig3_1/dtcatgard/seed_02/model.pt": "62b2c6e41c399cf6b2f7fffa028a14bbba34b06d5b16b4cbfcf20198b34dcccd",
+   "runs/article_d2/lowo_noS/d2dev_fig3_1/dtcatgard/seed_02/val_predictions.csv": "6838b4cf7b8447ebbe667840d6b36a265eadfc5588a8368176aba840aae82a1f",
+   "runs/article_d2/lowo_noS/d2dev_fig3_1/dtcatgard/seed_03/model.pt": "055d4cc3d96e2cf2ec20b1937864334825748f849bdff95b943c54ad9ff7749d",
+   "runs/article_d2/lowo_noS/d2dev_fig3_1/dtcatgard/seed_03/val_predictions.csv": "26eef0885f328347f81abba42cb7df409e3403291a1968faf8a51e00101193e5",
+   "runs/article_d2/lowo_noS/d2dev_fig3_1/dtcatgard/seed_04/model.pt": "1a716eded3206901cd523f7eac61c17dd34c84deae9b2646e6b59aafeab77d65",
+   "runs/article_d2/lowo_noS/d2dev_fig3_1/dtcatgard/seed_04/val_predictions.csv": "0010fc00c3a33c7272808998e7b7daa03a85fc41ba68369c3dc90d749f83d103",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_00/model.pt": "5e235d7c39c7ebb9ed2cbe9ec9a89bd281ef4d3268f970305cf285370f2b6e2a",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_00/val_predictions.csv": "bb18533597496a8cf7a3dc5b9fa8b2336abba4c5e7e1757757f826d1ffc3541b",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_01/model.pt": "2f040fa4a0819e51e14d401460b30a8bfeb03b242d85420663f32d9d2b68f1a4",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_01/val_predictions.csv": "b16fbbd28fb31e4571bc94ae7dbedc9c230c7cd8fda93b8122d7550d2485bd89",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_02/model.pt": "818f84f1d0958ba66fc64a9b23c914be58e5fda7c063b18226f4af58bbf0a387",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_02/val_predictions.csv": "a4aa2a5ff77cca9c8c69ca1a2c03107b0eb5b19af4a2ee327b9d77e617d0e5f4",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_03/model.pt": "31959382a904edfd5d00cba92a542b6bdbc323e9993435e40e77e4ede69b955e",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_03/val_predictions.csv": "d1e63e59057658c4e18682787add4700cd286b0a62e21d60e321faaa72488f86",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_04/model.pt": "d573338eb88f94afb0f493da18abb1ccb5420cb4fcda1a041e89b16b45b3b053",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_04/val_predictions.csv": "aa3c3e914019665d0a9482cd1ef9aaa341fbd3cbc63ed32bbcb001f8f82232e8",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_05/model.pt": "e82b954e0c65763fd843f0aee4a38801e8f43361fa04620bd0446b3377045f8d",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_05/val_predictions.csv": "2e6cff4620014478b2685e64f054f2a0c35b69fd33f261d68f85d037b46d9071",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_06/model.pt": "dcb94faf5d3ffd782f840c39f783f5b7531018e76e187bb98c2d660c7d48a7e7",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_06/val_predictions.csv": "551f77d9bfcc23f43da938f903341dd9c360ed16eebcefdecd29511ac31aed4e",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_07/model.pt": "d58b78d9dc9988f69740bc973a39124bf891dcf179d582d1c3b360816f06ec19",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_07/val_predictions.csv": "ac69f7c270e4dfa80382f948047b1cb4a85dca50e7362d0e3fde4707c9d36c76",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_08/model.pt": "ab6f262385eef74207fb65c4264a2fb87b5a48591cca42bdb14b82e1c2621baa",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_08/val_predictions.csv": "77a0dbcce3b7273ad886cbd7b462d7347e377434999b8d472f0f178472bf09c4",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_09/model.pt": "a30fe898193acc33f4440c7927f24afd0d5a2c081ef5ae504d7ad055dd7b1f66",
+   "runs/article_d2/noS/d2dev_fig3_1/dtcatgard/seed_09/val_predictions.csv": "7d5d4357a8d52ff09fc9f252c82d07f77ba48c7c206a1bb87cf07c1747e3a1a1",
+   "runs/article_d2/noS/d2dev_fig3_1/hgb_twin/seed_00/model.pkl": "1669e671700a44007eb2f494e113d741fcca096b21915eb6719789d34708847b",
+   "runs/article_d2/noS/d2dev_fig3_1/hgb_twin/seed_00/val_predictions.csv": "f602a7abff84cdbaf58a483ce5111d7eb39236245302e183124db4a842664e3e",
+   "runs/article_d2/noS/d2dev_fig3_1/hgb_twin/seed_01/model.pkl": "f3be8fa2d47713225dcb783cd37f07caf5dd1878223332b2b28bb3ca0d726ef3",
+   "runs/article_d2/noS/d2dev_fig3_1/hgb_twin/seed_01/val_predictions.csv": "4b3654c733c9627b8a43ebc5d5ee81913a32446f2c79a0ddb937e7a62302d1a3",
+   "runs/article_d2/noS/d2dev_fig3_1/hgb_twin/seed_02/model.pkl": "33fd2a735d514ea4b1a11422d8beadb0df1086c0399db32b7d80eb7040c92183",
+   "runs/article_d2/noS/d2dev_fig3_1/hgb_twin/seed_02/val_predictions.csv": "78f377ee729adda871460cea6464fc17da9fc104f35c9fb593ed221846be9434",
+   "runs/article_d2/noS/d2dev_fig3_1/hgb_twin/seed_03/model.pkl": "51fcc9b67a9b0ea304dbcecf073d0d9a326fda44a9b05da8688e85916d01e62a",
+   "runs/article_d2/noS/d2dev_fig3_1/hgb_twin/seed_03/val_predictions.csv": "b157fcb620b87652fa895b50ce25d68a907944f411646aeccc4932d39153b6b1",
+   "runs/article_d2/noS/d2dev_fig3_1/hgb_twin/seed_04/model.pkl": "771cf91fcc3d2f22c3c2a314a864e0079da232c469e013a712d45bb709c5cc2e",
+   "runs/article_d2/noS/d2dev_fig3_1/hgb_twin/seed_04/val_predictions.csv": "06789d50132c60a6aef26c126c2f281ee1c82358a17e3ef3aba45db7f4c6e0e0"
+  }
+ }
+}

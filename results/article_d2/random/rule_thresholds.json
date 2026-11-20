@@ -1,0 +1,9 @@
+{
+ "fpr1": 1.0,
+ "fpr01": 1.0,
+ "matched": 1.0,
+ "val_normal_windows": 131679,
+ "val_flash_windows": 10816,
+ "dataset": "d2rdevu_fig3_1",
+ "dataset_fingerprint": "5ac060058543a31344fd8243cb4ce78d30a5befacace9ee9d15c480affa3a93d"
+}

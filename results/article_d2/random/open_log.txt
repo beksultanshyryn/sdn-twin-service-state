@@ -1,0 +1,210 @@
+=== d2r open 11.11 22:24:57, HEAD 7c80880, манифест sha256 94079e8556e0993e
+Warning: The unit file, source configuration file or drop-ins of rebooter.service changed on disk. Run 'systemctl daemon-reload' to reload units.
+=== 11.11 22:24:57 rebooter.service остановлена
+Warning: The unit file, source configuration file or drop-ins of llama-server.service changed on disk. Run 'systemctl daemon-reload' to reload units.
+Warning: The unit file, source configuration file or drop-ins of rerank-server.service changed on disk. Run 'systemctl daemon-reload' to reload units.
+=== 11.11 22:24:57 llama-server и rerank-server остановлены
+=== видеокарта: 29 MiB, 24564 MiB
+=== применение начато 11.11 22:25:02
+22:26:06 d2rfresh dtcatgard_Sr #0: 1382376 windows
+22:27:07 d2rfresh dtcatgard_Sr #1: 1382376 windows
+22:28:08 d2rfresh dtcatgard_Sr #2: 1382376 windows
+22:29:09 d2rfresh dtcatgard_Sr #3: 1382376 windows
+22:30:09 d2rfresh dtcatgard_Sr #4: 1382376 windows
+22:31:10 d2rfresh dtcatgard_Sr #5: 1382376 windows
+22:32:12 d2rfresh dtcatgard_Sr #6: 1382376 windows
+22:33:13 d2rfresh dtcatgard_Sr #7: 1382376 windows
+22:34:14 d2rfresh dtcatgard_Sr #8: 1382376 windows
+22:35:15 d2rfresh dtcatgard_Sr #9: 1382376 windows
+22:36:16 d2rfresh dtcatgard_Sr_notime #0: 1382376 windows
+22:37:18 d2rfresh dtcatgard_Sr_notime #1: 1382376 windows
+22:38:20 d2rfresh dtcatgard_Sr_notime #2: 1382376 windows
+22:39:21 d2rfresh dtcatgard_Sr_notime #3: 1382376 windows
+22:40:23 d2rfresh dtcatgard_Sr_notime #4: 1382376 windows
+22:41:24 d2rfresh dtcatgard_Sf #0: 1382376 windows
+22:42:25 d2rfresh dtcatgard_Sf #1: 1382376 windows
+22:43:26 d2rfresh dtcatgard_Sf #2: 1382376 windows
+22:44:27 d2rfresh dtcatgard_Sf #3: 1382376 windows
+22:45:28 d2rfresh dtcatgard_Sf #4: 1382376 windows
+22:46:29 d2rfresh dtcatgard_Sf #5: 1382376 windows
+22:47:30 d2rfresh dtcatgard_Sf #6: 1382376 windows
+22:48:31 d2rfresh dtcatgard_Sf #7: 1382376 windows
+22:49:32 d2rfresh dtcatgard_Sf #8: 1382376 windows
+22:50:34 d2rfresh dtcatgard_Sf #9: 1382376 windows
+22:51:35 d2rfresh dtcatgard_S #0: 1382376 windows
+22:52:36 d2rfresh dtcatgard_S #1: 1382376 windows
+22:53:37 d2rfresh dtcatgard_S #2: 1382376 windows
+22:54:38 d2rfresh dtcatgard_S #3: 1382376 windows
+22:55:39 d2rfresh dtcatgard_S #4: 1382376 windows
+22:56:40 d2rfresh dtcatgard_S #5: 1382376 windows
+22:57:42 d2rfresh dtcatgard_S #6: 1382376 windows
+22:58:43 d2rfresh dtcatgard_S #7: 1382376 windows
+22:59:44 d2rfresh dtcatgard_S #8: 1382376 windows
+23:00:45 d2rfresh dtcatgard_S #9: 1382376 windows
+23:01:46 d2rfresh lowo_S #0: 1382376 windows
+23:02:47 d2rfresh lowo_S #1: 1382376 windows
+23:03:48 d2rfresh lowo_S #2: 1382376 windows
+23:04:50 d2rfresh lowo_S #3: 1382376 windows
+23:05:51 d2rfresh lowo_S #4: 1382376 windows
+23:07:05 d2rfresh hgb_S #0: 1382376 windows
+23:08:18 d2rfresh hgb_S #1: 1382376 windows
+23:09:33 d2rfresh hgb_S #2: 1382376 windows
+23:10:46 d2rfresh hgb_S #3: 1382376 windows
+23:12:01 d2rfresh hgb_S #4: 1382376 windows
+23:12:51 d2rfresh ae_S #0: 1382376 windows
+23:13:45 d2rfresh ae_S #1: 1382376 windows
+23:14:38 d2rfresh ae_S #2: 1382376 windows
+23:15:28 d2rfresh ae_S #3: 1382376 windows
+23:16:15 d2rfresh ae_S #4: 1382376 windows
+23:17:11 d2rfresh dtcatgard_noSr #0: 1382376 windows
+23:18:05 d2rfresh dtcatgard_noSr #1: 1382376 windows
+23:18:58 d2rfresh dtcatgard_noSr #2: 1382376 windows
+23:19:51 d2rfresh dtcatgard_noSr #3: 1382376 windows
+23:20:44 d2rfresh dtcatgard_noSr #4: 1382376 windows
+23:21:38 d2rfresh dtcatgard_noSr #5: 1382376 windows
+23:22:31 d2rfresh dtcatgard_noSr #6: 1382376 windows
+23:23:24 d2rfresh dtcatgard_noSr #7: 1382376 windows
+23:24:17 d2rfresh dtcatgard_noSr #8: 1382376 windows
+23:25:11 d2rfresh dtcatgard_noSr #9: 1382376 windows
+23:26:04 d2rfresh dtcatgard_noSf #0: 1382376 windows
+23:26:57 d2rfresh dtcatgard_noSf #1: 1382376 windows
+23:27:51 d2rfresh dtcatgard_noSf #2: 1382376 windows
+23:28:44 d2rfresh dtcatgard_noSf #3: 1382376 windows
+23:29:37 d2rfresh dtcatgard_noSf #4: 1382376 windows
+23:30:30 d2rfresh dtcatgard_noSf #5: 1382376 windows
+23:31:23 d2rfresh dtcatgard_noSf #6: 1382376 windows
+23:32:16 d2rfresh dtcatgard_noSf #7: 1382376 windows
+23:33:10 d2rfresh dtcatgard_noSf #8: 1382376 windows
+23:34:03 d2rfresh dtcatgard_noSf #9: 1382376 windows
+23:34:56 d2rfresh dtcatgard_noS #0: 1382376 windows
+23:35:50 d2rfresh dtcatgard_noS #1: 1382376 windows
+23:36:43 d2rfresh dtcatgard_noS #2: 1382376 windows
+23:37:36 d2rfresh dtcatgard_noS #3: 1382376 windows
+23:38:30 d2rfresh dtcatgard_noS #4: 1382376 windows
+23:39:23 d2rfresh dtcatgard_noS #5: 1382376 windows
+23:40:17 d2rfresh dtcatgard_noS #6: 1382376 windows
+23:41:10 d2rfresh dtcatgard_noS #7: 1382376 windows
+23:42:03 d2rfresh dtcatgard_noS #8: 1382376 windows
+23:42:56 d2rfresh dtcatgard_noS #9: 1382376 windows
+23:43:49 d2rfresh lowo_noS #0: 1382376 windows
+23:44:43 d2rfresh lowo_noS #1: 1382376 windows
+23:45:36 d2rfresh lowo_noS #2: 1382376 windows
+23:46:30 d2rfresh lowo_noS #3: 1382376 windows
+23:47:23 d2rfresh lowo_noS #4: 1382376 windows
+23:48:27 d2rfresh hgb_noS #0: 1382376 windows
+23:49:32 d2rfresh hgb_noS #1: 1382376 windows
+23:50:36 d2rfresh hgb_noS #2: 1382376 windows
+23:51:40 d2rfresh hgb_noS #3: 1382376 windows
+23:52:44 d2rfresh hgb_noS #4: 1382376 windows
+23:53:37 d2rfresh article #0: 1382376 windows
+23:54:30 d2rfresh article #1: 1382376 windows
+23:55:23 d2rfresh article #2: 1382376 windows
+23:56:17 d2rfresh article #3: 1382376 windows
+23:57:10 d2rfresh article #4: 1382376 windows
+23:58:04 d2rfresh article #5: 1382376 windows
+23:58:57 d2rfresh article #6: 1382376 windows
+23:59:50 d2rfresh article #7: 1382376 windows
+00:00:43 d2rfresh article #8: 1382376 windows
+00:01:36 d2rfresh article #9: 1382376 windows
+rule_s: 1382376 windows, called attack 0.4549
+rule_refl: 1382376 windows, called attack 0.0417
+binding: 1382376 windows, called attack 0.0486
+rule_s_val: 1382376 windows
+# Статья Д2, серия с флеш-толпами в случайных местах: итоги
+
+`d2rfresh`: прогонов 96, окон 1382376, окон флеш-толп 172981; бутстреп 10000 повторов. Новые модели — `dtcatgard_Sr`, `dtcatgard_noSr` (10 seed), абляция `dtcatgard_Sr_notime` (5 seed); ансамбли — средняя по seed оценка.
+
+## R1 (главная): равная цена, ансамбль с S минус без S
+
+| Вид | Прогонов | Разность, п. п. | 95 % интервал | p | p по Холму | Подтверждён |
+|---|---|---|---|---|---|---|
+| slow_http | 96 | 30.7 | [24.0; 38.2] | 0.0001 | 0.0003 | да |
+| slow_post | 96 | 14.5 | [9.9; 19.6] | 0.0001 | 0.0003 | да |
+| slow_read | 96 | 53.8 | [47.4; 60.1] | 0.0001 | 0.0003 | да |
+
+**R1**: подтверждена.
+
+## R2: флеш-толпы трёх форм, «не хуже» на 10 п. п. (FPR 1 %, посеменно)
+
+Разность -3.6 п. п. [-5.6; -1.7], верхняя граница одностороннего 95 % интервала -2.0 п. п.: **подтверждена**.
+
+## R3: новая модель с S против модели с S серии F, флеш-толпы (FPR 1 %)
+
+Разность -70.5 п. п. [-75.5; -65.1], p = 0.0001: **подтверждена**.
+
+## Описательно: R1 посеменно (равная цена) и выигрыш S на HTTP-флуде
+
+| Сравнение | Разность, п. п. | 95 % интервал |
+|---|---|---|
+| R1 посеменно, slow_http | 36.3 | [29.2; 43.7] |
+| R1 посеменно, slow_post | 20.5 | [14.8; 26.7] |
+| R1 посеменно, slow_read | 55.8 | [48.0; 63.3] |
+| HTTP-флуд, посеменно, FPR 1 % | 20.9 | [15.0; 27.1] |
+| HTTP-флуд, ансамбли, равная цена | 9.5 | [5.8; 13.8] |
+
+## Описательно: тревоги на флеш-толпах по формам и найденные окна (FPR 1 %)
+
+| Модель | плотная | с половины | реалистичная | все | slow_http | slow_post | slow_read | http_flood | reflection_np | pulse_feint | mimic_flood |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| dtcatgard_Sr | 2.7 | 5.4 | 1.0 | 3.0 | 99.9 | 100.0 | 89.1 | 97.0 | 100.0 | 78.6 | 42.8 |
+| dtcatgard_noSr | 2.2 | 5.8 | 11.8 | 6.6 | 51.4 | 69.3 | 26.8 | 76.1 | 46.4 | 79.1 | 9.9 |
+| dtcatgard_Sr_notime | 1.4 | 9.0 | 0.5 | 3.6 | 100.0 | 100.0 | 89.6 | 97.4 | 100.0 | 83.0 | 64.9 |
+| ens_Sr | 3.6 | 7.7 | 1.5 | 4.3 | 100.0 | 100.0 | 99.1 | 98.8 | 100.0 | 80.8 | 92.8 |
+| ens_noSr | 2.3 | 5.8 | 13.2 | 7.1 | 57.2 | 75.7 | 31.5 | 83.2 | 50.3 | 83.0 | 10.1 |
+| ens_Sr_notime | 2.4 | 11.4 | 0.7 | 4.8 | 100.0 | 100.0 | 93.8 | 98.6 | 100.0 | 85.1 | 93.0 |
+| dtcatgard_Sf | 72.7 | 50.5 | 97.4 | 73.5 | 99.9 | 100.0 | 96.0 | 99.9 | 100.0 | 80.1 | 66.9 |
+| dtcatgard_noSf | 32.8 | 27.4 | 36.5 | 32.2 | 51.1 | 62.0 | 32.8 | 92.7 | 49.7 | 79.9 | 83.6 |
+| dtcatgard_S | 93.9 | 81.8 | 97.7 | 91.2 | 99.9 | 100.0 | 97.3 | 99.9 | 100.0 | 77.9 | 78.7 |
+| dtcatgard_noS | 31.1 | 30.4 | 36.7 | 32.7 | 44.6 | 56.9 | 29.8 | 92.6 | 47.3 | 77.2 | 82.5 |
+| lowo_S | 4.3 | 3.2 | 11.0 | 6.2 | 3.0 | 3.8 | 1.9 | 15.2 | 100.0 | 36.3 | 21.4 |
+| lowo_noS | 1.4 | 2.0 | 12.0 | 5.1 | 7.0 | 7.6 | 4.3 | 21.1 | 19.4 | 38.0 | 23.2 |
+| hgb_S | 27.6 | 29.1 | 21.1 | 25.9 | 19.1 | 25.2 | 18.5 | 85.5 | 49.7 | 67.4 | 62.4 |
+| hgb_noS | 28.0 | 29.5 | 21.5 | 26.3 | 19.1 | 24.9 | 18.1 | 86.0 | 49.6 | 67.3 | 63.1 |
+| ae_S | 0.0 | 0.2 | 0.4 | 0.2 | 3.7 | 2.9 | 10.8 | 3.0 | 2.1 | 56.0 | 0.8 |
+| article | 16.9 | 16.2 | 17.1 | 16.7 | 7.3 | 6.5 | 5.1 | 72.1 | 26.8 | 71.4 | 65.1 |
+| rule_s | 21.2 | 19.8 | 95.7 | 45.6 | 99.0 | 99.3 | 99.9 | 44.5 | 17.2 | 17.4 | 93.2 |
+| rule_refl | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 99.9 | 0.0 | 0.0 |
+| binding | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 99.7 | 0.0 | 0.0 |
+| rule_s_val | 0.0 | 0.0 | 1.0 | 0.3 | 26.1 | 46.7 | 50.5 | 0.0 | 0.0 | 0.0 | 0.7 |
+
+Равная цена (порог по валидации, не больше 10 % тревог на флеш-толпах валидации):
+
+| Модель | slow_http | slow_post | slow_read | http_flood | reflection_np | pulse_feint | mimic_flood |
+|---|---|---|---|---|---|---|---|
+| dtcatgard_Sr | 100.0 | 100.0 | 95.7 | 98.4 | 100.0 | 94.2 | 60.3 |
+| dtcatgard_noSr | 63.7 | 79.5 | 39.9 | 82.2 | 56.1 | 86.5 | 19.2 |
+| dtcatgard_Sr_notime | 100.0 | 100.0 | 94.9 | 99.2 | 100.0 | 96.9 | 77.1 |
+| ens_Sr | 100.0 | 100.0 | 99.9 | 99.8 | 100.0 | 94.3 | 97.9 |
+| ens_noSr | 69.3 | 85.5 | 46.0 | 90.3 | 67.1 | 89.3 | 25.7 |
+| ens_Sr_notime | 100.0 | 100.0 | 98.1 | 99.7 | 100.0 | 97.2 | 97.4 |
+| rule_s_val | 26.1 | 46.7 | 50.5 | 0.0 | 0.0 | 0.0 | 0.7 |
+
+| Модель | macro-F1 | TPR 1 % | FPR 1 % | TPR 0,1 % | FPR 0,1 % | тревог в час |
+|---|---|---|---|---|---|---|
+| dtcatgard_Sr | 37.2 | 89.6 | 1.1 | 71.1 | 0.1 | 10.4 |
+| dtcatgard_noSr | 29.8 | 50.6 | 2.3 | 23.9 | 0.3 | 27.1 |
+| dtcatgard_Sr_notime | 37.9 | 92.4 | 1.4 | 74.9 | 0.1 | 8.7 |
+| ens_Sr | 37.3 | 97.1 | 1.3 | 59.3 | 0.0 | 7.2 |
+| ens_noSr | 30.0 | 55.6 | 2.5 | 24.6 | 0.2 | 14.5 |
+| ens_Sr_notime | 38.2 | 96.4 | 1.6 | 72.1 | 0.0 | 7.5 |
+| dtcatgard_Sf | 35.0 | 93.9 | 16.7 | 80.0 | 10.6 | 22.9 |
+| dtcatgard_noSf | 30.0 | 59.8 | 8.8 | 22.0 | 1.2 | 52.6 |
+| dtcatgard_S | 34.3 | 95.1 | 20.4 | 80.3 | 14.6 | 22.1 |
+| dtcatgard_noS | 29.2 | 56.2 | 8.8 | 17.9 | 1.2 | 47.5 |
+| lowo_S | 19.6 | 19.1 | 2.2 | 10.5 | 0.0 | 12.9 |
+| lowo_noS | 17.1 | 13.9 | 1.9 | 3.7 | 0.3 | 16.7 |
+| hgb_S | 25.4 | 39.1 | 6.7 | 6.4 | 0.3 | 53.6 |
+| hgb_noS | 25.3 | 39.0 | 6.8 | 6.5 | 0.3 | 54.0 |
+| ae_S | 18.5 | 9.7 | 0.9 | 0.0 | 0.1 | 7.3 |
+| article | 22.6 | 27.3 | 4.2 | 9.9 | 0.6 | 31.0 |
+| rule_s | — | 76.9 | 23.1 | 76.9 | 23.1 | 20.2 |
+| rule_refl | — | 10.0 | 0.0 | 10.0 | 0.0 | 0.0 |
+| binding | — | 10.0 | 1.2 | 10.0 | 1.2 | 4.5 |
+
+Такты со всей группой «Сервис» у всех хостов: от 99.8 % по 96 прогонам.
+
+=== d2r open done 12.11 00:31:31
+Warning: The unit file, source configuration file or drop-ins of llama-server.service changed on disk. Run 'systemctl daemon-reload' to reload units.
+Warning: The unit file, source configuration file or drop-ins of rerank-server.service changed on disk. Run 'systemctl daemon-reload' to reload units.
+Warning: The unit file, source configuration file or drop-ins of rebooter.service changed on disk. Run 'systemctl daemon-reload' to reload units.
+=== 12.11 00:31:31 службы видеокарты запущены снова: active active active 

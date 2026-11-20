@@ -1,0 +1,229 @@
+{
+ "boot": 10000,
+ "seed": 0,
+ "d_fresh_runs": 64,
+ "context": {
+  "slow_http": {
+   "mean": 0.22563824961092477,
+   "sd_runs": 0.1930471383875782,
+   "runs": 15,
+   "ablation_mean": 0.16359442252233686
+  },
+  "http_flood": {
+   "mean": 0.6668343189966125,
+   "sd_runs": 0.2852284211945733,
+   "runs": 15,
+   "ablation_mean": 0.48445537567789604
+  },
+  "floods": {
+   "mean": 0.9790406463605441,
+   "sd_runs": 0.049686672007857105,
+   "runs": 42,
+   "ablation_mean": 0.8732966289336614
+  }
+ },
+ "rows": [
+  {
+   "N": 24,
+   "slow_http": {
+    "runs": 17,
+    "episodes": 19,
+    "se_p1": 0.027929837993380956,
+    "se_p2": 0.06486537305291198,
+    "se": 0.06486537305291198,
+    "mde": 0.1817258703124215,
+    "power_tost": 0.0,
+    "source_runs": 15
+   },
+   "http_flood": {
+    "runs": 14,
+    "episodes": 18,
+    "se_p1": 0.07450209455404053,
+    "se_p2": 0.11230327412331696,
+    "se": 0.11230327412331696,
+    "mde": 0.3146271927295734,
+    "power_tost": 0.0,
+    "source_runs": 15
+   },
+   "floods": {
+    "runs": 15,
+    "episodes": 26,
+    "se_p1": 0.0351607740459711,
+    "se_p2": 0.020284454624954325,
+    "se": 0.0351607740459711,
+    "mde": 0.09850590482460274,
+    "power_tost": 0.0,
+    "source_runs": 42
+   },
+   "ok": false
+  },
+  {
+   "N": 28,
+   "slow_http": {
+    "runs": 19,
+    "episodes": 22,
+    "se_p1": 0.027095599406075796,
+    "se_p2": 0.06300765180498472,
+    "se": 0.06300765180498472,
+    "mde": 0.17652130592485407,
+    "power_tost": 0.0,
+    "source_runs": 15
+   },
+   "http_flood": {
+    "runs": 17,
+    "episodes": 21,
+    "se_p1": 0.0700326728458366,
+    "se_p2": 0.10424912058077654,
+    "se": 0.10424912058077654,
+    "mde": 0.29206279522038,
+    "power_tost": 0.0,
+    "source_runs": 15
+   },
+   "floods": {
+    "runs": 18,
+    "episodes": 30,
+    "se_p1": 0.03334775218249536,
+    "se_p2": 0.018602472661637216,
+    "se": 0.03334775218249536,
+    "mde": 0.09342656957177348,
+    "power_tost": 0.0,
+    "source_runs": 42
+   },
+   "ok": false
+  },
+  {
+   "N": 32,
+   "slow_http": {
+    "runs": 21,
+    "episodes": 24,
+    "se_p1": 0.026003097126836874,
+    "se_p2": 0.060000086443857105,
+    "se": 0.060000086443857105,
+    "mde": 0.16809535526661037,
+    "power_tost": 0.0,
+    "source_runs": 15
+   },
+   "http_flood": {
+    "runs": 20,
+    "episodes": 24,
+    "se_p1": 0.0663116241557635,
+    "se_p2": 0.09773207168692141,
+    "se": 0.09773207168692141,
+    "mde": 0.273804727373636,
+    "power_tost": 0.0,
+    "source_runs": 15
+   },
+   "floods": {
+    "runs": 21,
+    "episodes": 36,
+    "se_p1": 0.03179353928667887,
+    "se_p2": 0.01759168641478978,
+    "se": 0.03179353928667887,
+    "mde": 0.08907230969705346,
+    "power_tost": 0.0,
+    "source_runs": 42
+   },
+   "ok": false
+  },
+  {
+   "N": 36,
+   "slow_http": {
+    "runs": 23,
+    "episodes": 27,
+    "se_p1": 0.025152793559126207,
+    "se_p2": 0.057073283216333676,
+    "se": 0.057073283216333676,
+    "mde": 0.1598956666080554,
+    "power_tost": 0.0,
+    "source_runs": 15
+   },
+   "http_flood": {
+    "runs": 22,
+    "episodes": 26,
+    "se_p1": 0.06334761591255969,
+    "se_p2": 0.09388798710108465,
+    "se": 0.09388798710108465,
+    "mde": 0.2630351968207798,
+    "power_tost": 0.0,
+    "source_runs": 15
+   },
+   "floods": {
+    "runs": 24,
+    "episodes": 41,
+    "se_p1": 0.030527894738501548,
+    "se_p2": 0.016656516070020326,
+    "se": 0.030527894738501548,
+    "mde": 0.0855264986394946,
+    "power_tost": 0.0,
+    "source_runs": 42
+   },
+   "ok": false
+  }
+ ],
+ "chosen_N": 36,
+ "rule": "smallest of (24, 28, 32, 36) with MDE <= 0.2 for slow_http and http_flood and TOST power >= 0.8; else 36",
+ "dev_validation": {
+  "index": [
+   9,
+   19,
+   22,
+   24,
+   30,
+   31,
+   32,
+   33
+  ],
+  "seeds": [
+   1410,
+   1420,
+   1423,
+   1425,
+   1431,
+   1432,
+   1433,
+   1434
+  ],
+  "weak_in_val": {
+   "slow_http": 5,
+   "http_flood": 5,
+   "reflection": 4,
+   "pulse": 6
+  }
+ },
+ "dev_weak": {
+  "slow_http": {
+   "runs": 22,
+   "episodes": 26
+  },
+  "http_flood": {
+   "runs": 22,
+   "episodes": 26
+  },
+  "reflection": {
+   "runs": 22,
+   "episodes": 27
+  },
+  "pulse": {
+   "runs": 22,
+   "episodes": 26
+  }
+ },
+ "fresh_weak": {
+  "slow_http": {
+   "runs": 23,
+   "episodes": 27
+  },
+  "http_flood": {
+   "runs": 22,
+   "episodes": 26
+  },
+  "reflection": {
+   "runs": 24,
+   "episodes": 28
+  },
+  "pulse": {
+   "runs": 22,
+   "episodes": 27
+  }
+ }
+}

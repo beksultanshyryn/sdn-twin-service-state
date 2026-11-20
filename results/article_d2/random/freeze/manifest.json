@@ -1,0 +1,738 @@
+{
+ "created": "2026-11-11 22:24:18 +0500",
+ "protocol": "docs/article_d2/protocol_random.md (main, 7e30a6b)",
+ "models": {
+  "dtcatgard_Sr": [
+   {
+    "dir": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_00",
+    "service": true,
+    "drop": null,
+    "files": {
+     "model.pt": "6db82c646ce37c5a527949df5387aebdbd716524e62e4b3e8580b6ea0e24c3d9",
+     "record.json": "de703812a1f850364e363881d25c95d348ff5a960287cb663f5ec82b4390f0a5"
+    },
+    "val": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_00/val_predictions.csv",
+    "val_sha256": "8de49aadb4d14cd1acb2b39fb18f694538f5b0ace27d5b505c28a0d37c810489"
+   },
+   {
+    "dir": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_01",
+    "service": true,
+    "drop": null,
+    "files": {
+     "model.pt": "8e0ca6c86e4d82bbfc49e5b7074e664a37de759a3c7044fe4db40abd642a5d5e",
+     "record.json": "39a90e0efb9b937ffd26230083327c6a507ab323f7193099a6d533b2da78dc51"
+    },
+    "val": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_01/val_predictions.csv",
+    "val_sha256": "2440562cb61b71bf4b001007b67da906e6f09498f3e12f7f85a73dfbf43f1a36"
+   },
+   {
+    "dir": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_02",
+    "service": true,
+    "drop": null,
+    "files": {
+     "model.pt": "6b9f15752db2821f490ba3f2bf5c26d2492087e2ede5484bbe6d2b8cdb96a827",
+     "record.json": "cb93e589e1d020c697084a3d1e174764fd57a4794ddedbe0d80ebefb760aa7c8"
+    },
+    "val": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_02/val_predictions.csv",
+    "val_sha256": "e40fb09d03989d5137ed53a4a179e352bcef3875f62e1f4c47766dff6903109f"
+   },
+   {
+    "dir": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_03",
+    "service": true,
+    "drop": null,
+    "files": {
+     "model.pt": "dff3415ceda9a2776f67c24e05ceb1b265e251ae5528766779c42cae1a8c1a86",
+     "record.json": "1bebe8dde026c47dcd008a58f300e673e0257921410cfebb2ccff6ca1e3db876"
+    },
+    "val": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_03/val_predictions.csv",
+    "val_sha256": "1371e1a8d959ef6f3e887324ed61970f199f0e5d119e736f75112add39cc70a4"
+   },
+   {
+    "dir": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_04",
+    "service": true,
+    "drop": null,
+    "files": {
+     "model.pt": "221371530de7a46b6554f9a361b75dbe2d8cdfb02c2a7641e97e75be5da0029a",
+     "record.json": "05e91171aae3e7c860af03ab92dd8378e9c0060f5b5c60a131c2940fe209d38a"
+    },
+    "val": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_04/val_predictions.csv",
+    "val_sha256": "806d3a32a9364413d5321da7f7cb118f50afb10d3246ce4954ce72b7ad19adc2"
+   },
+   {
+    "dir": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_05",
+    "service": true,
+    "drop": null,
+    "files": {
+     "model.pt": "0a3a38a47c6b004730006ec27670ca46df02d521c094ff06f8cbd3189173c596",
+     "record.json": "867e2a188bbf6a73956424bd0bd8d6c5a3c1b35c7e461c1a7d50ca916120730a"
+    },
+    "val": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_05/val_predictions.csv",
+    "val_sha256": "fbf81118021cd65bb4c076a31f7b4f3488171667e7104e8728f18df63ddc5b16"
+   },
+   {
+    "dir": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_06",
+    "service": true,
+    "drop": null,
+    "files": {
+     "model.pt": "d2a5295eac5621711b6cd2928eb80fcd240e203a97d65db92feed204a23c572b",
+     "record.json": "dfd0650de6dee7d32bccc80ef38dbd6784f4e13f3e4c2bcdb0324bd275b953fd"
+    },
+    "val": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_06/val_predictions.csv",
+    "val_sha256": "874cf0eb70149d200b2919c304362a96dcd021eca9ee88c8609f924560b77dd0"
+   },
+   {
+    "dir": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_07",
+    "service": true,
+    "drop": null,
+    "files": {
+     "model.pt": "53a7522e5d599acd52221d6cb7adcff44e832268583144a73d29dcd068b3d46c",
+     "record.json": "bc6f833f3d00a28ed2a99a9af1b31ddc35a5cb7d0e866645eb7e31c4f78ae050"
+    },
+    "val": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_07/val_predictions.csv",
+    "val_sha256": "81842ee1f0d3d32390d91228af0069264e2f786eb758e60b5a1eed9c63a4760e"
+   },
+   {
+    "dir": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_08",
+    "service": true,
+    "drop": null,
+    "files": {
+     "model.pt": "3027de38712d7aeff038bc4edb16405c01159f9b65f9974b5ef2e42c7ad6564b",
+     "record.json": "aba85a2688d81d01b4493900a53aa5ee82e7b9b1483c915cbaa9bb5e02d20ef8"
+    },
+    "val": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_08/val_predictions.csv",
+    "val_sha256": "7a599fb60ce71dcf4183bf95795c10d1b42832b3425ffb66216256f3a5a46969"
+   },
+   {
+    "dir": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_09",
+    "service": true,
+    "drop": null,
+    "files": {
+     "model.pt": "b10d9e487a7ca2985aa61ccfbd2daaa78ecd2a2d83e6fde85017c1fa1e2fbd5e",
+     "record.json": "28bc439af4d0ba69a020302984f92781c1efe8d90e9d2967b11c403afb7d1ec6"
+    },
+    "val": "runs/article_d2/random/S/d2rdevu_fig3_1/dtcatgard/seed_09/val_predictions.csv",
+    "val_sha256": "09cbc811abb26a4ca6e2c3c2468cef6e205e7404a5cbe5431bf41f942e168051"
+   }
+  ],
+  "dtcatgard_noSr": [
+   {
+    "dir": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_00",
+    "service": false,
+    "drop": null,
+    "files": {
+     "model.pt": "df604653a2855b6e5022040e9959bcffdb7ce8f05fc2e3e923f9e01d1a23b764",
+     "record.json": "e272d5c822575a5eace2152666c54d0e077a5b976c1a67eadc4d0c81892933b9"
+    },
+    "val": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_00/val_predictions.csv",
+    "val_sha256": "9dc6a9a58f4dfcd9dcc88722de6dffe01c42b3753ac4451df236104ecc19e547"
+   },
+   {
+    "dir": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_01",
+    "service": false,
+    "drop": null,
+    "files": {
+     "model.pt": "1e89e4b477de63ccaf038e5aabd99c190a718c1e7c837089c0a00670b0d67272",
+     "record.json": "5d7bce6335df2e0444bb5a907d5dd6f8ff01eaa490451fed93486521ff982f13"
+    },
+    "val": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_01/val_predictions.csv",
+    "val_sha256": "9ba2de50167c1900eb36716bc0ccf67f12cad77472d4f51e384c5bcd7fce1123"
+   },
+   {
+    "dir": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_02",
+    "service": false,
+    "drop": null,
+    "files": {
+     "model.pt": "7c5e92ad546152602a11d99fa08efab480f811842953164da53fcc9e582832a4",
+     "record.json": "050276260e54663bb1983da97c4b360b937582823574d8900859cfe68b5fb3de"
+    },
+    "val": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_02/val_predictions.csv",
+    "val_sha256": "4f69230a7e37c072d835fe45e9ecfe03122f9ff6b8fb1d67ee5b93e0d7abba83"
+   },
+   {
+    "dir": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_03",
+    "service": false,
+    "drop": null,
+    "files": {
+     "model.pt": "e5d30dbb22c799d93cf74f652644ea45cafc76800f6a1434ccc3bcb7f2134218",
+     "record.json": "7e1e860dd62ca6fc6622cbe8f12e3490f8a9d0d647baefdd86a9d36b472b9d3c"
+    },
+    "val": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_03/val_predictions.csv",
+    "val_sha256": "e839a281d32df289ab322913d8404f5f4a6a25fd9f8fd949464b2cb8061dda81"
+   },
+   {
+    "dir": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_04",
+    "service": false,
+    "drop": null,
+    "files": {
+     "model.pt": "d3774cb403e0f0291bd91286993838ab50db6d9d8155667dc67f31cfe9d16258",
+     "record.json": "f452ffae27d7733e66baef609a8e5256bc501c26355c147053eec5646942ef51"
+    },
+    "val": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_04/val_predictions.csv",
+    "val_sha256": "d7b5173bc86e926df6b2086c57fce16000ff8cad54d1a40a32aec415e8c38371"
+   },
+   {
+    "dir": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_05",
+    "service": false,
+    "drop": null,
+    "files": {
+     "model.pt": "b87878cd3020eca3582befba444209ae88399c1d47774ff43fc4b56817381643",
+     "record.json": "c7a16b71e2d077bec2e6388e2913bf38f277af7c41a4b3c3801f04369d9ed036"
+    },
+    "val": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_05/val_predictions.csv",
+    "val_sha256": "6f421b1207ba610d7a75562ed049f16bea94fbecea14ab221430aae14c263443"
+   },
+   {
+    "dir": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_06",
+    "service": false,
+    "drop": null,
+    "files": {
+     "model.pt": "e9f47823b9a106f83426781acd93f4403fa6f6558553e4a54e1266b1bc591385",
+     "record.json": "1607f674f05fc4a51cba2bc8c0d6ecb8935692c9dba7555ff666fd813984ebff"
+    },
+    "val": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_06/val_predictions.csv",
+    "val_sha256": "25c2ab7c740a80d444014886b773d942561414a0e3fc09ab00c3f3c16a4aab55"
+   },
+   {
+    "dir": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_07",
+    "service": false,
+    "drop": null,
+    "files": {
+     "model.pt": "4ead3ece2b4479fbc1749706a268e6fdede7e76205b93f47d0731b2524722b13",
+     "record.json": "8b7f0a15ba9f4361ace392ca7a00f167f5ff97be81ef845879ce269ac1633726"
+    },
+    "val": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_07/val_predictions.csv",
+    "val_sha256": "c3da3ae8b94c4f5e551c4b378c9d23d82326a2afef692cb0d26d6dd0caae5e70"
+   },
+   {
+    "dir": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_08",
+    "service": false,
+    "drop": null,
+    "files": {
+     "model.pt": "9174832c7499f05b4cf6dd61a0daabf37640efcc3c81319c13487a11e9f6a9a5",
+     "record.json": "fdb1d9124c791c59f56593e209f6bd3df5c8ffc38c896b340f7d86495e91387a"
+    },
+    "val": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_08/val_predictions.csv",
+    "val_sha256": "98d577bd927641d3678cd7f254720d6477e1be6eb037234902b87d513d2ffcf0"
+   },
+   {
+    "dir": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_09",
+    "service": false,
+    "drop": null,
+    "files": {
+     "model.pt": "1c87f75f058740ebfa89c0d9d3e158097061a998dac5eac862577efdc7d53666",
+     "record.json": "144b8041f16bed2f33cf2e4914f2afda0ebbcd9a9dad8db11d833d6befc0911f"
+    },
+    "val": "runs/article_d2/random/noS/d2rdevu_fig3_1/dtcatgard/seed_09/val_predictions.csv",
+    "val_sha256": "c09b9a28f3bc0edd5ce811dfea58b6402f20e48eed751096e756a9b6aa2d702a"
+   }
+  ],
+  "dtcatgard_Sr_notime": [
+   {
+    "dir": "runs/article_d2/random/S_notime/d2rdevu_fig3_1/dtcatgard/seed_00",
+    "service": true,
+    "drop": "node:rule_age,node:mem_util,edge:flow_duration,edge:packets_per_flow,edge:bytes_per_flow",
+    "files": {
+     "model.pt": "871f09b479e2feb4426729b80f65dd173fb0f83ea670807bcddaf589c12f0f5d",
+     "record.json": "c0733ea70a137045f145dcf9b0cd6cd38562a2ff604939212ee19ab56d7c7aa2"
+    },
+    "val": "runs/article_d2/random/S_notime/d2rdevu_fig3_1/dtcatgard/seed_00/val_predictions.csv",
+    "val_sha256": "d482aea30d2cf22a8df9d235b5519b540354c8924df8bc5579bb408a5801293b"
+   },
+   {
+    "dir": "runs/article_d2/random/S_notime/d2rdevu_fig3_1/dtcatgard/seed_01",
+    "service": true,
+    "drop": "node:rule_age,node:mem_util,edge:flow_duration,edge:packets_per_flow,edge:bytes_per_flow",
+    "files": {
+     "model.pt": "5c82d9e0022a6f95822b77a6d3f46be1b2ca5bac51bb4fb180f68ccdf0f633b5",
+     "record.json": "f2499a0f7b089bc623e3a9e37acd6f5b7cd074daed958cbbf73336a58bc23b7e"
+    },
+    "val": "runs/article_d2/random/S_notime/d2rdevu_fig3_1/dtcatgard/seed_01/val_predictions.csv",
+    "val_sha256": "9761da527d42be29fe62a3f2c36f834d55f274c943892b719b0c653fa06d0863"
+   },
+   {
+    "dir": "runs/article_d2/random/S_notime/d2rdevu_fig3_1/dtcatgard/seed_02",
+    "service": true,
+    "drop": "node:rule_age,node:mem_util,edge:flow_duration,edge:packets_per_flow,edge:bytes_per_flow",
+    "files": {
+     "model.pt": "1c33c3214c9b9243beb177945829d679d8ccd355b90743378251c1d69b575821",
+     "record.json": "6bad667bd638ec4b0a0d2687b8b48abeeb36985be36761fc4380c327cba20ba7"
+    },
+    "val": "runs/article_d2/random/S_notime/d2rdevu_fig3_1/dtcatgard/seed_02/val_predictions.csv",
+    "val_sha256": "b2a83ffc501af290f00a946a8fae6b22e016e6a72653d23df829a09b3862de1f"
+   },
+   {
+    "dir": "runs/article_d2/random/S_notime/d2rdevu_fig3_1/dtcatgard/seed_03",
+    "service": true,
+    "drop": "node:rule_age,node:mem_util,edge:flow_duration,edge:packets_per_flow,edge:bytes_per_flow",
+    "files": {
+     "model.pt": "3a7d7df6804a5d6bdc90208bf2728d24d4850fef3795a2a3d3c962fbdbf8a0bf",
+     "record.json": "9745a4880824aafa14bbb004620597810133480af6056869c078d60b64449877"
+    },
+    "val": "runs/article_d2/random/S_notime/d2rdevu_fig3_1/dtcatgard/seed_03/val_predictions.csv",
+    "val_sha256": "768bce9bb4c6a8a2c064adc244de63986b9b396eecba8c823717b0dcb8c0fbc7"
+   },
+   {
+    "dir": "runs/article_d2/random/S_notime/d2rdevu_fig3_1/dtcatgard/seed_04",
+    "service": true,
+    "drop": "node:rule_age,node:mem_util,edge:flow_duration,edge:packets_per_flow,edge:bytes_per_flow",
+    "files": {
+     "model.pt": "b257bc10977b2f1e97bb42af0bf059a6959c88b230de907a79859d374fc9a566",
+     "record.json": "622f3213b8ea63acc32863cbe54ff2c95361259f4f40518dc4e6567ea91b1d03"
+    },
+    "val": "runs/article_d2/random/S_notime/d2rdevu_fig3_1/dtcatgard/seed_04/val_predictions.csv",
+    "val_sha256": "a7ed256b8e914d9bf4dabe6c03284cd0610e9a3e1b7d8c6dd8c71c32c288a1f9"
+   }
+  ]
+ },
+ "references": {
+  "flash": {
+   "file": "results/article_d2/flash/freeze/manifest.json",
+   "sha256": "057de784c8481d6557b9f8c9bd28dae19ebfc493e49e4561aaf9ec567861d11f",
+   "record_sha256": {
+    "dtcatgard_Sf": [
+     "79e56d70a89e98e0e05b54591e619cee8489ae8bd4e0785f3d16ac1912008dc0",
+     "c4a08457a077d1ce1364c26ad0ef47f5369e5240434b949cecea29300316892c",
+     "96d59d21b756bcc4fe5b6d2f0e63a710018913a5ec8a1f5c6708d5b3aa127fda",
+     "82bfbdff33ae81ad5a5db4434cb4d1dfdbb75c400321bb4aa5375cb5ae20c799",
+     "c61f4e537baecef625d96f4f99fd23812bc1492db191e6fdad290afba885f348",
+     "d20efd7416355861148fad6cb3cb5fd24dd2c434862806ca7a65e1f81b7d585e",
+     "5b8e03663735161f9237c4f1645d578a18bf64c2c32295cf07899fc08ca14925",
+     "3d427a0635ea51a71d65f20a5bb92aabc2fa8601f8787c1aa1cb3400e07bf623",
+     "3591df43ca8c5dcc5dd05ad2283729163a1b1badfacc458ff02dccf4621c90e2",
+     "6747c71509f4fe5cf8115ba3ae248e0f249210574dae25e2fb5647700ab29a90"
+    ],
+    "dtcatgard_noSf": [
+     "4f41c9faf8e2b65600d58401da9a93cb2e3fb393adbfc8c796e85a25d278d233",
+     "bacdd9662e0094402be75f000ffe37eebca97ec610980b349bb3c91329ff9b9d",
+     "2ced97bdfa3fd9c2b99706fde8c356d1eb5c96ad15241666908116a768772f22",
+     "fff8f86de6f6c9e2b514ac801193d9ffd212a954ad7e26345f888835303c9783",
+     "0496396187cc363ac260cbb095163f5f67ee5d7c3435096ac171393588b34018",
+     "f38e0fe6005673c241ef6f244d155fd5b065f64a4979ea92d3f0a63b58cf6b92",
+     "fbe23e8a76b6f6800efc475b5c7cc29d197027438dfa3c892046592729936971",
+     "1257887063a5a703f1f5975432fdab6982cc1aac7403a9e677fc677fbf9dc1ac",
+     "acebf5658cc65feef20436416eca3ac019a428c42d007750279168517bc59952",
+     "7b874dd9d50468696ac946aeb1c4c2b02e11b6fc16faa5cb18e246b07a70467c"
+    ]
+   }
+  },
+  "d2": {
+   "file": "results/article_d2/freeze/manifest.json",
+   "sha256": "6b90de84c2ddf7f1a08e7178bfb2d3a1c6e3749a9bd928f42eaf109cc1f10ee1",
+   "record_sha256": {
+    "dtcatgard_S": [
+     "738d6b46bff51f361ace4f4f00488e980458040478a134f4b1373ceaa3c8a074",
+     "f8a23ac226eab9c5a4f18b0b8221245436d2ff590b17e6faffb967649b271396",
+     "393d4cbf51a571e06cbb656990fad4dea2ca41b1b3fb4352763b47fdd4a9e22a",
+     "70e9e88dfeb82bb5aa2abb592cc79c200b20829b87f460b34cfbd37a34e59caf",
+     "08d24c1e8d2a2c57014507fc7845cb45e0c26dbb42df8a36c6b5220604358ff8",
+     "995cdf0f089adc4e7b22a93c53f7c95794a2853d22c275c6969254e20388a36c",
+     "4b9e6be204b95b02ca67ff6685518619be477b33f08bdf6dc0218c283e4f2272",
+     "adf07339bca5f2ad968b319d32e46f53975b2da784937d0c09dea3724ad668c1",
+     "22d5bb016fe9a277de84dd54f4a63d0afa2fac8e3f23650b9e0c7301ebb1bde6",
+     "41a374b04f21f06abecbc9173d3c244f9f02f89d4be999a8e9b2e46d45038947"
+    ],
+    "dtcatgard_noS": [
+     "b4b344c92ab122a43886a25b6f66f8383f6f3f284263a5f91d33bb68a69e07e5",
+     "34b50760ac538e2f498707409e554e207d5952e0daaf98fb42174af4a2f69ac9",
+     "ba53b660f22182b348060e6929f28394c159f6262f380774c9dbdd605cc0602d",
+     "1307f0a59a264e87e3707a3240d3437a4777d2853e74de16703caff59af90325",
+     "5cff079b128ea421f2151541fb3f015c90a0c3957ab47fedc4353cd13eeb3074",
+     "ddc04be760e1ad4259df5b7e0ebd67bd77754f38a231c728d261ac2a8f369daf",
+     "eae2649934343939c5d1225d1fece5dfab0ed8b4a792d83c41a7122846137a3e",
+     "7d70b1b41fc84ff5f8a5c7e85b76cb613c4243963068f7d2f81d9324ed9bd1ea",
+     "6996954929ae2ac6847ad973099989bec8a95caffb39237a7a9ed491c78ad0cc",
+     "e1afeab2bf0a59d9193879f2b9b410c23777964b820d89c87c95200cdd8b0c1e"
+    ],
+    "lowo_S": [
+     "a8d45ea5281e5ff64751d3b1e9cec4e37143a2f5d0765228c0867b7d77f760cc",
+     "56815f11b281c86d3a0c280dbcc6b980da2615665875df85f0659e6c29fb2833",
+     "92c3a3e22763e5d5b5d6a6667a96dfa1f1801b72346ab2fedcdda92a7eb7403f",
+     "68e61d37479c0df885d947aeae9faaa2436b02b258c5f560a8cc40b347f2b863",
+     "f5d9949b1aab31901ed0a0431230e51eafe80686324cf53fca2c3cf23150c813"
+    ],
+    "lowo_noS": [
+     "d1cc5a376ec0c83864ba65849cf18f33bcd1b12d82a81b50de3774c5df7b4411",
+     "8ab638adb22226990905733711b8538256e8e425ee6124b4f5b0796e4e8f51c2",
+     "2d60f24a9b8ddfd8a10484f2650ae76aa5a9ba446daa89d9e7349e3d2b8fa1bc",
+     "b42e97dc33c3feee7868624583820b3947f53d1dd3f98ce6b617a256592859da",
+     "f5c52b2e0ce00113600ffd462a0844081ba495d1ab93c0a91013a84e8a64e463"
+    ],
+    "hgb_S": [
+     "281b4c65f13fa25c36896e4baaf075b123bdfc492eee47d5bcc7b9a58c944aa9",
+     "bbb3fd5092991f2a4ad6cf3d336924948be9a688e641a0b717cff080c3234221",
+     "e73938c92630239148df96cbe77d72276d0387315eaee5fd146c42f7181f154a",
+     "51b8b1445f89eb6882ed224c412c4fb101b8bc5ca7f13de577671ee94a68948c",
+     "1df97fb543ca79a102f7ed9f2ed47900f6121cfeaacdb5521b2664e8c8da49cb"
+    ],
+    "hgb_noS": [
+     "5e9c02c7e814cd328706af12f3177e1400bd2a80f2d7c79e06d07430e9ea6459",
+     "84db6cf1169461eb3840b2e99768f1aaf16b6603c00f44187975f6c6a57bd6ef",
+     "2ca8e6d73f0856233ea652c5eb64ae2ee940eb7a1d3d700ca24c18fdd5aa5678",
+     "61317a7d66a694013a934fcd9d88bea064cbcf340511ff59e7478092ff374dee",
+     "4a8f1aeba266c189c24a231e9beff850a462169c9a79fb6bd4a8b4748d9d2515"
+    ],
+    "ae_S": [
+     "c8dcdc1903dd27b46d38190ce751ccbfde9ece49c8fd3e4a5ae53d6f7c9b3cdc",
+     "2519f0b817734a7fa18b53feb116a7cbccb282656217aab5549a6d498b301ebd",
+     "a25e3dac50fe8b399a561fb3e88ba2da5ca43791d64d6bab7ce1d5825ff8cf4c",
+     "1c56becb790b561c981db784905190d31bcb098dbae1e8166f8105085cdd444e",
+     "a365abe02d1351622b90f3034a904c9d1a046e16ef3c602dc5d2521482e9514c"
+    ],
+    "article": [
+     "156cffa013a64954e1b8d5b9d2a744a608f930bc2940e87a3107ed5e7d36693c",
+     "24e6d8d0e01dc53a70f0f49f73a0e86a86400e2619c282af8e948a1f69e7393d",
+     "de4a5f66ac15d3251e67a2b2e7e1e5ad2749a7003f200d91de9ac6216149c3bd",
+     "8857b72daf56a51a3b0866f41bc07c2173cf4af5dfdda88821ac5912f187fa24",
+     "0735e7f4208b0504723dfd52806e6380c8fe4ae095a99f497f091ead18e1631d",
+     "774d3708254deb0dff174019a48a7e848b90b1b34b5b1af1ae573391a960cf9c",
+     "b9928faeff2e5f9dfc4cf233bff0860686f912de88677d4d005eabf9c2b0e837",
+     "efb8308cfd4e026c43f6d7d26508a3eff3c30df8bbb4e4a851982f6ce818294f",
+     "9368ab39cfe1f212640e8052c65edc542fe806d1474c5f70af2cfc10db03a27e",
+     "c6b7f66a5c7feb97bce62f8d2d6482ee7c9e942c561309d38645bda268b2e711"
+    ]
+   }
+  }
+ },
+ "rule_thresholds": {
+  "file": "results/article_d2/random/rule_thresholds.json",
+  "sha256": "c927bc1beb147bc0e843c4c69cb4067d272365f1a99e7877b5932bceaeb99ce1",
+  "values": {
+   "fpr1": 1.0,
+   "fpr01": 1.0,
+   "matched": 1.0,
+   "val_normal_windows": 131679,
+   "val_flash_windows": 10816,
+   "dataset": "d2rdevu_fig3_1",
+   "dataset_fingerprint": "5ac060058543a31344fd8243cb4ce78d30a5befacace9ee9d15c480affa3a93d"
+  }
+ },
+ "bases_thresholds": {
+  "file": "results/article_d2/bases_thresholds.json",
+  "sha256": "27bf4a7f39b7c9b31111c012416c78a62cea2b189b5a05788ce6cfb2cd3ae5c6",
+  "values": {
+   "rule_s": {
+    "0.01": 0.5,
+    "0.001": 0.5
+   },
+   "binding": {
+    "0.01": 0.5,
+    "0.001": 0.5
+   },
+   "rule_refl": {
+    "0.01": 0.0,
+    "0.001": 0.0
+   },
+   "rule_refl_val_normal_windows": 69938,
+   "dataset": "d2dev_fig3_1",
+   "dataset_fingerprint": "6fb5f6f5f7f7a40a46aebec87d309a60faed342c1c195ca866dcdfdef70cc7cf"
+  }
+ },
+ "datasets": {
+  "d2rdevu": {
+   "dir": "data/d2rdevu_fig3_1",
+   "files": {
+    "ticks.npz": "6b11eabdb88fa21bbdc9a681001defdb47447035c3b4048f5bc9e0c37479e171",
+    "meta.json": "0dabb7c81e37cacc0133490db64b9dfdce7b654e85e7e5366b648852e65e6ad0",
+    "d2_build.json": "660d6f5ac2c4090ddbebed8ee77c3752f0223f2915bf5f825b3d40e72f6da2f6"
+   }
+  },
+  "d2rfresh": {
+   "dir": "data/d2rfresh_fig3_1",
+   "files": {
+    "ticks.npz": "bb67820fbb477ce46b2575695e7fc96f2226f821e9c991ff05ed5da6f73da442",
+    "meta.json": "849fed7241569abee8caec76a29cdacdb16daac37c8e2c49b32daa2b6f792193",
+    "d2_build.json": "fe3c1eec361370a95c90993a4daeb026747341914b60024fbf5d5f4666c74a03"
+   }
+  }
+ },
+ "scenario_sha256": {
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1401": "db6d37bbceb12a124d34d199d9678f067d8e9cc38e153bbb8890032009b9cb87",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1402": "014b963cc00e8a3da20116203d6e2c71475cc2c892e9c43fdccb471fef70a9f3",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1403": "741f31e48f1df0c9bc900163e5f036087a5c362493448841f1d4ed75c9b57744",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1404": "4e818e48664fcf624831a60d5f6816917a0c250e7cb8e58403d85cf403a8df67",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1405": "45ee7560a649c78a3b16502dab2021de5ee8600dec91b1705ae85cd2a59516d6",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1406": "02f0feb66ba206d7c877cc7d86fafb966af41cef6400ec20dbfab0129664793c",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1407": "f2dad79147add9d803cafc452782a72bf858aeaa96b87c3611b9dbedb023a8eb",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1408": "f257861107b1788beb96a27df1652c744ca5b46a373cff9061b02a86b16ff92f",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1409": "761bf1a5488371ba023cc9c394df21c980e0c554388304569213ec69de7518cc",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1410": "6b910e2df6629d767841894959c88920a4d248a2d207598e72bfe3b2161f3138",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1411": "cac4c587039a69c9c59f3075d40263b10e310c0bb61a4c0de96c840d6507321d",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1412": "9eabc46707d64ad9bb20a80e1c4f1c9951844fa1953ae94905588a176772b9b5",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1413": "0fafc87b45cfc0cbd662c86b34458328a8a24748493526dcf35bd3072fb436ae",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1414": "239ef691ef85a0572dd94390257c7bfd40eddf306a6f25ccfb26d2af02df1a20",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1415": "9fda7d349d1159affa31380a7a2b42156bb96d8419b21df276b2b492dcc4a236",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1416": "228eb18e5481eb564ec624540e9bc8ca38a587a837b488924b7523faaef531ad",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1417": "e704d43a802278f91029de75eb753617d17367ba02a064a39300be246f12c915",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1418": "6d4f47d85e115519747ccee01dabeff9574f3b9cf4d901c4b6aa20f471ff0333",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1419": "9100a45c61b5ef8391b6ae2a6f9c889ea87757919e482f94717d935625a2dfc8",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1420": "a0901e4e29e984f263af31af8588ed6e59723828194c1aa7ef56c959815eb101",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1421": "08614735026b320a1cbe923f35c92f083f57fcf113bf3cd11f432feea84555cb",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1422": "21daf742ea59638098fc51dc3fc2787a99f6fdabfd87bc79e237a700dbb6f9bc",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1423": "f7e9008b69d9ecb9717837522e24f288fbbddcaaa8065c932a7eacfe0c5df95d",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1424": "66df12858b781b87078e5660c071fdc31cb8f734b1fd848693bdc2891ab8a5d7",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1425": "c9a037799f118a3fcc94f7b597feaeff0f02bca174894bf5a709095ae99c5f1b",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1426": "9447c7bbbd737a4c79d00b23ae245bd4c3fd245d6805802cbd4ec56922ad3885",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1427": "b9466a0c399046286fac92a7bda0e257863f1836427b41221ea8a08cc67ea67f",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1428": "0b1657d7c48448b0007f2cf21f77d939a482d9ada52580ab66eb99e5213545f2",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1429": "012202e44987f643d912d911bab85c3fbc0064208ccd741928eb059a69f30aef",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1430": "1caf3660503f4108598b70a110178e18f382cd7505615131e65f892bdf0d6a71",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1431": "4139f693604d61e1c0d292b85e425e5e07ba989be34efcc8cc0c77b9d75e35ac",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1432": "6beca94f204316663d4783badbfe242119482c69e9e97156dce9e5b125f88a8b",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1433": "336b52a83661cbcdf13d7dd0a93590c9d4cb2c83a183570e8bb159be4398179e",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1434": "00a10aa8b0e24558c0cfc335ff4948a3ce358b989a25c2cada611e16c26b5f74",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1435": "5a63311eee4a1daaed69b803e19110ddd7837745e166af2f93bd47be0e4caf06",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2dev/r1436": "f1a122ba25267de9dec9aa45f09148c41c52e5e8228b194ae8349722cb44fafc",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2101": "0014276db63b3b4a0c63e57a925920d0386c1ff665d3948f90a2a3ecae7f082e",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2102": "81a2ce46c14a075316f0a6b61388918d20326be4ca313ff256ea55aa56f3a429",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2103": "fd4d0b998a284e01c5e7636732233b9f18bf63c53752713022bc7229a3ade6b1",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2104": "37820907ffbdd035444f6da175c9acc6a53b889461f2c5508253014dbd320ae5",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2105": "366e474e01ec91de4f779f2dcfc783b6a0ff73e7178eaec8882c9069137c42b6",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2106": "f6c94b3c604b7c53b31cfef791e43429c0fac702bb120b9613649dce5a4c4c54",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2107": "4611129bc5a0a2254697f8ec2e2f761151e986955cf4f9d86aff49f2bd97684b",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2108": "3bbf727078d436f701a7ae8da8e8d2862ebb1ba1d687b2f4101c15c1b25b22c7",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2109": "b54b59e7aa6ec0549f675d67f5c6f8eebdf3b42de16ea883615af403328d0c16",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2110": "71af7aa3971a2d857516c739328b4b2424a3cf51b201ba0e2c61eefecda7d9f9",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2111": "4643c00b5ada7d78e937a99f22a09218239d45829413da27b255252b0066a9f8",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2112": "b0781bec2cd6a7d0bc86bb5d8285932caae6a81ed4a1ce2bb06023f6ae42405f",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2113": "330e9bd68030f72050a98be6590d09db7de37e8169dd12e71050e308009f12c4",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2114": "764343c1b28eb7e9e1f3fd7dda6be3ced97f6d47bd768d57802fe0b62a0986dc",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2115": "526e1f830cad22ca842ac015e73e474589dd7f8b8ebeac8caecfcf9816d79cc0",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2116": "df0f3bd73ac8bf787637389bc3d9ecf0cfde6b2791a451f7e22a927ba512aa28",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2117": "a2659817275de0e15d440ab045874f62428a43aac3d86ede1ff48a53b963254f",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2118": "eb392854b059481d9c26bd1bae576baf309d837c1890c707bf5835e623fe4597",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2119": "c438d3d9eecbc559ad9a0e168cdcf3b6c5ad5daec20fcf8ec300badefeefb7bf",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2120": "2db67433e6890626bfb5d1948c4c238978e3a4c5930eecff4df85fc353de95eb",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2121": "9e7c44c51fbf3d7f1cbbba76f192a1e4370ac9401e9236560688ceee0beef13c",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2122": "76f5d22453a19a07cf5f5900071a0271a1e15f5c236376ecd55bd4583889be1a",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2123": "4c1959113d3614ab2d19bb9bf30f6013b30e510ebf7296583062aa706a8a83aa",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rdev/r2124": "1148bc5af7abf52b4d552ee4994403cafeb04d21511bab5e8b98251412aa4244",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2201": "0518e0822eeb5bb83ef02bd355e452f91454f61ea88bb1b8f09bfaf2c3109375",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2202": "8659fc6f3d0b8ee450a68861e192dedf67db48d7ed73d51a3e516c7138ded054",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2203": "c98f33da655f3033e4ba40dfc3ddd8476440324f7c01efe69842d7983327c7f4",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2204": "169f7512d86ea990860c51c43a3d8d9f2e1cab0940ab237d97cd32a3be499b62",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2205": "ec881dd92d7c6392450b88d9528bb1e32ca88b181b3ab0da44280348f8b2e1d7",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2206": "6dd9087d0e68bccbd5c36b6c62bd83836862eae4aa18d93f77ad8e74202ec0ea",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2207": "9bf04c61702d335327cddfad887b43e2951d04e529f8cbb0dda753efd19764e2",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2208": "11c0e4991fa16e782e5ce2d317c9feb0ffbe109fb78c987ea4f56fe8804038bf",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2209": "d5fa08f545fdf77fea4ddfab489efe95a019e9ecd87a4f5e146e32f72214ee93",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2210": "825d40995f09e264fcffbbc5c25bdab27b446ce5e7e27813972a7fe2ec9b9bf2",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2211": "7325f9ab6ae2ad52985002fa0d4c0084b07c541a998d1ccc7263b70cd66fb627",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2212": "9b9cfd4e7a4b207bf7d2eb5790d1afd2f2197dc85a97a24853e8055f6150b4de",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2213": "d9c5575cc4fc672d5b08271e0708b6d38813bff4924e4d4a74176b0cb90be1ca",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2214": "c4a3d60ceff916dc8e7fc78baa11f6d68fd4921be71f1512b5f9f5027dbfe005",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2215": "0d87cef70fdaccdcbbb19624b5dc64d89e573586923cc0dc23f8649a830ce5b6",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2216": "668015cdc71b273bdc1844c639d4a94c1717202e1b98992f7fff4065fe5479cd",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2217": "3d91a75335580e0e6c8146b8049139afae15d5dd362acd3341bb123da39a4b77",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2218": "52bc9960f016a11858ae352accae4b8966e3dea6dc62e7a199e90e58bc1a89c0",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2219": "b03725f3c06f36d7368f608ddcd927dc65df37681475089dd379e40ae4810273",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2220": "0c0bbf6afc640897edcfd32bb438d97513d6ae63a29474126bcd5b4637909e40",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2221": "d7c6e4e06c0c0371e61c59bd9a07c9132ddbcbffd6282e7c7b7630c1c92e6b9a",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2222": "4d2a3f89aa1ce26dd70b2b646c582a0b8c7badb03aaed66657c2cb8b500270b8",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2223": "1414bdb91e91fd59e970d01ed439e0a7ca7b4ef38e74211e3afa9015f5c680dc",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2224": "b7144a75cab40eba34ea9fe7c7838179431cfdd6c7ff3063337447ee5027fac8",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2225": "5dd3faefcfbbbc78722d93aba05f149969a638f326411031675994cca27c281d",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2226": "eaca83d2c4ad4d0bb752fc9feb8be60bbd10374b48da4c2b8264ed30fc52c1e6",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2227": "6157c35f2065b4189cad913ad1c71f0b0a254a47462290a3dccc091cf99d3069",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2228": "97a1e80b97743c0557e78f8b6b3111106e5e86e1b747d6d2bb07a840557f8fb6",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2229": "b82b12e047b4f5cfe400c3936b2cc2d45dc84a39a3996f085ac506604118913d",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2230": "9801280ebcb7b15f7a357d6470912cef8ff13815b3e8891c7eead30b32d9132f",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2231": "a8b106a1236d51560f622abc04b2256c2be245d09c4e8adf783ad79e6c8f7f13",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2232": "5f57c7430a81838151a7aeada673dd1650c3f4d2235fb85b6d8c2b637efffb52",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2233": "addf3a3322b496f4f116455d6cbbbe486f35096915de150fed94c9056c4a017f",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2234": "80fdb6777f52060f6f8166217d71350d29a0587ed6ff666fae815507644a15b8",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2235": "9c1e6334f8441bde823498838a1a501120bc6e77915895ba3ecb8c5820733ee0",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2236": "bafe5c34e84c5ca628a29b5d76cf4a9b4ea374fb3f641464697172898250f192",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2237": "632a113fb376fd4a6384cf59a4e21ac7c60db5e036b4be33d32a818b7a912a75",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2238": "7a5e38a338be6cfd9fc3b4de275b03ba519fea65171860c0700aceccf9bfdcb2",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2239": "5e752ece18e4bf88389dd83ea871d42c1bc319daadb1a5c518b91f2e51d96a04",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2240": "d5e5ac60adeac8532d36de414bf2bf86aaf2a5c7c3f22bc5a90432f578902423",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2241": "9c405e4d31e73a44cbed0142b0b6d4e886264612e629d10bc8ec1f5d8182177c",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2242": "14971514f0d3b6661c915b2c55ed883b7e772178cecf31e3f76411f8020c8b50",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2243": "3c6cff16cd9200417b58af5be525c2a4abb6474e0283f123cf6fe95750fccec3",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2244": "c5d00c60bbcc12b70db1a649e6a6789dd829ca9b4f45e3c4f8f4ecf3c674d1c6",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2245": "94b237afcb8e657b7731425948b793693179b2631bb57d621b259106d37d4e8d",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2246": "d4144565842c5c8e01fbd5f004b9b2d05fdd2336eb7cdfd2a4f411dc7a92cca4",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2247": "302c4aa9eee2fe720a45d277b3af4df85b1728d61a03405192af9dc802f747c3",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2248": "461937e9d87b97ae26f0483e7f684e7a1a70b1c35c5e9fc579fe130275a0654c",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2249": "e00533067233bde8d41ea2cccacce1b2bc40ff1e6e1ce2a08369b796b4d6a05c",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2250": "c5fb15a402885b4cdc3213495b638890e6513faa936c1e49cc526572251a01d2",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2251": "8b58caf8e58843b1560a175ee1a8b42515aa5cf07d9dd9eb3340df4b58aec792",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2252": "052cc34260c099a71c1a1f7a5c77d1df6e86d25024c79760637806d1c4604a94",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2253": "f8283aac1ebe359eebd10762027acb4c0236bd4d11cc0cfdd4f2e55dd0257c34",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2254": "42fe03f28b9813fd7def4cf2200a252fb1eba7bc20337bf744ceaf7e62edddcc",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2255": "ccf14a6a5ebfedb103d43cfa7175bb5f34f24a7b3c9ffa82bcb163ad916ce2e8",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2256": "ab81115b8c6da34134d648aab7613b9563f8b64dee709e73c926801d5a22b7f4",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2257": "d0aab58a12c43fa42ea9f674e349a4982ecf2e449a3b871e5b010d5078bc4388",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2258": "83f53df358417518fe1da6dbdf0a23ab105a196d748a0cd76e89d79165eaaa62",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2259": "e39639877dcc17dd6bae995fbfab3f707d50759d33af139ece98554f7433ed29",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2260": "9004f132a64aad2b515c68f8fdfc236c8c70faf50234ff5f10813081f819119a",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2261": "6c9c5b480b9667a1e73dc1a14083872c0604c78c0c43491584e8e420c3e4886b",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2262": "7512dea8f79ffe04146cd44108246e472b33076b48f46a2f6638d2e3994e5fe8",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2263": "d006934b55c1e7184f1cfbd7b6a54abee4049f07c242e15fc3c8c598c13142c2",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2264": "33c584baf276294eb1895560b456a9589f9a3cadb591d82163f3b586191629bf",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2265": "ff01ec0dec2ebcd3bb14d7bc9ef096b13cc4188c577311e2621c090fa2a22bab",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2266": "d735b2e7184ead16a422478873a2a31c38612825d758ad2c6c4d37285d10877b",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2267": "4199b04f48e6efa08cccbdd0f32d7d969bfeaa7349b96b0ba144527e4b4cc91f",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2268": "9032f91089ac2249bd8200a8c290145d0519d39ccf06011953b6fcaab90edff1",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2269": "dd43e4a804d4cefb9c21ff5679ce1f099bfffe4d77e7a842be6235948f3be710",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2270": "51fd68471bb224a0419bd396e49194b3be7203cc63ec32ae46ea4c685dc446ef",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2271": "bb3e7a8132fd045d27ed0adc1476786eea176419b9d8ba35c913c19c2c264476",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2272": "a42fcba093299bacc4ddf0a43847e54baa5991c0a3b071130e374343d6cb7e81",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2273": "52db93b39e1be17ee0b7c2cd596440ba23a547c34e9e401cbf2b29740b9be93d",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2274": "fa6381dac87b37f726855d8669d4334b452c099b906ae1f8492336bae207e013",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2275": "ac453069ddca51946db52898f77a978093e5f63c4c5393fc49248d521b2e9297",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2276": "9c36cb971a3b2e2078c50ed8072af5cee7ff6a13446807c21f22415343b389d2",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2277": "4839a8ad4c89665106ffca6d8c8d8909af24170c17cda86016a94a7b11d3729d",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2278": "233cf2d145bdbaaa05063d44238956cdd4f39bfba89005108f0f48ddef9e8fd8",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2279": "4ffb115b8eb2bfccd3520cca84204b145dcc291d3ad5fa22efa441a352144845",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2280": "1f525f0726292421215305e4fa7419c9cf43f6208ba0da3daf2ce69d906c9003",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2281": "b0d696f7818faac666b066f3eeca258b37594577e706c56455fb6baa356c1b32",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2282": "53ca837ff641fed23cdaa11abe784819ad751bc04350526c58bcb10ecbc6925f",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2283": "503a124400f8a882ccd0c8d13861bc038a3e3339fff377c1fae652bc3123e1b3",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2284": "98eab62362b2eb6d1711b3ab342f579f34a7a429f36bf2eafe63e0139f376237",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2285": "c683939b7d7c8a6af5586533ae2f2a53c12375b56f1526e011e29a5182e746ed",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2286": "15ac632822bfd3866c7df25049a0d4c52e9b4ebeb530bcc8aaab5d360107bdeb",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2287": "77bacce1b83a504be0ddb568394cc74a4807aa178e6459c8c2b51c93f82d7298",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2288": "e46f0796f6c4c7f2fbf56ea554f6d5571cb33954c972f1b98ee5e73411c13d3c",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2289": "d7dbb773edc3986ed7d39624dae29e1a26dabcecf92664e93f962a008342d1de",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2290": "896a089e99db658bc2a11733de7bbf34c0645d2e0f966e4f09a7ebb5d7e001d9",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2291": "f9313300fb1bd258885033402c71996daf857068fef6ee58504241ade93b3e39",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2292": "253461dcb5cc2c81da7ad4e90d004e3d63b3d49041d2bb60fa804f990928fc4f",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2293": "52e9047401f80c68315dbde052c429ee3180a638a9fccf1727964a30c2b25dc7",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2294": "4728243fafcbb107dbcf0a011b636c564ac5a0100e3bda211d07fe3819115fc6",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2295": "f4b26c8e07dab268b2a5621487434545593edf031c446c57effed3d638d82101",
+  "/home/bshyryn/DT-CATGARD-d2/runs/article_d2/replay/d2rfresh/r2296": "b098da26e9bdf86a8d57f7cc11200ead71565faa7f9d7f12f64a0924b81922c8"
+ },
+ "git_head_before_freeze_commit": "7c9a61f9a5cf41a0db73a2d52c9353a5df879c74",
+ "code_sha256": {
+  "src/dt_catgard/__init__.py": "4943d18758e1d6f8a30e7543bf2f8e066cf09f694d61d47888a1ab35bf34a726",
+  "src/dt_catgard/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+  "src/dt_catgard/article/__init__.py": "ffa1c45548f2c058107c29d18d383a73ac00e46b809d25a6e06464babe6bf4c9",
+  "src/dt_catgard/article/apply.py": "3997dd2930b20e83778f507d4ca0e7a91d1bd151fd3083062ea5402ea0c4885f",
+  "src/dt_catgard/article/baselines.py": "5671932c032bbe948916a23295c345c27f5cfa26dd27de8042f4729fb2323f24",
+  "src/dt_catgard/article/fresh_eval.py": "5de2967da033dad289c2372159bfe9e6aafcce1594e87e80def2c7a0e0f8c3c7",
+  "src/dt_catgard/article/measures.py": "1b610eed2f316dfbe5be295867e517245887702a486649538cca6a1a6efcb72d",
+  "src/dt_catgard/article/r2_compare.py": "10ce7b8733d039d0339399d34ccb950238cb4854db63c496a637b3ea58523666",
+  "src/dt_catgard/article/response_cd.py": "a6aa3b7f0c762eb8ad27fa9e38b0e47bb8af666baa25e3e3a824b4d23c48ba45",
+  "src/dt_catgard/article/response_measures.py": "4d36f55df0cdabf1b18b6c1903d2a99a906759e33db2326a846101b5c085eb44",
+  "src/dt_catgard/article/search.py": "abc7a606caf0c3264be1c26fd24741b5143b30eae1e31ad245e013380e5422dc",
+  "src/dt_catgard/calibration/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "src/dt_catgard/calibration/calibrate.py": "76cf5ce52c02cab7dd82faa11afa5fc513d2d96878a82d44cb1685563eac8dea",
+  "src/dt_catgard/calibration/metrics.py": "34e3e0b0f506b73704ecba548efb09c0fcb03811869b0dc0a1f2eb9f29b31977",
+  "src/dt_catgard/cli.py": "32371a04baac6f9d7b6972d2c6c56851d8481845470d035d2029ecb2ef8b15ee",
+  "src/dt_catgard/collector/__init__.py": "baa0d29fecb542a2db22609d4e5db14e8dde2be0fd772436c9503162fcaa2b0d",
+  "src/dt_catgard/collector/features.py": "07e2e95a9b97faa5925c9651d228a7264ab97abe148f8d6b8ce8901c5f6c3040",
+  "src/dt_catgard/collector/flowpool.py": "0b66e5bcecce2b8174e8a91212dc01efffd695e45ff2bf90d5bfe8a0c50dfca6",
+  "src/dt_catgard/collector/inventory.py": "6955d9dcfcf1a56cbe15c04ce3fb76f71fb04635eadf76e90653f64ab760c492",
+  "src/dt_catgard/collector/labels.py": "087efbe7621fb9a4fbc8f4cd29e4f5fba4257bd972cc4a1cf97cdb8c165435ac",
+  "src/dt_catgard/collector/ofbin.py": "69edaa5cb6e276a5879485cb12d7daf5ed17a254cb066e1973a8b30f2481f065",
+  "src/dt_catgard/collector/receiver.py": "8f6f01753bd0d79b33355cd5b1fcbdbe42a8d1fe31225d2604452e3574893adc",
+  "src/dt_catgard/collector/service.py": "4393ccf68c22479b4da4ce54f9890a9eb1928e63125166d4f24ed946b0b942bb",
+  "src/dt_catgard/collector/snapshot.py": "3a797d2bd210660008f915d7857f43b7dca3d6ddf75486870da716c11f4b4cfd",
+  "src/dt_catgard/config.py": "813ee5e2d2238da5ec624771a3a0962f668026de9d56bcc1589cac5f9430abb9",
+  "src/dt_catgard/data/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "src/dt_catgard/data/build.py": "fdd78054088e569bbd1a89a48bd1b04a6d456ab6a5b731d10dd4f1113d28a79c",
+  "src/dt_catgard/data/check.py": "a2351795d1870bf9454ec12caf50b481a2cb9260969fdff44bfb6ac76a2eb1b7",
+  "src/dt_catgard/data/stand.py": "b0c8461623a505ff8e62bb90771900a1eb5cdb1ddb24de520e1f4f5591ebe39f",
+  "src/dt_catgard/data/store.py": "26992869cc030c1d35cd003c730043446cc751eca19310817a5f987cf8c3efcc",
+  "src/dt_catgard/data/synthetic.py": "8287f84af7cfcf569e6587f40a3e383ff126c38964d59b8c59a7e99a8f80cc1e",
+  "src/dt_catgard/data/windows.py": "d293748344cd4cea1345f3416bd29eafc92d6338b7f57f1f7269b6f844799b3a",
+  "src/dt_catgard/experiments/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "src/dt_catgard/experiments/ablation.py": "9b74f46d36555645b7f97f0f29f318d24c1c6b7664961955443d01435236968d",
+  "src/dt_catgard/experiments/heldout.py": "8ed3342f18819fa420018a06bdde25b899b35816d6a919fc477da6c2344fc389",
+  "src/dt_catgard/experiments/latency.py": "110fc545c4af4647f195a81e671b6766b91dee2da85d92d0d5d968b98d6a2864",
+  "src/dt_catgard/experiments/online_stand.py": "99d6094c2cbd1c979af89db42ecb2f3dc1a375038f93818c58b6582986403c4e",
+  "src/dt_catgard/experiments/report.py": "8e116be1253ec53a6099359665f7ad15cd341bce5e2add5d713086a5e020bdc6",
+  "src/dt_catgard/experiments/response_bench.py": "4653e17dce83fac4c07c9d2268e4278e13d7d95df27596755e73aad081545273",
+  "src/dt_catgard/experiments/response_stand.py": "41dfc1ac4df51f77ada796e24865c720e416e3131d2f4a87804033d36a604ebd",
+  "src/dt_catgard/experiments/robustness.py": "3405cbcdd174d3d65d58bc5cae5457b45ea046273aca7822e94595ec760c413d",
+  "src/dt_catgard/experiments/significance.py": "e88aab111ea428d0cc1d29f60c58368d11993b2ae7ca1fdbacce156cafde9f33",
+  "src/dt_catgard/figures/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "src/dt_catgard/figures/plots.py": "3a7a414020c8b5dbc63a16fc57d19a8beafa3dc0a129965e10d59ab7643bc38c",
+  "src/dt_catgard/models/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "src/dt_catgard/models/baselines.py": "1c164f1001d4d3ddc6c78327b209926d66d5d7c76a43fe3edf7b42ffe9256d0c",
+  "src/dt_catgard/models/detector.py": "3862150b7645b2aec6b043484907e338f0333944c6ee37a162fa63a23e30c34f",
+  "src/dt_catgard/models/layers.py": "eb44bcbdf6259d724f9e7c7a3a3f7511b6e0e6fbde18b7af18c7a992815a3e20",
+  "src/dt_catgard/models/losses.py": "f3849e7864b3c6a5ba83110e561c538e532dcd0e48054b3473dfc0abdd558777",
+  "src/dt_catgard/pipeline/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "src/dt_catgard/pipeline/online.py": "0976b42969301b64fe1c3d457d92710225f08947d4bc6dac2c4332d4117a6e8f",
+  "src/dt_catgard/pipeline/response_adapter.py": "1efda5415a79c717ba77650591dfb15f4ff8ed948b34b1a1d5fc0c916f60fff1",
+  "src/dt_catgard/response/__init__.py": "71ea14c47e7ca375c00d679fd7fab2206c790e94722d86490df0cdc073fe9cb9",
+  "src/dt_catgard/response/adapter.py": "200c217c4cfd93012efc0784f5e6af0eb4221cebcc0fa38d6b098b1747637b3b",
+  "src/dt_catgard/response/baselines.py": "2fb901cb80f68cd954bbd2d7739a8384b9014c0007a2ffbc6977a99b861e642b",
+  "src/dt_catgard/response/benchmark.py": "97a837d9b7e56f1c6552307745dba6fe4f232c36e635579859eec2c26b40a778",
+  "src/dt_catgard/response/candidates.py": "beb4eef6f781b7990424c394260ea46912fa6799b7803ad776e49295d47c79a5",
+  "src/dt_catgard/response/context.py": "a8f0b7d86d63099c20d723610f3d68b45819fca20aca8eb7174d1c4429e31968",
+  "src/dt_catgard/response/engine.py": "f947e8c4e1aa293ec7840936b38ac579a2f7230f785c89422e2fad296e6abff0",
+  "src/dt_catgard/response/evaluator.py": "61e50775ea576c3ee5bb7fb05e3f631ee8a3402d1fe417ee739787185abefbda",
+  "src/dt_catgard/response/hypervolume.py": "2bdc94432118441dd7d50b3bfdef2bdcc9857402e6b6e66043b9e4eb18869d1d",
+  "src/dt_catgard/response/moea.py": "708816db3e87fbcf670a401c9595eedc1ed8886c68e60c802480294729fde8ac",
+  "src/dt_catgard/response/nsga2.py": "ae039880a86356b60d68a1bdcbb8580eb71a5d0f94857c6c7e4af0d2b4449fac",
+  "src/dt_catgard/response/rules.py": "1d313fbaa593410690f086a4ec928644c8368fd46ca9b86c552a5f263e8c0263",
+  "src/dt_catgard/response/scenarios.py": "286fa16fdb792c714583c8f558441f87b607eb94e425159cb8bc91b1cf61a631",
+  "src/dt_catgard/response/stability.py": "1f4c4ff95f7e58149c13b3c2ca6d09910550ed2215cccbb9d258ea4f985912a3",
+  "src/dt_catgard/response/stand_context.py": "050688d9b31b3d2638825f449c177b4878dd1d2434d7ec732f986dc8ffc9c92d",
+  "src/dt_catgard/response/templates.py": "222b650ada6a63527bdbebbf5b2ace1f7cecb2e981b4749b8d406f612ddf56ed",
+  "src/dt_catgard/risk/__init__.py": "ad035c3e7136c1b3133b0249429564d6514a43a65ee13774feabdcc822de7171",
+  "src/dt_catgard/risk/risk.py": "087f978e4dbbddcac9a09874c5daff8cb2d26a33fda8c28942aa069871f30ba5",
+  "src/dt_catgard/schema.py": "a4a875f1b03730310ea05ca43f0a0394e9ca5a9bb55719925d79704346042874",
+  "src/dt_catgard/telemetry.py": "c95b98536d3744286a1dc2d88397e858f9edaf4ac6d75a8c970ed6c650454d1a",
+  "src/dt_catgard/topology.py": "31ffd7f48b461466885befdb575d0950b5695e6a1337cea15ad1a20804be03b6",
+  "src/dt_catgard/training/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "src/dt_catgard/training/baselines.py": "b5efeda7177121700dbadf34d2fbe623fa9a62ff04fd1c9921b5d97dfb3da202",
+  "src/dt_catgard/training/runner.py": "c0d3b316bceac04246a2f164afad77086dcd7cf12dc659c0c4e8888918251ed5",
+  "src/dt_catgard/training/trainer.py": "88cb773d68ef7bf9a9e1ba42df9ab9926c763299c67f1a1c1575e413d3431893",
+  "src/dt_catgard/twin/__init__.py": "3d1b0aaa9a5d2aa47ea7914bd621f5b111085f22d0a5262dda49f34925ba5d5a",
+  "src/dt_catgard/twin/twin.py": "1a5dbec47492f831ecda815676d903bdf2cbbe62b6dc7b170493299004fcdc6d",
+  "src/dt_catgard/utils/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "src/dt_catgard/utils/repro.py": "f7300d8d22529b5d07ce47e8d139fb097d1f7faa2c9b04bfc6132a4049789313",
+  "scripts/d2_apply.py": "baba69981164504ef23f49dcc3f63f13ce398e3f640fe87a5ff4bf0fe832cc4f",
+  "scripts/d2_bases.py": "b2347b6e5fb391a074f64459d14f235c40ee4574bf5f5b6221f7bb44efa18d8f",
+  "scripts/d2_build.py": "88ef89c315e725390cd88933740b02f09d91f97ca09107b4f997fb0b81e65cac",
+  "scripts/d2_eval.py": "4deefbb21af8a2cbda88e33f9dfa073b6a0c229fde9bd3c8c2476253616fa2b2",
+  "scripts/d2_freeze.py": "90e6cf9c75465c5e0c1edcfa001fd0e5d230d51c9e0f2235a1afbf93de9c9ecc",
+  "scripts/d2_open.sh": "2f396af8b236ff3d5347d78810154a3755523815351e7fe6348851360ca99ee3",
+  "scripts/d2_train.py": "b9b76b4ffb46e04c6b672e087b03185af91d5963259e9f228a5d2995a1c45853",
+  "scripts/d2f_apply.py": "6da0fff87a03058b3ebe0ed313d17760785b89f3d9a0ab76523f381ecc6857f1",
+  "scripts/d2f_diag_time.py": "89ff68027437c284b3f714c1b881da760bbe7f33d9ab627818bef61b750fed1b",
+  "scripts/d2f_eval.py": "6bb672f6560b91ec6b3f54946c51657d8bc72ddc9fb8fde75b63fa200637bdbe",
+  "scripts/d2f_freeze.py": "4d8268afc2becad25415c75c587dc5cb1dd0b44189b483ed7443dbaab55c0a1d",
+  "scripts/d2f_open.sh": "d594a17924ad72ffb197a88d67baecc6248ac1b76b4e7f930e8346ac99b43463",
+  "scripts/d2f_train.py": "2c30ea0c8aa86392955fcdab833ab3e6a3a764ecbdbd1c04cde1b259198df8dd",
+  "scripts/d2f_trial_check.py": "2ebedb14b018234bad5dea6cf0c12f50b0349e50335c3a39cc4c0adec202479a",
+  "scripts/d2f_union.py": "70ecf28ebda6d5ef42d4f2ebbf89479f9bf18fdb0f88afd5176c8ffff4ba820e",
+  "scripts/d2r_apply.py": "8682cd16653620444ba4fb78d40ee8b373ca339449aeec9781a7e3f2967d60b3",
+  "scripts/d2r_bases.py": "f698f6f80bf2f6ce47ca42731c47c37f7c806131efb80d5a66b5424e9f6715a8",
+  "scripts/d2r_common.py": "ed157ef6d93a3b2d062597fadbf727909aec155ac1583639f14b25f6d198660d",
+  "scripts/d2r_eval.py": "82e638c54872413804b3e8f36f11ee244982185009650bae5c230404967b30db",
+  "scripts/d2r_freeze.py": "2a549b019c799ff8f54d63f375cf6c230743e60e096ca9a3d8c0e2de9360c6c4",
+  "scripts/d2r_open.sh": "e50fd12c2fcb5a9b2cb0ff75e2b4c0b25ed031da826d12c86cc316d613f80251",
+  "scripts/d2r_train.py": "09d1c86d5b765d29f12968e3ad239945fda8a5e88c0bf70be84b2d8d2ba2990f",
+  "scripts/d2r_trial_check.py": "2fa24f428e254bcd003598e808015ab55a9de4238c08d863924dc1339368b9de",
+  "scripts/d2r_union.py": "5e73f0fc21f5b66162026653c9518beb3f6cfe4dc6e2423cc04ab3d6922f469d",
+  "scripts/d2u_apply.py": "1a72a89a928f5dc0a559e752d0b5a15ca36824d4d0a8329a846e207b2a40267a",
+  "scripts/d2u_eval.py": "17a3da2adbd4546ce543ea73e06468ebdca9391ca3986140e2a0fc32673be905",
+  "scripts/d2u_freeze.py": "567825a6dd7738d594137ac91f5180e90444eb286bcc1a7b5eb353a25a190dfc",
+  "scripts/d2u_open.sh": "eaac5a1260c55a03326c34e836ce3a3b2d47bb773d730ae4381f107f960c0022",
+  "scripts/d2u_trial_check.py": "6deecc702aaa1f84539588552b831a34279d2b73c63d5434dfdf114169619bfc",
+  "stand/scripts/d2_check_a.py": "eaea6302ea1bc4ebc3f6c6d32c34f4e11be193020a3860cb5289cc4657f02c17",
+  "stand/scripts/d2_svc_check.py": "370633d8cdbd907bca71e137569cc594a49560992b513db18359870a059ca5b8",
+  "configs/d2_flash.yaml": "ae37540e17d1b0618d4cd1d0aae374871846d3f95beaa1922e878b827729dfaf",
+  "configs/d2_random.yaml": "4dab9f78c226e81e0677dd2bc77ad77b62d759ed3d3ef68d7a17d091af52de66",
+  "configs/d2_series.yaml": "eb27287725850c4a93901c3a4d87b81705e6b7fe4d371fb1c2dfb4f9c5a48534",
+  "configs/default.yaml": "a86a0df0a303d65c2800d602208a339cecae8c7209ed1a9ecc386e1e49c5c33c",
+  "configs/demo.yaml": "4f9d5a83a5fad63debc320b5e14ef5f7dd5db6fa11fe50dc240d221f0c82e9c5",
+  "configs/stand.yaml": "a610891a1e7d8591482d9c70874f006c5536235dc231f8a4cffda2b9979a0999",
+  "configs/stand_offline.yaml": "13c437eca7cacde438a69d71d30fddfa03cdce7c567440f3d6afcfd42b3d85c5",
+  "configs/stand_offline_knee_recovery.yaml": "6ea1167520d07cf4590958f573ece425b9a9823409576e51ec11afea62dd63d3",
+  "configs/stand_offline_legit07.yaml": "010e072e262b31881f5d0686e9eae090aca491e9a9d61ca52773bc21cfdd9597",
+  "configs/stand_offline_legit09.yaml": "ba3a0063e984eb3a9a3cb42f16803be7973d1add3d6ca6b329d08549c863988c",
+  "stand/mininet/attackgen.py": "cb0a07e1ae9e74411a6e04aa8be6491d8db931f6dfe2c5990224a3bf23ed118b",
+  "stand/mininet/attacks.py": "6d3569c0e3794aac285747bd71527a606e2113205b056ec81b7903f9a7957141",
+  "stand/mininet/flowgen.py": "d9ae04f6be3a940437415766de40a5281050df2aa0500732ccea8318f091093a",
+  "stand/mininet/run_scenario.py": "e5cff3485e4a367b07692947f585f3bd6c79fcb38fef8a7b8b62f6739347437c",
+  "stand/mininet/svcstate.py": "956021abc1d7782beba006f519c5ac6ca28d501fbc598c489e5b32dea7baac6e",
+  "stand/mininet/topo.py": "245b80677dd0eb9812d30bf5c0471520a4c1146e77491be056f100580d820f2d",
+  "stand/mininet/traffic.py": "ae398bfdfb6bb2c9ef046369ecac666ec77a3c673fdf9147245246d4232f3ac9"
+ }
+}
