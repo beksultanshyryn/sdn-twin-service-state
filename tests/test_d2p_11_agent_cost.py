@@ -28,6 +28,7 @@ def _pilot_run_complete(r: str) -> bool:
 HAVE_PILOT = (all(_pilot_run_complete(r) for r in A.PILOT_RUNS)
               and os.path.exists(os.path.join(REPO, "results", "d2pilot", "summary.json")))
 HAVE_D2DEV = os.path.exists(os.path.join(REPO, "data", "d2dev_fig3_1", "meta.json"))
+HAVE_OUTSIDE = all(os.path.exists(str(p)) for p in A.OUTSIDE.values())
 
 
 def fake_run(tmp_path, name, hosts):
@@ -99,6 +100,7 @@ def test_dev_series_runs_resolve_to_records():
         A.series_runs("d2rfresh", True)
 
 
+@pytest.mark.skipif(not HAVE_OUTSIDE, reason="check files of the pilot (d2pilot/check/a1.json, a2.json) not present")
 def test_outside_mininet():
     out = A.outside_mininet()
     assert round(out["a1"]["cpu_pct"], 2) == 7.18 and round(out["a2"]["cpu_pct"], 2) == 1.73

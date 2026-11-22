@@ -27,6 +27,8 @@ SRC = os.path.join(REPO, "src")
 RUNNER = os.path.join(REPO, "d2series", "d2x_run.sh")
 HAVE_APACHE = os.path.exists("/usr/sbin/apache2") and os.path.isdir("/usr/lib/apache2/modules")
 HAVE_NGINX = os.path.exists("/usr/sbin/nginx")
+needs_runner = pytest.mark.skipif(not os.path.exists(RUNNER),
+                                  reason="the series runner d2series/d2x_run.sh is not in this repository")
 
 
 def _load(name, where=MN):
@@ -856,6 +858,7 @@ def _runner(*args, env=None):
                           universal_newlines=True, timeout=60, env=dict(os.environ, **(env or {})))
 
 
+@needs_runner
 def test_runner_syntax_and_queues():
     assert subprocess.run(["bash", "-n", RUNNER]).returncode == 0
     q = lambda *a: _runner("__queue", *a).stdout.split()      # noqa: E731
@@ -881,6 +884,7 @@ def test_runner_syntax_and_queues():
     assert _runner("bogus").returncode == 1 and _runner("fresh", "36").returncode == 1
 
 
+@needs_runner
 def test_runner_load_wait(tmp_path):
     hi, lo = tmp_path / "hi", tmp_path / "lo"
     hi.write_text("7.25 5.00 4.00 1/100 1\n")
@@ -898,6 +902,7 @@ def _function(name):
     return m.group(0)
 
 
+@needs_runner
 def test_runner_fingerprint_covers_templates(tmp_path):
     tree = tmp_path / "tree"
     for d in ("src/x", "stand/mininet/srv_templates", "stand/ryu_app", "configs", "stand/scripts"):
@@ -912,6 +917,7 @@ def test_runner_fingerprint_covers_templates(tmp_path):
     assert len(one) == 64 and one != two
 
 
+@needs_runner
 def test_runner_heaviest_processes():
     text = open(RUNNER).read()
     code = text.split("<<'PYEOF'\n", 1)[1].split("\nPYEOF", 1)[0]
@@ -922,6 +928,7 @@ def test_runner_heaviest_processes():
     assert all(float(c) >= 0 and p.isdigit() and int(p) != os.getpid() for c, p, _, _ in rows)
 
 
+@needs_runner
 @pytest.mark.skipif(not os.path.exists(os.path.expanduser("~/d2x_run.sh")), reason="no ~/d2x_run.sh")
 def test_runner_copy_in_home_is_the_same():
     assert open(os.path.expanduser("~/d2x_run.sh")).read() == open(RUNNER).read()
