@@ -14,11 +14,11 @@ Code, freeze manifests, and evaluation summaries for the paper:
 - `results/article_d2/`: pre-opening freeze manifests (`*/freeze/manifest.json`), frozen validation thresholds (`*thresholds.json`), power calculations (`power_*.json`), and single-opening evaluation summaries (`*/summary.json`, `*/summary.md`).
 - `tests/`: property and unit test suite.
 
-## Mapping of Table 6 series to dataset folders
+## Mapping of Table 4 series to dataset folders
 
-The compiled 10 Hz synchronous telemetry datasets (`ticks.npz`, `meta.json`, `d2_build.json`) are archived on Zenodo at **https://doi.org/10.5281/zenodo.24366115** (`10.5281/zenodo.24366115`) and map to the series in Table 6 of the paper as follows:
+The compiled 10 Hz synchronous telemetry datasets (`ticks.npz`, `meta.json`, `d2_build.json`) are archived on Zenodo at **https://doi.org/10.5281/zenodo.24366115** (`10.5281/zenodo.24366115`) and map to the series in Table 4 of the paper as follows:
 
-| Table 6 series | Dataset folder (`data/<folder>/`) | Topology | Runs (seeds) | 10 Hz ticks | Role |
+| Table 4 series | Dataset folder (`data/<folder>/`) | Topology | Runs (seeds) | 10 Hz ticks | Role |
 |---|---|---|---|---|---|
 | Main study, development | `d2dev_fig3_1` | 10 nodes (3 switches, 6 hosts) | 36 (1401–1436) | 486,776 | Training (28 runs) and validation (8 runs) |
 | Main study, fresh | `d2fresh_fig3_1` | 10 nodes (3 switches, 6 hosts) | 36 (1501–1536) | 486,788 | Fresh test of the main study (`results/article_d2/fresh/`) |
