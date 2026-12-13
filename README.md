@@ -3,7 +3,7 @@
 Code, freeze manifests, and evaluation summaries for the paper:
 
 > **Service state in an SDN digital twin: slow attacks and flash crowds**
-> Bexultan Shyryn, Nurzhigit Ongalov, Ainur Zhumadillayeva, Nazym Alimbekova
+> Bexultan Shyryn, Ainur Zhumadillayeva, Nurzhigit Ongalov, Nazym Alimbekova
 
 ## Repository structure
 
